@@ -1,0 +1,423 @@
+{
+ "date": "2026-11-30",
+ "generated": "2026-11-30T16:26:41+00:00",
+ "domains": [
+  {
+   "id": "chimie",
+   "label": "Chimie",
+   "emoji": "⚗️",
+   "color": "#0ea5e9"
+  },
+  {
+   "id": "biochimie",
+   "label": "Biochimie",
+   "emoji": "🧬",
+   "color": "#8b5cf6"
+  },
+  {
+   "id": "medicaments",
+   "label": "Médicaments",
+   "emoji": "💊",
+   "color": "#ef4444"
+  },
+  {
+   "id": "muscu",
+   "label": "Musculation",
+   "emoji": "🏋️",
+   "color": "#f97316"
+  },
+  {
+   "id": "nutrition",
+   "label": "Nutrition",
+   "emoji": "🥗",
+   "color": "#22c55e"
+  },
+  {
+   "id": "neuro",
+   "label": "Neuro & sommeil",
+   "emoji": "🧠",
+   "color": "#ec4899"
+  },
+  {
+   "id": "longevite",
+   "label": "Longévité",
+   "emoji": "⏳",
+   "color": "#14b8a6"
+  },
+  {
+   "id": "physique",
+   "label": "Physique & astro",
+   "emoji": "🔭",
+   "color": "#6366f1"
+  },
+  {
+   "id": "exotique",
+   "label": "Hors sentiers",
+   "emoji": "🧭",
+   "color": "#a16207"
+  }
+ ],
+ "digest": "• Synthèse éthérée de β2-amino-acides par insertion de méthylène inspirée des aminomutases.\n• Développement de SPEx, combinant microscopie par expansion et protéomique pour cartographier les organites.\n• TransRBP, un modèle d'IA multimodal décodant les interactions entre ARN et protéines à résolution nucléotidique.\n• Z-TAC, une plateforme universelle de dégradation ciblée des protéines membranaires via les anticorps IgG.\n• Découverte d'un programme métabolique (CRYAB-VDAC2) favorisant la résistance aux traitements dans les métastases cérébrales.",
+ "items": [
+  {
+   "id": "url:https://phys.org/news/2026-11-nose-walnuts-specific-olfactory-receptor.html",
+   "kind": "vulga",
+   "title": "How does the nose recognize walnuts? Turns out there's a specific olfactory receptor code for that",
+   "summary": "With global consumption projected to exceed 2.6 million metric tons (2.9 million short tons) in 2024, walnuts are among the most popular nuts—and not just during the Christmas season. Whether as a snack or as an ingredient in baked goods and confectionery, they are prized above all for their characteristic aroma.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2025/walnuts.jpg",
+   "url": "https://phys.org/news/2026-11-nose-walnuts-specific-olfactory-receptor.html",
+   "source": "Phys.org",
+   "date": "2026-11-30",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "chimie",
+   "ai": "Une étude olfactive révèle l'existence d'un code de récepteurs olfactifs spécifique pour identifier l'arôme caractéristique des noix. Cette découverte précise les mécanismes moléculaires de la perception sensorielle des aliments par le nez humain."
+  },
+  {
+   "id": "doi:10.1002/ange.9593573",
+   "kind": "paper",
+   "title": "Aminomutase‐Inspired Methylene Insertion for α‐to‐β Homologative Transposition of Amino Acids",
+   "summary": "A versatile method for the synthesis of synthetically valuable β2-homologated amino acid esters from simple α-amino acid esters is described. Inspired by pyridoxal 5'-phosphate-dependent aminomutase enzymes, the described strategy exploits a straightforward protocol for substrate activation, alkylation, and migration leveraging a…",
+   "image": null,
+   "url": "https://doi.org/10.1002/ange.9593573",
+   "source": "Angewandte Chemie",
+   "date": "2026-11-28",
+   "tags": [],
+   "oa": {
+    "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/anie.9593573",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "chimie",
+   "ai": "Une nouvelle méthode de synthèse s'inspirant des enzymes aminomutases dépendantes du pyridoxal 5'-phosphate permet la transposition homologative d'esters d'α-amino-acides en β2-amino-acides. Cette stratégie exploite une cascade radicalaire 3-exo-trig pour insérer un groupe méthylène dans la liaison Cα-N."
+  },
+  {
+   "id": "doi:10.7554/elife.111393.3",
+   "kind": "paper",
+   "title": "SPEx enables compartment-resolved proteomics via expansion microscopy–guided microdissection",
+   "summary": "Cells contain different organelles and compartments that are essential for cellular function and life. These organelles and compartments need to communicate to assess cellular state in a changing environment, adapt to the new situation, and to ensure functionality and homeostasis.",
+   "image": null,
+   "url": "https://doi.org/10.7554/elife.111393.3",
+   "source": "eLife",
+   "date": "2026-11-26",
+   "tags": [],
+   "oa": {
+    "url": "https://doi.org/10.7554/elife.111393.3",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "chimie",
+   "ai": "La technique SPEx associe une expansion cellulaire par microscopie à une microdissection laser pour réaliser de la protéomique spatiale subcellulaire par spectrométrie de masse. Cette approche a permis d'isoler les protéomes du Golgi, du noyau et des nucléoles tout en identifiant de nouveaux composants organellaires."
+  },
+  {
+   "id": "doi:10.1038/s41467-026-79776-z",
+   "kind": "paper",
+   "title": "TransRBP unravels m6A-RBP interaction and reveals its disease implications",
+   "summary": "RNA binding proteins (RBPs) and N 6 -methyladenosine (m 6 A) are key post-transcriptional regulators in RNA fate decisions. Although extensively studied separately, their interaction remains underexplored, limiting a full mechanistic understanding of RNA and disease regulation.",
+   "image": null,
+   "url": "https://doi.org/10.1038/s41467-026-79776-z",
+   "source": "Nature Communications",
+   "date": "2026-11-28",
+   "tags": [],
+   "oa": {
+    "url": "https://doi.org/10.1038/s41467-026-79776-z",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "biochimie",
+   "ai": "Le cadre d'apprentissage profond TransRBP modélise à résolution de base la liaison des protéines de liaison à l'ARN en intégrant les modifications m6A. L'outil démontre une précision médiane de 0,69 et met en lumière des variants génétiques perturbant ces liaisons dans des pathologies comme Alzheimer."
+  },
+  {
+   "id": "doi:10.1038/s41467-026-79448-y",
+   "kind": "paper",
+   "title": "Z-TAC enables custom and combinatorial degradation of cell surface proteins",
+   "summary": "Cell-surface degrader platforms typically require target-specific engineering and have therefore been applied to a relatively small set of protein targets. Here we report Z-TAC, a strategy that enables plug-and-play conversion of existing IgG antibodies into cell-surface protein degraders.",
+   "image": null,
+   "url": "https://doi.org/10.1038/s41467-026-79448-y",
+   "source": "Nature Communications",
+   "date": "2026-11-28",
+   "tags": [],
+   "oa": {
+    "url": "https://www.nature.com/articles/s41467-026-79448-y_reference.pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "biochimie",
+   "ai": "La stratégie Z-TAC convertit des anticorps IgG existants en dégradeurs fonctionnels de protéines de surface cellulaire. Cette approche modulaire induit la dégradation efficace de récepteurs membranaires simples ou multiples, surmontant les limites des antagonistes pharmacologiques classiques."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-11-immune-cells-inhibit-visceral-fat.html",
+   "kind": "vulga",
+   "title": "Immune cells inhibit visceral fat burning, offering new directions for treating obesity and metabolic diseases",
+   "summary": "Obesity is a growing global health challenge, closely linked to various metabolic diseases, such as type 2 diabetes and cardiovascular diseases. A research team from the Department of Pharmacology and Pharmacy at the University of Hong Kong's LKS Faculty of Medicine (HKUMed) has discovered that neutrophils, a type of white blood cell…",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/immune-cells-inhibit-v.jpg",
+   "url": "https://medicalxpress.com/news/2026-11-immune-cells-inhibit-visceral-fat.html",
+   "source": "Medical Xpress",
+   "date": "2026-11-30",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "medicaments",
+   "ai": "Des chercheurs ont découvert que les neutrophiles, un type de globule blanc, inhibent la combustion des graisses viscérales chez la souris. Cette observation offre de nouvelles directions thérapeutiques pour lutter contre l'obésité et les maladies métaboliques associées."
+  },
+  {
+   "id": "doi:10.1186/s12903-026-10220-w",
+   "kind": "paper",
+   "title": "Evaluation of photobiomodulation for postoperative pain following Laser-assisted pulpotomy in permanent immature teeth with symptomatic irreversible pulpitis: a randomized controlled clinical trial.",
+   "summary": "Laser assisted pulpotomy (660 -970 nm) showed a decrease in immediate postoperative pain following pulpotomy in young patients compared to conventional MTA pulpotomy.",
+   "image": null,
+   "url": "https://doi.org/10.1186/s12903-026-10220-w",
+   "source": "BMC oral health",
+   "date": "2026-11-28",
+   "tags": [
+    "Essai randomisé"
+   ],
+   "oa": {
+    "url": "https://europepmc.org/articles/PMC13815995",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "medicaments",
+   "ai": "Un essai clinique randomisé sur 57 patients évalue l'effet de lasers à diodes (660 nm et 970 nm) sur la réduction de la douleur postopératoire après une pulpotomie. Les résultats montrent une diminution statistiquement significative de la douleur le premier jour par rapport au groupe témoin."
+  },
+  {
+   "id": "doi:10.1186/s13028-026-00894-1",
+   "kind": "paper",
+   "title": "Evaluation of a nutraceutical supplement in the clinical management of gastrointestinal signs in dogs: a randomized, double-blind, controlled study.",
+   "summary": "Gastrointestinal signs represent a common disorder among dogs, often characterized by recurrent episodes of vomiting, abdominal discomfort, and changes in appetite, which contribute to a significant reduction in the animal's quality of life.",
+   "image": null,
+   "url": "https://doi.org/10.1186/s13028-026-00894-1",
+   "source": "Acta veterinaria Scandinavica",
+   "date": "2026-11-27",
+   "tags": [
+    "Essai randomisé"
+   ],
+   "oa": {
+    "url": "https://europepmc.org/articles/PMC13815963",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "medicaments",
+   "ai": "Cette étude en double aveugle sur 20 chiens évalue un supplément nutraceutique contenant du Promugel et de l'Aloe vera pour traiter les gastrites. Les résultats démontrent une amélioration clinique significative des paramètres gastro-intestinaux par rapport au groupe placebo."
+  },
+  {
+   "id": "doi:10.1186/s40798-026-01156-0",
+   "kind": "paper",
+   "title": "Repeated-Sprint Training in Hypoxia: A Systematic Review and Meta-Analysis with Exploratory Dose-Response Modeling.",
+   "summary": "This meta-analysis indicates that repeated-sprint training in hypoxia may produce small improvements in both best and mean repeated-sprint performance, supported by both frequentist and Bayesian analyses.",
+   "image": null,
+   "url": "https://doi.org/10.1186/s40798-026-01156-0",
+   "source": "Sports medicine - open",
+   "date": "2026-11-26",
+   "tags": [
+    "Méta-analyse"
+   ],
+   "oa": {
+    "url": "https://europepmc.org/articles/PMC13812270",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "muscu",
+   "ai": "Une méta-analyse portant sur 21 études montre que l'entraînement par sprints répétés en hypoxie améliore légèrement les performances en conditions normoxiques (g = 0,31 pour la moyenne). Cependant, les modèles de dose-réponse n'identifient aucune association linéaire claire avec l'exposition hypoxique externe."
+  },
+  {
+   "id": "doi:10.1155/da/3694394",
+   "kind": "paper",
+   "title": "The Comprehensive Impact of Exercise Intervention on the Mental Health of Patients With Depression and Anxiety: A Systematic Review and Meta-Analysis.",
+   "summary": "Exercise interventions were associated with reductions in anxiety and depressive symptoms. However, the magnitude of effect varied according to control condition and exercise modality. These findings support the potential role of structured exercise as an adjunctive approach for improving mental health symptoms, while emphasizing the…",
+   "image": null,
+   "url": "https://doi.org/10.1155/da/3694394",
+   "source": "Depression and anxiety",
+   "date": "2026-11-27",
+   "tags": [
+    "Méta-analyse"
+   ],
+   "oa": {
+    "url": "https://europepmc.org/articles/PMC13812938",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "muscu",
+   "ai": "Une méta-analyse de 86 essais contrôlés randomisés révèle que l'exercice physique réduit significativement les symptômes d'anxiété par rapport aux témoins inactifs (SMD = -0,36). Les interventions incluaient notamment l'aérobic, le yoga, la musculation et le Tai Chi."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-11-plantbased-tuna-pea-chips-focus.html",
+   "kind": "vulga",
+   "title": "Plant‑based 'tuna' or pea chips? Focus groups suggest new recipes for local, sustainable protein alternatives",
+   "summary": "People prefer plant-based products to be local and sustainable, minimally processed and familiar, according to our latest research. This is alongside typical consumer expectations for food products such as taste and value.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/frozen-peas.jpg",
+   "url": "https://medicalxpress.com/news/2026-11-plantbased-tuna-pea-chips-focus.html",
+   "source": "Medical Xpress",
+   "date": "2026-11-27",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "nutrition",
+   "ai": "Une recherche qualitative par groupes de discussion indique que les consommateurs privilégient des alternatives protéiques végétales locales, durables, peu transformées et familières. Ces critères s'ajoutent aux attentes classiques de goût et de valeur financière."
+  },
+  {
+   "id": "doi:10.20945/2359-4292-2026-0137",
+   "kind": "paper",
+   "title": "Effects of combined training on hormones, hematological markers, and inflammatory parameters related to intestinal permeability in individuals with obesity.",
+   "summary": "Combined training decreases inflammatory markers associated with intestinal permeability and improves the anabolic/catabolic balance and hematological markers in individuals with obesity.",
+   "image": null,
+   "url": "https://doi.org/10.20945/2359-4292-2026-0137",
+   "source": "Archives of endocrinology and metabolism",
+   "date": "2026-11-27",
+   "tags": [
+    "Essai randomisé"
+   ],
+   "oa": {
+    "url": "https://europepmc.org/articles/PMC13813811",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "nutrition",
+   "ai": "Un entraînement combiné de 24 semaines chez des hommes obèses a réduit de 8,0 % le lipopolysaccharide sérique et de 24,1 % la prostaglandine E2. L'intervention améliore également la balance hormonale anabolique/catabolique en augmentant le ratio testostérone/cortisol de 42,8 %."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-11-pregnancy-brain-effects-years-delivery.html",
+   "kind": "vulga",
+   "title": "'Pregnancy brain' effects may continue 2 years after delivery",
+   "summary": "Pregnancy can reroute the way fluid flows around the brain, and changes to the brain's \"waste clearance\" system can last long after the baby is born. Results from a new study, presented at the annual meeting of the Radiological Society of North America (RSNA), reveal the first MRI maps of these changes.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/pregnancy-brain-effect.jpg",
+   "url": "https://medicalxpress.com/news/2026-11-pregnancy-brain-effects-years-delivery.html",
+   "source": "Medical Xpress",
+   "date": "2026-11-30",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "neuro",
+   "ai": "Une étude par imagerie par résonance magnétique révèle que les modifications du système de clairance des déchets du liquide cérébrospinal, souvent appelées « cerveau de grossesse », peuvent persister jusqu'à deux ans après l'accouchement."
+  },
+  {
+   "id": "doi:10.3390/brainsci16121309",
+   "kind": "paper",
+   "title": "Effects of Non-Invasive Brain Stimulation on Ataxia Severity, Gait, and Balance in Patients with Cerebellar Ataxia: A Systematic Review and Meta-Analysis",
+   "summary": "The findings suggested that NIBS may improve ataxia severity; however, its efficacy in improving balance impairment remains inconclusive. These results support the potential role of NIBS as an adjunctive intervention for selected patients with ataxia, although further high-quality studies are required to establish its clinical…",
+   "image": null,
+   "url": "https://doi.org/10.3390/brainsci16121309",
+   "source": "Brain Sciences",
+   "date": "2026-11-26",
+   "tags": [
+    "Méta-analyse"
+   ],
+   "oa": {
+    "url": "https://doi.org/10.3390/brainsci16121309",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "neuro",
+   "ai": "Une méta-analyse de 13 études incluant 332 patients montre que la stimulation cérébrale non invasive réduit significativement la sévérité de l'ataxie (SMD = -0,49). Les bénéfices incluent des améliorations de la marche et de l'équilibre chez les patients atteints de troubles cérébelleux."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-11-ai-platform-protein-profiles-medical.html",
+   "kind": "vulga",
+   "title": "AI platform can estimate protein profiles from existing medical records without a single blood draw",
+   "summary": "Our blood contains thousands of proteins, each with a unique function. Plasma proteomics is a field that maps the presence of these molecules in the blood, providing valuable biological insights for predicting diseases.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/new-ai-platform-can-es.jpg",
+   "url": "https://medicalxpress.com/news/2026-11-ai-platform-protein-profiles-medical.html",
+   "source": "Medical Xpress",
+   "date": "2026-11-30",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "longevite",
+   "ai": "Une plateforme d'intelligence artificielle est capable d'estimer les profils protémiques sanguins directement à partir des dossiers médicaux électroniques existants, sans nécessiter de prélèvement sanguin."
+  },
+  {
+   "id": "doi:10.1016/j.celrep.2026.118395",
+   "kind": "paper",
+   "title": "CRYAB drives ER-mitochondria crosstalk to escape therapy-induced senescence in lung cancer brain metastases.",
+   "summary": "The limited efficacy of EGFR-TKIs in EGFR-mutant lung cancer brain metastases often requires cytotoxic combination therapy, highlighting a distinct intracranial microenvironment that fosters drug tolerance.",
+   "image": null,
+   "url": "https://doi.org/10.1016/j.celrep.2026.118395",
+   "source": "Cell reports",
+   "date": "2026-11-27",
+   "tags": [],
+   "oa": {
+    "url": "https://doi.org/10.1016/j.celrep.2026.118395",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "longevite",
+   "ai": "Dans les métastases cérébrales du cancer du poumon, la protéine CRYAB se lie à VDAC2 pour stimuler les contacts réticulum-mitochondries et la fission mitochondriale, permettant aux cellules d'échapper à la sénescence induite par les traitements. L'inhibition génétique de CRYAB ou l'utilisation de régimes riches en 25-hydroxycholestérol potentialisent l'action du traitement par osimertinib dans les modèles précliniques."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-11-ice-slippery-millimeter-slicker.html",
+   "kind": "vulga",
+   "title": "Why ice is so slippery—just a millimeter of sliding can make it slicker",
+   "summary": "Walking on ice is notoriously difficult, as our feet tend to slip and this increases the risk of accidents. Many scientists have tried to understand why ice is so slippery, often proposing different theory-based explanations.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/sliding-warms-the-surf.jpg",
+   "url": "https://phys.org/news/2026-11-ice-slippery-millimeter-slicker.html",
+   "source": "Phys.org",
+   "date": "2026-11-30",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "physique",
+   "ai": "Des physiciens étudient les mécanismes microscopiques expliquant pourquoi la glace devient extrêmement glissante après seulement un millimètre de glissement. Le phénomène implique des modifications complexes de la surface de contact sous l'effet du frottement."
+  },
+  {
+   "id": "doi:10.3847/1538-4357/aebc48",
+   "kind": "paper",
+   "title": "A New Global Chemical Equilibrium Code: Refractory Element Signatures in Super-Earths and Sub-Neptunes",
+   "summary": "The atmospheres of super-Earths and sub-Neptunes can be strongly modified by chemical exchange with their molten interiors during long-lived magma ocean phases. Interpreting atmospheric observations requires fast models that self-consistently couple atmospheric chemistry to the composition of the planetary interior.",
+   "image": null,
+   "url": "https://doi.org/10.3847/1538-4357/aebc48",
+   "source": "The Astrophysical Journal",
+   "date": "2026-11-26",
+   "tags": [],
+   "oa": {
+    "url": "https://iopscience.iop.org/article/10.3847/1538-4357/aebc48/pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "physique",
+   "ai": "Un nouveau code d'équilibre chimique global, utilisant un optimiseur basé sur le gradient, accélère de plus de deux ordres de grandeur le calcul des interactions atmosphère-océan de magmas. Les simulations montrent que la température interfaciale et le budget en eau contrôlent la fraction massique atmosphérique des super-Terres."
+  },
+  {
+   "id": "url:https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130",
+   "kind": "vulga",
+   "title": "Does Behavior Emerge From Beyond the Physical World?",
+   "summary": "The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms and agentic systems. The post Does Behavior Emerge From Beyond the Physical World? first appeared on Quanta Magazine",
+   "image": "https://www.quantamagazine.org/wp-content/uploads/2026/11/Qualia_PlatonicSpaces-crInbarKranz-Default.webp",
+   "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+   "source": "Quanta Magazine",
+   "date": "2026-11-30",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "exotique",
+   "ai": "L'hypothèse de l'espace platonicien propose une théorie audacieuse suggérant que le comportement des formes de vie et des systèmes agentiques émerge de structures situées au-delà du monde physique."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-11-south-african-citizen-scientists-uncover.html",
+   "kind": "vulga",
+   "title": "South African citizen scientists uncover hidden urban world with hotels for solitary bees",
+   "summary": "Just before checkout on a warm spring morning in South Africa, a solitary bee peeks outside one of the world's smallest hotels and then retreats to her room: a small hole drilled into untreated pine.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/south-africa-bee-hotel.jpg",
+   "url": "https://phys.org/news/2026-11-south-african-citizen-scientists-uncover.html",
+   "source": "Phys.org",
+   "date": "2026-11-29",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "exotique",
+   "ai": "Des citoyens scientifiques en Afrique du Sud ont documenté l'utilisation d'hôtels à insectes construits à partir de bois de pin pour abriter des espèces de abeilles solitaires en milieu urbain. Cette initiative met en valeur la biodiversité locale cachée."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-11-fine-particle-pollution-weaken-greening.html",
+   "kind": "vulga",
+   "title": "Fine particle pollution may weaken spring greening by clogging leaf pores",
+   "summary": "Each spring, warmer temperatures can bring earlier leaf-out, while rising atmospheric carbon dioxide can stimulate plant growth, allowing land ecosystems to absorb more carbon. Yet a study published in Nature Plants on Nov. 27 finds that this climate-driven greening has an overlooked brake: fine particulate air pollution, or PM2.5.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/study-uncovers-pm25s-w.jpg",
+   "url": "https://phys.org/news/2026-11-fine-particle-pollution-weaken-greening.html",
+   "source": "Phys.org",
+   "date": "2026-11-27",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "exotique",
+   "ai": "Une étude publiée dans Nature Plants indique que la pollution aux particules fines (PM2,5) freine le verdissement printanier des écosystèmes en obstruant les pores des feuilles. Ce phénomène limite la capacité des plantes à absorber le dioxyde de carbone atmosphérique."
+  }
+ ]
+}

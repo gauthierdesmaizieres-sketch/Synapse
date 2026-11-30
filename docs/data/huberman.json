@@ -1,6 +1,108 @@
 {
  "episodes": [
   {
+   "id": "https://www.hubermanlab.com/episode/male-and-female-differences-in-memory-dr-larry-cahill",
+   "title": "Male and Female Differences in Memory | Dr. Larry Cahill",
+   "url": "https://www.hubermanlab.com/episode/male-and-female-differences-in-memory-dr-larry-cahill",
+   "date": "2026-11-30",
+   "duration": 7629,
+   "resume": "Dans cet épisode, le Dr. Larry Cahill explore les différences entre les hommes et les femmes en matière de mémoire, de cognition et d'apprentissage. Il discute du rôle des hormones de stress comme l'adrénaline et le cortisol dans la formation des souvenirs émotionnels et met en lumière l'asymétrie hémisphérique entre les sexes. La conclusion principale est que les hommes et les femmes traitent et consolident l'information de manière fondamentalement différente, influencés par des facteurs biologiques et hormonaux.",
+   "points": [
+    "Les événements émotionnellement intenses activent l'amygdale et renforcent la consolidation des souvenirs.",
+    "L'adrénaline et le cortisol modulent la mémoire de manière dose-dépendante selon une courbe en U inversé.",
+    "Il existe des différences significatives entre les sexes dans la façon dont les souvenirs sont encodés et rappelés.",
+    "L'hémisphère gauche a tendance à retenir les détails, tandis que l'hémisphère droit se concentre sur l'essence globale (le « gist »).",
+    "Le cycle menstruel et les contraceptifs hormonaux influencent la mémoire émotionnelle chez les femmes."
+   ],
+   "protocoles": [],
+   "chapitres": [
+    {
+     "t": "00:00:00",
+     "titre": "Larry Cahill"
+    },
+    {
+     "t": "00:02:28",
+     "titre": "Événements émotionnels et souvenirs forts"
+    },
+    {
+     "t": "00:08:29",
+     "titre": "Amélioration de l'apprentissage et de la mémoire, hormones de stress et timing"
+    },
+    {
+     "t": "00:14:18",
+     "titre": "Activation chronique ; nootropiques et suppléments pour la mémoire ?, U inversé"
+    },
+    {
+     "t": "00:19:40",
+     "titre": "Stress excessif, traumatisme et amnésie ; témoin expert"
+    },
+    {
+     "t": "00:25:30",
+     "titre": "Confiance versus précision de la mémoire, faux souvenirs"
+    },
+    {
+     "t": "00:32:38",
+     "titre": "Combler les lacunes, angle mort"
+    },
+    {
+     "t": "00:36:53",
+     "titre": "Amélioration de la mémoire médiévale, eau froide et mémoire"
+    },
+    {
+     "t": "00:39:49",
+     "titre": "SSPT, bêta-bloquants, thérapie des traumatismes"
+    },
+    {
+     "t": "00:46:28",
+     "titre": "Tendances en science, étude du passé ; préprints, évaluation par les pairs"
+    },
+    {
+     "t": "00:55:46",
+     "titre": "Données hommes vs femmes, amygdala et mémoire émotionnelle"
+    },
+    {
+     "t": "01:05:56",
+     "titre": "Stress et hormones, mémoire émotionnelle, femmes vs hommes"
+    },
+    {
+     "t": "01:15:24",
+     "titre": "Œstrogène et mémoire ; différences biologiques entre les sexes et recherche scientifique"
+    },
+    {
+     "t": "01:23:12",
+     "titre": "Influences des hommes et des femmes sur la fonction cérébrale, opinion publique"
+    },
+    {
+     "t": "01:25:04",
+     "titre": "Différences hémisphériques, souvenirs d'essence vs détaillés, femmes vs hommes"
+    },
+    {
+     "t": "01:35:52",
+     "titre": "Cycle menstruel, femmes et mémoire émotionnelle ; contraception hormonale"
+    },
+    {
+     "t": "01:43:04",
+     "titre": "Adolescents ; testostérone et mémoire"
+    },
+    {
+     "t": "01:45:08",
+     "titre": "Femmes et hormones, traitement des traumatismes et SSPT"
+    },
+    {
+     "t": "01:51:48",
+     "titre": "Différences dans les effets des médicaments, aspirine, AVC, lazaroïdes"
+    },
+    {
+     "t": "01:59:35",
+     "titre": "Remise en question des hypothèses, recherche de la vérité"
+    },
+    {
+     "t": "02:05:00",
+     "titre": "Soutien sans frais, YouTube, abonnements Apple et Spotify, avis et retours, sponsors, réseaux sociaux, infolettre du réseau neural"
+    }
+   ]
+  },
+  {
    "id": "https://www.hubermanlab.com/episode/essentials-how-to-learn-better-and-create-your-best-future-tim-ferriss",
    "title": "Essentials: How to Learn Better & Create Your Best Future | Tim Ferriss",
    "url": "https://www.hubermanlab.com/episode/essentials-how-to-learn-better-and-create-your-best-future-tim-ferriss",
