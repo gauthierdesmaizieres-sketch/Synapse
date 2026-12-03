@@ -1027,9 +1027,150 @@
      "titre": "Remerciements"
     }
    ]
+  },
+  {
+   "id": "https://www.hubermanlab.com/episode/unlocking-persistent-motivation-and-extreme-resilience-ross-edgley",
+   "title": "Unlocking Persistent Motivation & Extreme Resilience | Ross Edgley",
+   "url": "https://www.hubermanlab.com/episode/unlocking-persistent-motivation-and-extreme-resilience-ross-edgley",
+   "date": "2026-10-26",
+   "duration": 9832,
+   "resume": "Dans cet épisode, Andrew Huberman reçoit Ross Edgley, athlète d'ultra-endurance britannique célèbre pour avoir nagé autour de la Grande-Bretagne et dans des conditions polaires extrêmes. Ensemble, ils explorent les fondements neurobiologiques et psychologiques de la ténacité, notamment le rôle du cortex cingulaire antérieur médian et du cortex préfrontal dorsolatéral. Ils modélisent la motivation comme une roue multifacette alimentée tour à tour par l'ego, la colère, l'amour, la gratitude ou le devoir envers autrui. L'épisode conclut que la résilience extrême repose sur la flexibilité mentale, la gestion de l'énergie et la capacité à trouver du sens directement dans l'effort.",
+   "points": [
+    "La motivation durable n'est pas monolithique : elle s'appuie sur une alternance fluide de leviers psychologiques, allant des émotions sombres comme la rancœur à des forces nobles comme la gratitude.",
+    "Le cortex cingulaire antérieur médian et le cortex préfrontal soutiennent la prise de décision face à la difficulté, permettant d'écraser le signal de renoncement envoyé par le corps.",
+    "Développer une réserve de force maximale via l'entraînement lourd protège les tissus conjonctifs et réduit le coût relatif de chaque geste lors d'épreuves d'endurance.",
+    "La focalisation visuelle étroite augmente la vigilance et l'énergie motrice pour surmonter un obstacle aigu, tandis que la vision panoramique favorise l'apaisement.",
+    "Pendant l'épuisement ou lors des creux circadiens (notamment entre 2 h et 5 h du matin), les pensées défaitistes sont trompeuses et doivent être ignorées plutôt que crues."
+   ],
+   "protocoles": [
+    {
+     "quoi": "Gestion de l'attention par le regard (mode Cyclope vs panoramique)",
+     "comment": "Rétrécir consciemment son champ visuel sur une cible précise pour recruter de l'énergie et de l'adrénaline lors d'un passage difficile ; élargir le regard en vision panoramique pour faire baisser le rythme cardiaque et temporiser le stress."
+    },
+    {
+     "quoi": "Focalisation sur le processus plutôt que sur l'objectif",
+     "comment": "Lors d'efforts intenses ou prolongés, s'interdire de regarder l'horloge ou la distance restante ; concentrer toute son attention sur l'exécution biomécanique immédiate (ex. la trajectoire d'un mouvement, un pas ou une respiration)."
+    },
+    {
+     "quoi": "Développement de la réserve de force pour l'endurance",
+     "comment": "Réaliser des séances de force courtes d'environ 45 minutes axées sur des charges lourdes (1 à 4 répétitions) pour renforcer tendons et ligaments sans accumuler de fatigue métabolique excessive."
+    },
+    {
+     "quoi": "Supplémentation en créatine pour la performance et le manque de sommeil",
+     "comment": "Prendre 5 à 10 g par jour de créatine monohydrate pour soutenir la force musculaire et l'hydratation cellulaire ; une dose ponctuelle de 10 à 20 g le matin peut atténuer les déficits cognitifs après une privation de sommeil."
+    },
+    {
+     "quoi": "Défiance cognitive lors des creux circadiens nocturnes",
+     "comment": "Appliquer une règle stricte consistant à ne prendre aucune décision d'abandon et à ne pas accorder de crédit aux pensées négatives surgissant entre 2 h et 5 h du matin ou en état d'épuisement aigu."
+    }
+   ],
+   "chapitres": [
+    {
+     "t": "00:00:00",
+     "titre": "Ross Edgley"
+    },
+    {
+     "t": "00:03:19",
+     "titre": "Enfance et sources de motivation : compétition, douleur et mission"
+    },
+    {
+     "t": "00:11:51",
+     "titre": "Cortex cingulaire antérieur médian, roue de la motivation et ténacité"
+    },
+    {
+     "t": "00:16:05",
+     "titre": "Respecter ses engagements, natation d'ultra-endurance et estime de soi"
+    },
+    {
+     "t": "00:20:02",
+     "titre": "Peur de la honte en Islande, esprit d'équipe et blessures en mer"
+    },
+    {
+     "t": "00:25:50",
+     "titre": "Expériences spirituelles, Loch Ness, Islande et mythologie"
+    },
+    {
+     "t": "00:31:37",
+     "titre": "Cortex préfrontal dorsolatéral, persévérance, victoire et stratégie"
+    },
+    {
+     "t": "00:36:27",
+     "titre": "Gestion de l'énergie, leadership et dynamique d'équipe"
+    },
+    {
+     "t": "00:40:56",
+     "titre": "Addiction, évaluation des défis, quête de sens et fleuve Yukon"
+    },
+    {
+     "t": "00:47:23",
+     "titre": "Peur et faune sauvage : grands requins blancs et ours"
+    },
+    {
+     "t": "00:54:22",
+     "titre": "Prouver le contraire aux sceptiques, colère et tour de Grande-Bretagne"
+    },
+    {
+     "t": "00:57:55",
+     "titre": "Colère contre soi-même et se dépasser pour autrui : fils et père"
+    },
+    {
+     "t": "01:08:58",
+     "titre": "Prochains défis, argent et contribution aux autres"
+    },
+    {
+     "t": "01:15:29",
+     "titre": "Énergie sombre vs claire, autodiscipline et tribu Yaminawa"
+    },
+    {
+     "t": "01:24:11",
+     "titre": "Enjeux d'un défi, ultra-endurance et gestion des pensées négatives"
+    },
+    {
+     "t": "01:33:29",
+     "titre": "Blessures à la langue, Islande, berserkers et perspective à la troisième personne"
+    },
+    {
+     "t": "01:38:28",
+     "titre": "Tolérance à la douleur, inoculation au stress et exposition au froid"
+    },
+    {
+     "t": "01:45:48",
+     "titre": "Entraînement de la force"
+    },
+    {
+     "t": "01:49:38",
+     "titre": "Processus vs résultat et adaptabilité psychologique"
+    },
+    {
+     "t": "01:55:07",
+     "titre": "Effet Cyclope, vision tunnel, fleuve Yukon et seiches"
+    },
+    {
+     "t": "02:02:02",
+     "titre": "Caféine, nicotine, alpha-GPC, créatine et usage des compléments"
+    },
+    {
+     "t": "02:11:59",
+     "titre": "Musculation, réserve de force et performance d'endurance"
+    },
+    {
+     "t": "02:20:26",
+     "titre": "Relations proches, inquiétude, accomplir l'inaccessible et gratitude"
+    },
+    {
+     "t": "02:29:13",
+     "titre": "Le héros absurde et le plaisir trouvé dans l'effort"
+    },
+    {
+     "t": "02:31:14",
+     "titre": "Sourire, motivation par la colère et animaux totems"
+    },
+    {
+     "t": "02:41:37",
+     "titre": "Conclusion et soutiens du podcast"
+    }
+   ]
   }
  ],
- "failed": {
-  "https://www.hubermanlab.com/episode/unlocking-persistent-motivation-and-extreme-resilience-ross-edgley": 1
- }
+ "failed": {}
 }

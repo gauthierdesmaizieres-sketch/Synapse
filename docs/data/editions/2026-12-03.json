@@ -1,0 +1,449 @@
+{
+ "date": "2026-12-03",
+ "generated": "2026-12-03T04:33:24+00:00",
+ "domains": [
+  {
+   "id": "chimie",
+   "label": "Chimie",
+   "emoji": "⚗️",
+   "color": "#0ea5e9"
+  },
+  {
+   "id": "biochimie",
+   "label": "Biochimie",
+   "emoji": "🧬",
+   "color": "#8b5cf6"
+  },
+  {
+   "id": "medicaments",
+   "label": "Médicaments",
+   "emoji": "💊",
+   "color": "#ef4444"
+  },
+  {
+   "id": "muscu",
+   "label": "Musculation",
+   "emoji": "🏋️",
+   "color": "#f97316"
+  },
+  {
+   "id": "nutrition",
+   "label": "Nutrition",
+   "emoji": "🥗",
+   "color": "#22c55e"
+  },
+  {
+   "id": "neuro",
+   "label": "Neuro & sommeil",
+   "emoji": "🧠",
+   "color": "#ec4899"
+  },
+  {
+   "id": "longevite",
+   "label": "Longévité",
+   "emoji": "⏳",
+   "color": "#14b8a6"
+  },
+  {
+   "id": "physique",
+   "label": "Physique & astro",
+   "emoji": "🔭",
+   "color": "#6366f1"
+  },
+  {
+   "id": "exotique",
+   "label": "Hors sentiers",
+   "emoji": "🧭",
+   "color": "#a16207"
+  }
+ ],
+ "digest": "• Le cuivre et l'oxygène modifient chimiquement et agrègent une protéine clé liée aux plaques d'Alzheimer.\n• Découverte d'un mécanisme de photomécanophore couplant la force mécanique et la lumière dans le ferrocène.\n• Synthèse réussie d'un [6]cumulène stable grâce à des groupes alkyles volumineux de type tert-butyle.\n• L'association vitamine D et entraînement améliore modestement la force d'extension du genou sans modifier la masse grasse.\n• Le sommeil humain et des primates se synchronise avec les cycles de gravité lunisolaire indépendamment de la lumière.",
+ "items": [
+  {
+   "id": "url:https://phys.org/news/2026-12-copper-oxygen-protein-amyloid-linked.html",
+   "kind": "vulga",
+   "title": "Copper and oxygen damage a protein that normally keeps amyloid linked to Alzheimer's from clumping",
+   "summary": "Copper, an essential metal ion in the human body, can trigger chemical reactions that alter protein structure and function. A collaborative research team led by KAIST has uncovered how reactions involving copper and oxygen (O₂) cause a protein to undergo chemical modifications, aggregate and lose its biological function.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/kaist-reveals-how-copp-1.jpg",
+   "url": "https://phys.org/news/2026-12-copper-oxygen-protein-amyloid-linked.html",
+   "source": "Phys.org",
+   "date": "2026-12-02",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "chimie",
+   "ai": "Des chercheurs ont découvert que les réactions entre le cuivre et l'oxygène altèrent la structure d'une protéine empêchant l'agrégation des amyloïdes. Cette modification chimique fait perdre sa fonction biologique à la protéine, offrant de nouvelles pistes de compréhension sur la maladie d'Alzheimer."
+  },
+  {
+   "id": "doi:10.1021/jacs.6c20544",
+   "kind": "paper",
+   "title": "Concerted Photochemical and Mechanical Activation of Ferrocene: A Photomechanophore Paradigm",
+   "summary": "Ferrocene is a benchmark metallocene known for its robust chemical stability. Yet, mechanical activation of ferrocene or its irradiation when heavily distorted by strain leads to Fe–cyclopentadienyl bond scission. However, a direct link between simultaneous mechanical force transduction and photoactivation has never been established.",
+   "image": null,
+   "url": "https://doi.org/10.1021/jacs.6c20544",
+   "source": "Journal of the American Chemical Society",
+   "date": "2026-12-01",
+   "tags": [],
+   "oa": {
+    "url": "https://doi.org/10.1021/jacs.6c20544",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "chimie",
+   "ai": "Une étude démontre que l'énergie mécanique pré-stockée dans le ligand d'un ferrocène abaisse la barrière d'activation pour le clivage de liaison induit par la lumière. Ce concept novateur de photomécanophore ouvre la voie à la conception de nouveaux matériaux photo-responsifs contrôlables."
+  },
+  {
+   "id": "doi:10.1002/anov.70044",
+   "kind": "paper",
+   "title": "The Synthesis of a Stable [6]Cumulene",
+   "summary": "The synthetic evolution of even [n]cumulenes is presented, which culminates in the formation and study of the stable [6]cumulene [6] t Bu. The instability of even [n]cumulenes is hypothesized to arise from the effects of the endgroups, in which bulky aryl endgroups (3,5‐ di ‐ tert ‐butylphenyl) are ineffective at protection, while bulky…",
+   "image": null,
+   "url": "https://doi.org/10.1002/anov.70044",
+   "source": "Angewandte Chemie Novit",
+   "date": "2026-11-30",
+   "tags": [],
+   "oa": {
+    "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/anov.70044",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "chimie",
+   "ai": "La synthèse du [6]tBu a permis d'isoler un [6]cumulène stable à l'ambiance grâce à l'utilisation de groupes alkyles tert-butyle volumineux. Cette structure présente la plus faible alternance de longueur de liaison jamais observée pour un cumulène, permettant d'explorer les propriétés de la β-carbyne."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-greek-yogurt-leftovers-yield-ingredients.html",
+   "kind": "vulga",
+   "title": "Greek yogurt leftovers could yield ingredients that feed beneficial gut bacteria",
+   "summary": "The growing demand for Greek yogurt has brought a challenge for dairy processors: what to do with the large quantities of acid whey left behind during production.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/turning-a-dairy-byprod.jpg",
+   "url": "https://phys.org/news/2026-12-greek-yogurt-leftovers-yield-ingredients.html",
+   "source": "Phys.org",
+   "date": "2026-12-02",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "biochimie",
+   "ai": "La production croissante de yaourt grec génère de grandes quantités de petit-lait acide dont les sous-produits pourraient être valorisés pour nourrir les bonnes bactéries intestinales. Cette approche offre une solution écologique pour le recyclage des déchets industriels."
+  },
+  {
+   "id": "doi:10.1038/s41467-026-80203-6",
+   "kind": "paper",
+   "title": "Evolution of origin sequence and recognition for licensing of eukaryotic DNA replication",
+   "summary": "The large size of eukaryotic chromosomes necessitates that the initiation of DNA replication occurs at numerous origins of DNA replication. In S. cerevisiae , origins are highly DNA sequence-specific and are recognized by the Origin Recognition Complex (ORC).",
+   "image": null,
+   "url": "https://doi.org/10.1038/s41467-026-80203-6",
+   "source": "Nature Communications",
+   "date": "2026-11-30",
+   "tags": [],
+   "oa": {
+    "url": "https://www.nature.com/articles/s41467-026-80203-6_reference.pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "biochimie",
+   "ai": "L'analyse structurelle des origines de réplication de l'ADN chez la levure Yarrowia lipolytica révèle une grande plasticité des interactions protéine-ADN avec le complexe ORC et Cdc6. Ces structures éclairent l'évolution des mécanismes de reconnaissance de l'initiation de la réplication chez les eucaryotes."
+  },
+  {
+   "id": "doi:10.1016/j.celrep.2026.118375",
+   "kind": "paper",
+   "title": "Translation initiation on naturally occurring circular RNAs requires the 43S pre-initiation complex and eIF4A",
+   "summary": "Eukaryotic circular RNAs (circRNAs) perform a wide variety of functions. A subset of circRNAs has been demonstrated to undergo translation in vivo . However, few insights exist on the underlying translation mechanisms. Here, we elucidate the basis of translation initiation for two naturally occurring circRNAs, circMbl and circSfl.",
+   "image": null,
+   "url": "https://doi.org/10.1016/j.celrep.2026.118375",
+   "source": "Cell Reports",
+   "date": "2026-12-01",
+   "tags": [],
+   "oa": {
+    "url": "https://doi.org/10.1016/j.celrep.2026.118375",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "biochimie",
+   "ai": "Des analyses sur des ARN circulaires (circRNAs) naturels montrent que leur traduction nécessite le complexe pré-initiation 43S et le facteur eIF4A. Cette traduction s'appuie sur un mécanisme de balayage à partir de zones riches en adénine et uracile."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-revealing-cancer-drug-unstable-chromosomes.html",
+   "kind": "vulga",
+   "title": "Revealing how a type of cancer drug can cause unstable chromosomes",
+   "summary": "PARP inhibitors are a type of drug used to treat people with inherited breast, ovarian and prostate cancer caused by mutations in the BRCA1 or BRCA2 genes. They can form an important part of a person's treatment plan.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/revealing-how-a-type-o.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-revealing-cancer-drug-unstable-chromosomes.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-02",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "medicaments",
+   "ai": "Les inhibiteurs de PARP sont des médicaments anticancéreux utilisés contre les mutations BRCA1/2, mais ils peuvent provoquer une instabilité chromosomique. Comprendre ce mécanisme permet d'optimiser leur utilisation dans les plans de traitement oncologique."
+  },
+  {
+   "id": "doi:10.1001/jama.2026.17036",
+   "kind": "paper",
+   "title": "Anticoagulation Monotherapy vs Antiplatelet Monotherapy After Transcatheter Aortic Valve Implant: The ACASA-TAVI Randomized Clinical Trial.",
+   "summary": "Importance: Transcatheter aortic valve implant (TAVI) is increasingly being performed in younger and healthier patients with severe aortic valve stenosis. Antithrombotic therapy after TAVI is a key element of optimizing valve durability and clinical outcomes.",
+   "image": null,
+   "url": "https://doi.org/10.1001/jama.2026.17036",
+   "source": "JAMA",
+   "date": "2026-12-01",
+   "tags": [
+    "Essai randomisé"
+   ],
+   "oa": {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13527644/",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "medicaments",
+   "ai": "Un essai clinique randomisé portant sur 360 participants a comparé une monothérapie par anticoagulant oral direct à une monothérapie par aspirine après une pose de valve aortique (TAVI). L'étude évalue l'efficacité et la sécurité à 12 mois pour optimiser la durabilité de la valve."
+  },
+  {
+   "id": "doi:10.1016/s1474-4422(26)00336-4",
+   "kind": "paper",
+   "title": "Safety and efficacy of daily oral edaravone (FNP122) in patients with amyotrophic lateral sclerosis (ADORE): a multicentre, double-blind, phase 3, randomised controlled trial.",
+   "summary": "Oral edaravone was well tolerated but did not significantly slow functional decline versus placebo over 48 weeks. These results do not support its use at the tested dose for modifying disease progression in the general amyotrophic lateral sclerosis population and highlight the need for the development of more effective therapeutic…",
+   "image": null,
+   "url": "https://doi.org/10.1016/s1474-4422(26)00336-4",
+   "source": "The Lancet. Neurology",
+   "date": "2026-12-01",
+   "tags": [
+    "Essai randomisé"
+   ],
+   "oa": null,
+   "domain": "medicaments",
+   "ai": "Cet essai clinique de phase 3 mené auprès de patients atteints de sclérose latérale amyotrophique a évalué l'efficacité et la sécurité d'une formulation orale quotidienne d'édaravone (FNP122). L'étude vise à réduire le stress oxydatif responsable de la neurodégénérescence sur une période prolongée."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-brain-healthy-age.html",
+   "kind": "vulga",
+   "title": "Exercises that challenge your balance could help keep your brain healthy as you age",
+   "summary": "Could challenging your balance while strengthening your muscles help keep your brain healthy as you age?",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/senior-strength-traini-1.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-brain-healthy-age.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-01",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "muscu",
+   "ai": "Intégrer des exercices stimulant l'équilibre aux entraînements de renforcement musculaire pourrait contribuer à préserver la santé cognitive avec l'âge. Cette approche combine stimulation motrice et neuroprotection."
+  },
+  {
+   "id": "doi:10.1093/nutrit/nuaf264",
+   "kind": "paper",
+   "title": "Effects of Vitamin D Supplementation in Combination With Exercise Training on Body Composition and Muscular Strength in Adults: A Systematic Review and Dose-Response Meta-Analysis of Randomized Controlled Trials.",
+   "summary": "Vitamin D supplementation combined with exercise increases 25(OH)D levels but does not improve body composition more than exercise alone. Overall, muscular strength was not significantly affected; however, modest improvements were observed in knee extension strength and handgrip strength, particularly in older adults and those receiving…",
+   "image": null,
+   "url": "https://doi.org/10.1093/nutrit/nuaf264",
+   "source": "Nutrition reviews",
+   "date": "2026-12-01",
+   "tags": [
+    "Méta-analyse"
+   ],
+   "oa": null,
+   "domain": "muscu",
+   "ai": "Une méta-analyse de 28 études incluant 1675 participants montre que combiner la supplémentation en vitamine D à l'exercice augmente significativement les niveaux de 25(OH)D (WMD, 34,11 nmol/L) et améliore légèrement la force d'extension du genou. Aucun effet significatif n'a en revanche été observé sur la masse grasse ou la masse maigre."
+  },
+  {
+   "id": "doi:10.1093/ajrccm/aamag446",
+   "kind": "paper",
+   "title": "High-intensity interval training in interstitial lung disease: a randomized controlled trial.",
+   "summary": "HIIT did not result in greater improvements in exercise endurance than MICT in people with fILD. HIIT was safe and well-tolerated, and may serve as an alternative to MICT in people with fILD. Clinical",
+   "image": null,
+   "url": "https://doi.org/10.1093/ajrccm/aamag446",
+   "source": "American journal of respiratory and critical care medicine",
+   "date": "2026-12-01",
+   "tags": [
+    "Essai randomisé"
+   ],
+   "oa": {
+    "url": "https://europepmc.org/articles/PMC13808757",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "muscu",
+   "ai": "Un essai contrôlé randomisé sur 131 patients atteints de fibrose pulmonaire a comparé le HIIT à l'entraînement continu modéré (MICT) lors d'une réadaptation. Les deux méthodes ont entraîné des améliorations cliniques similaires de la tolérance à l'effort sans effet indésirable."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-diets-early-weight-loss-protein.html",
+   "kind": "vulga",
+   "title": "Crash diets may double the share of early weight loss that comes from protein, study finds",
+   "summary": "Curtin University researchers, in collaboration with the University of Aberdeen's Rowett Institute, have found that severe calorie restriction can increase the amount of protein lost during weight loss, highlighting the importance of protecting the body's lean tissue.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/international-research-3.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-diets-early-weight-loss-protein.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-01",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "nutrition",
+   "ai": "Des chercheurs ont mis en évidence qu'une restriction calorique sévère peut doubler la proportion de perte de poids provenant de la masse protéique corporelle. Ces résultats soulignent la nécessité de protéger les tissus maigres lors des régimes stricts."
+  },
+  {
+   "id": "doi:10.1002/ejsc.70284",
+   "kind": "paper",
+   "title": "Effects of Combined Blood Flow Restriction and Inter-Effort Recovery Hypoxia On Repeated-Sprint Performance And Physiological Responses: A Randomized And Single-Blinded Crossover Trial.",
+   "summary": "We investigated the acute effects of local and/or systemic hypoxia on performance and psycho-physiological responses during repeated cycle sprints. Eleven physically active young adults (six men, five women) performed four sessions on separate days, each involving three sets of five 5-s all-out efforts on a cycle ergometer (25 seconds…",
+   "image": null,
+   "url": "https://doi.org/10.1002/ejsc.70284",
+   "source": "European journal of sport science",
+   "date": "2026-12-01",
+   "tags": [
+    "Essai randomisé"
+   ],
+   "oa": {
+    "url": "https://europepmc.org/articles/PMC13739465",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "nutrition",
+   "ai": "Une étude croisée menée sur 11 adultes actifs a examiné les effets d'une restriction du flux sanguin et d'une hypoxie de récupération sur des sprints répétés. L'hypoxie induit une baisse de la saturation en oxygène mais augmente la ventilation et la consommation d'oxygène."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-disrupting-immune-cell-clock-worsen.html",
+   "kind": "vulga",
+   "title": "Disrupting an immune-cell clock may worsen early amyloid buildup at the brain's borders",
+   "summary": "Like garbage disposals in a kitchen's plumbing system, immune cells in the brain are responsible for clearing toxic proteins. When the plumbing gets clogged, unwanted material like amyloid-beta plaques builds up, leading to neurodegenerative diseases such as Alzheimer's disease (AD).",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2019/1-braincells.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-disrupting-immune-cell-clock-worsen.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-02",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "neuro",
+   "ai": "L'altération de l'horloge biologique des cellules immunitaires cérébrales accélère l'accumulation précoce de plaques amyloïdes. Ce dysfonctionnement aggrave le risque de développer des pathologies neurodégénératives comme la maladie d'Alzheimer."
+  },
+  {
+   "id": "doi:10.1073/pnas.2612981123",
+   "kind": "paper",
+   "title": "Sleep timing is associated with lunar gravity",
+   "summary": "Biological rhythms are fundamental to survival, synchronizing physiological and behavioral processes like the sleep–wake cycle with predictable environmental cycles like the solar day. Whether human sleep is modulated by the Moon remains controversial, with no consensus on the underlying synchronizing cue.",
+   "image": null,
+   "url": "https://doi.org/10.1073/pnas.2612981123",
+   "source": "Proceedings of the National Academy of Sciences",
+   "date": "2026-12-01",
+   "tags": [],
+   "oa": {
+    "url": "https://doi.org/10.1073/pnas.2612981123",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "neuro",
+   "ai": "L'analyse de 12 597 nuits de sommeil chez l'humain et des primates montre que l'endormissement se décale en fonction des cycles de gravité lunisolaire. Cette synchronisation géophysique persiste même chez des singes isolés de la lumière lunaire."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-dementia-fall-elevated-persists.html",
+   "kind": "vulga",
+   "title": "Dementia rates fall after stroke, but elevated risk persists",
+   "summary": "Dementia rates among people who have survived a stroke have declined over the past two decades, but stroke survivors continue to face a higher risk of developing dementia than people who have not had a stroke, according to a study published in Neurology.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2024/dementia-1.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-dementia-fall-elevated-persists.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-02",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "longevite",
+   "ai": "Les taux de démence chez les survivants d'AVC ont diminué au cours des deux dernières décennies, bien que le risque reste supérieur à celui de la population générale. Cette baisse reflie de meilleurs soins post-AVC malgré une vulnérabilité persistante."
+  },
+  {
+   "id": "doi:10.1111/acel.70871",
+   "kind": "paper",
+   "title": "Cellular Senescence as a Therapeutic Target in Osteoarthritis: Insights From Preclinical Gene Therapy Studies.",
+   "summary": "Osteoarthritis (OA) is one of the most common age-associated degenerative joint diseases. It is defined by progressive cartilage destruction but also involves chronic synovial inflammation, aberrant subchondral bone remodeling, meniscal degeneration, and other whole-joint changes.",
+   "image": null,
+   "url": "https://doi.org/10.1111/acel.70871",
+   "source": "Aging cell",
+   "date": "2026-12-01",
+   "tags": [
+    "Revue"
+   ],
+   "oa": {
+    "url": "https://europepmc.org/articles/PMC13813020",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "longevite",
+   "ai": "La sénescence cellulaire contribue à la dégradation du cartilage et à l'inflammation dans l'arthrose, une maladie articulaire dégénérative liée à l'âge. Des approches précliniques de thérapie génique ciblent ces cellules sénescentes pour tenter de limiter les dommages tissulaires."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-cell-analysis-metabolic-fluorescence-imaging.html",
+   "kind": "vulga",
+   "title": "Whole-cell analysis could make metabolic fluorescence imaging faster and more accurate",
+   "summary": "Cells contain naturally fluorescent molecules that can reveal how they produce and use energy. Fluorescence lifetime imaging microscopy (FLIM) can measure changes in metabolic cofactors such as NADH and NADPH without fluorescent labels.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/whole-cell-analysis-co.jpg",
+   "url": "https://phys.org/news/2026-12-cell-analysis-metabolic-fluorescence-imaging.html",
+   "source": "Phys.org",
+   "date": "2026-12-02",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "physique",
+   "ai": "L'analyse à l'échelle cellulaire par microscopie de fluorescence de durée de vie (FLIM) permet de mesurer les cofacteurs métaboliques comme le NADH sans recourir à des marqueurs fluorescents. Cette technique optimise la rapidité et la précision de l'imagerie métabolique."
+  },
+  {
+   "id": "doi:10.3847/1538-4357/aeb6ae",
+   "kind": "paper",
+   "title": "Charting the Galactic Underworld. I. Comprehensive Simulations of the Kinematics, Rates, and Demographics of Milky Way Black Holes",
+   "summary": "With upcoming data from Roman, Gaia DR4, and spectroscopic surveys, we will soon have an unprecedented dataset of Milky Way black holes (BHs) to constrain their formation and evolution. To prepare, we simulate the intrinsic population of Milky Way BHs with cogsworth, self-consistently accounting for their binary evolution (with COSMIC)…",
+   "image": null,
+   "url": "https://doi.org/10.3847/1538-4357/aeb6ae",
+   "source": "The Astrophysical Journal",
+   "date": "2026-11-30",
+   "tags": [],
+   "oa": {
+    "url": "https://iopscience.iop.org/article/10.3847/1538-4357/aeb6ae/pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "physique",
+   "ai": "Des simulations informatiques estiment qu'environ 1,7 × 10⁸ trous noirs se sont formés dans la Voie lactée, dont 91 % sont isolés. La distribution de ces astres dépend fortement des interactions binaires et des sursauts de supernova."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-11-politeness-solidarity-ordinary-people-ancient.html",
+   "kind": "vulga",
+   "title": "Politeness and solidarity among ordinary people in ancient Egyptian society",
+   "summary": "Were the ancient Egyptians polite out of obligation or out of self-interest? This is the central question of the book '(Im)politeness in Ancient Egypt,' published by Brill and co-edited by Aurore Motte, a research fellow in the Department of Egyptology at the University of Liège, and Victoria Almansa-Villatoro, an assistant professor at…",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/politeness-and-solidar.jpg",
+   "url": "https://phys.org/news/2026-11-politeness-solidarity-ordinary-people-ancient.html",
+   "source": "Phys.org",
+   "date": "2026-11-30",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "exotique",
+   "ai": "Un ouvrage co-édité par des chercheurs analyse les motivations derrière la politesse et la solidarité dans l'Égypte ancienne. L'étude questionne si ces comportements relevaient de l'obligation sociale ou de l'intérêt personnel."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-wildfire-pollution-overseas-significantly-affect.html",
+   "kind": "vulga",
+   "title": "Wildfire pollution from overseas can significantly affect UK air quality",
+   "summary": "Wildfire smoke can travel thousands of miles across national borders, making a significant contribution to air pollution in parts of the U.K., new research has found.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2022/wildfire-smoke.jpg",
+   "url": "https://phys.org/news/2026-12-wildfire-pollution-overseas-significantly-affect.html",
+   "source": "Phys.org",
+   "date": "2026-12-02",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "exotique",
+   "ai": "De nouvelles recherches démontrent que la fumée des feux de forêt transportée sur de longues distances transfrontalières altère significativement la qualité de l'air au Royaume-Uni. Ce phénomène souligne l'impact global de la pollution atmosphérique par les incendies."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-virologist-virus-resistant-rice.html",
+   "kind": "vulga",
+   "title": "Plant virologist's work leads to virus-resistant rice",
+   "summary": "Collaboration between scientists in Kenya and at Washington State University could help breed rice that better resists the staple crop's most common virus in Africa.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/a-kenyan-researcher-st.jpg",
+   "url": "https://phys.org/news/2026-12-virologist-virus-resistant-rice.html",
+   "source": "Phys.org",
+   "date": "2026-12-02",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "exotique",
+   "ai": "Une collaboration scientifique entre le Kenya et l'Université Washington State a permis de développer des variétés de riz résistantes au virus le plus répandu de cette culture en Afrique. Cette avancée protège une denrée alimentaire de base."
+  }
+ ]
+}
