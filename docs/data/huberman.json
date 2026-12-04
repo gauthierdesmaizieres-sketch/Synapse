@@ -1,6 +1,89 @@
 {
  "episodes": [
   {
+   "id": "https://www.hubermanlab.com/episode/essentials-how-to-build-physical-fitness-and-endurance-andy-galpin",
+   "title": "Essentials: How to Build Physical Fitness & Endurance | Dr. Andy Galpin",
+   "url": "https://www.hubermanlab.com/episode/essentials-how-to-build-physical-fitness-and-endurance-andy-galpin",
+   "date": "2026-12-03",
+   "duration": 2251,
+   "resume": "Dans cet épisode, le Dr Andy Galpin détaille les stratégies et protocoles scientifiques permettant d'optimiser la condition physique, la santé cardiovasculaire et l'endurance. Il explique comment structurer différents types d'exercices, allant des très courtes bouffées d'effort (« exercise snacks ») et entraînements par intervalles à haute intensité (HIIT), jusqu'aux sessions de longue durée à intensité modérée. En intégrant ces diverses zones d'intensité dans sa routine hebdomadaire, on développe à la fois sa capacité aérobie maximale, sa tolérance tissulaire et sa santé métabolique globale.",
+   "points": [
+    "Les « exercise snacks » (efforts maximaux de 20 secondes) permettent d'améliorer la forme cardiorespiratoire sans nécessiter de séances d'entraînement complètes.",
+    "Pour maximiser les bénéfices du HIIT, il est crucial d'atteindre une intensité réellement proche de 100 % de son effort maximal lors de chaque série.",
+    "Le protocole d'endurance « Sugarcane » offre un défi stimulant pour repousser la tolérance à la fatigue et mesurer ses progrès.",
+    "L'endurance de longue durée (Zone 2) peut s'effectuer sous forme de circuits d'exercices légers pour réduire la monotonie tout en entraînant la résistance tissulaire.",
+    "Le VO2 max est l'un des indicateurs les plus puissants de la longévité et s'améliore idéalement en combinant travail de sprint, effort aérobie maximal et fondation d'endurance modérée."
+   ],
+   "protocoles": [
+    {
+     "quoi": "Exercise Snacks (Colations d'exercice)",
+     "comment": "Effectuer 20 secondes d'effort maximal (ex. monter des escaliers à toute vitesse ou vélo d'assaut). Répéter environ 1 fois toutes les 4 heures ou 3 fois par semaine."
+    },
+    {
+     "quoi": "HIIT classique (30s effort / 30s repos)",
+     "comment": "Réaliser des intervalles de 30 secondes d'effort maximal suivis de 30 secondes de repos complet. Effectuer au moins 4 séries, 1 à 2 fois par semaine."
+    },
+    {
+     "quoi": "Protocole d'endurance « Sugarcane »",
+     "comment": "Tour 1: Parcourir la distance maximale en 2 min (ex: 400 m), puis 2 min de repos. Tour 2: Parcourir à nouveau 400 m le plus vite possible (noter le temps, ex: 2 min 05s), puis 2 min de repos. Tour 3: Faire un effort sur la durée du tour 2 (2 min 05s) et tenter de dépasser la distance initiale."
+    },
+    {
+     "quoi": "Puissance aérobie maximale (VO2 Max)",
+     "comment": "Effectuer un effort continu et intense sur une durée de 5 à 10 minutes (ex. course de 1 mile ou rameur), 1 à 2 fois par semaine."
+    },
+    {
+     "quoi": "Endurance de longue durée (Zone 2)",
+     "comment": "Réaliser 60 à 120 minutes par semaine d'effort continu modéré (randonnée lestée, vélo, course ou circuits d'exercices au poids du corps) à un rythme permettant la respiration nasale."
+    }
+   ],
+   "chapitres": [
+    {
+     "t": "00:00:00",
+     "titre": "Andy Galpin"
+    },
+    {
+     "t": "00:00:20",
+     "titre": "Endurance ; Outil : « Exercise Snacks »"
+    },
+    {
+     "t": "00:03:19",
+     "titre": "Choix des exercices et intensité"
+    },
+    {
+     "t": "00:06:34",
+     "titre": "Sprints, séries, HIIT, fréquence cardiaque maximale, durée, repos et protocole hebdomadaire"
+    },
+    {
+     "t": "00:11:21",
+     "titre": "Outil : Protocole d'endurance « Sugarcane »"
+    },
+    {
+     "t": "00:16:26",
+     "titre": "Outil : Puissance aérobie maximale, entraînement et choix des exercices"
+    },
+    {
+     "t": "00:18:29",
+     "titre": "Outil : Endurance de longue durée, entraînement, circuits, fatigue et travail respiratoire"
+    },
+    {
+     "t": "00:23:33",
+     "titre": "Endurance de longue durée : durée et programmation"
+    },
+    {
+     "t": "00:28:28",
+     "titre": "Entraînement combiné hebdomadaire, flexibilité métabolique et longévité"
+    },
+    {
+     "t": "00:31:27",
+     "titre": "Outil : Entraînement mixte à l'endurance, exemple du semi-marathon"
+    },
+    {
+     "t": "00:36:55",
+     "titre": "Remerciements"
+    }
+   ]
+  },
+  {
    "id": "https://www.hubermanlab.com/episode/male-and-female-differences-in-memory-dr-larry-cahill",
    "title": "Male and Female Differences in Memory | Dr. Larry Cahill",
    "url": "https://www.hubermanlab.com/episode/male-and-female-differences-in-memory-dr-larry-cahill",

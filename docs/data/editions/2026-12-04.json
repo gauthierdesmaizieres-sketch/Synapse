@@ -1,0 +1,455 @@
+{
+ "date": "2026-12-04",
+ "generated": "2026-12-04T14:02:21+00:00",
+ "domains": [
+  {
+   "id": "chimie",
+   "label": "Chimie",
+   "emoji": "⚗️",
+   "color": "#0ea5e9"
+  },
+  {
+   "id": "biochimie",
+   "label": "Biochimie",
+   "emoji": "🧬",
+   "color": "#8b5cf6"
+  },
+  {
+   "id": "medicaments",
+   "label": "Médicaments",
+   "emoji": "💊",
+   "color": "#ef4444"
+  },
+  {
+   "id": "muscu",
+   "label": "Musculation",
+   "emoji": "🏋️",
+   "color": "#f97316"
+  },
+  {
+   "id": "nutrition",
+   "label": "Nutrition",
+   "emoji": "🥗",
+   "color": "#22c55e"
+  },
+  {
+   "id": "neuro",
+   "label": "Neuro & sommeil",
+   "emoji": "🧠",
+   "color": "#ec4899"
+  },
+  {
+   "id": "longevite",
+   "label": "Longévité",
+   "emoji": "⏳",
+   "color": "#14b8a6"
+  },
+  {
+   "id": "physique",
+   "label": "Physique & astro",
+   "emoji": "🔭",
+   "color": "#6366f1"
+  },
+  {
+   "id": "exotique",
+   "label": "Hors sentiers",
+   "emoji": "🧭",
+   "color": "#a16207"
+  }
+ ],
+ "digest": "• Chimie & Matériaux : La conductivité d'un MOF au vanadium augmente de près de 5 ordres de grandeur par oxydation topotactique, et la RMN operando révèle un transfert protonique intrinsèque dans UiO-66.\n• Biochimie & Génétique : Les premiers assemblages T2T complets chez des jumelles monozygotes dévoilent des divergences structurales inédites, tandis que Cytomarker optimise le profilage d'anticorps à partir de l'ARN-seq.\n• Médicaments & Cardiologie : L'essai international AMUNDSEN teste l'évolocumab avant angioplastie (cible LDL < 55 mg/dL), alors que les statines montrent une modification des plaques d'athérome indépendante du cholestérol.\n• Musculation & Entraînement : Une méta-analyse bayésienne (4 308 participants) confirme que le HIIT offre le plus fort gain de VO2max, pendant que la musculation s'affirme comme levier thérapeutique contre la dépression.\n• Santé & Neurosciences : L'asymétrie des rythmes à 9 Hz est identifiée comme cause de l'héminégligence post-AVC, et une étude révèle que plus de 20 % des échanges ChatGPT concernent la santé.",
+ "items": [
+  {
+   "id": "url:https://phys.org/news/2026-12-overturn-year-assumption-sensors-chemical.html",
+   "kind": "vulga",
+   "title": "New calculations overturn a 50-year-old assumption about how sensors measure chemical concentrations",
+   "summary": "While preparing his lecture notes, Farshid Jafarpour stumbled upon something he had long taken for granted. But this time, he began to question it. He soon realized that an assumption he had been teaching his students was wrong.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/new-calculations-show.jpg",
+   "url": "https://phys.org/news/2026-12-overturn-year-assumption-sensors-chemical.html",
+   "source": "Phys.org",
+   "date": "2026-12-04",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "chimie",
+   "ai": "Des calculs inédits remettent en question un postulat vieux de 50 ans sur la mesure des concentrations chimiques par les capteurs. Cette découverte invite à réévaluer la modélisation théorique de la cinétique des capteurs."
+  },
+  {
+   "id": "doi:10.1021/jacs.6c13778",
+   "kind": "paper",
+   "title": "Intranodal Proton Hopping in Nearly Defect-Free UiO-66: Evidence from Operando Nuclear Magnetic Resonance and Machine Learning-Accelerated Enhanced Sampling",
+   "summary": "Proton mobility in metal-organic frameworks (MOFs) is frequently attributed to defects or guest molecules, leaving the intrinsic behavior of pristine frameworks unresolved. Here, we combine operando 1H MAS NMR, DFT-NMR calculations, and machine learning-accelerated molecular dynamics simulations to characterize water-framework…",
+   "image": null,
+   "url": "https://doi.org/10.1021/jacs.6c13778",
+   "source": "Journal of the American Chemical Society",
+   "date": "2026-12-02",
+   "tags": [],
+   "oa": {
+    "url": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv-2025-2fln9",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "chimie",
+   "ai": "Une étude par RMN operando et dynamique moléculaire démontre une mobilité protonique intranodale intrinsèque dans le MOF UiO-66 sans défauts. Ce mécanisme assisté par les linkers montre que la structure n'est pas un simple support inerte."
+  },
+  {
+   "id": "doi:10.1039/d6sc06052h",
+   "kind": "paper",
+   "title": "Enhancing electronic conductivity and solvent accessible porosity via oxidative deinsertion in a vanadium catecholate framework",
+   "summary": "Three-dimensional metal-organic frameworks (MOFs) that combine high electronic conductivity with porosity remain rare because the structural features that promote charge transport often compromise porosity.",
+   "image": null,
+   "url": "https://doi.org/10.1039/d6sc06052h",
+   "source": "Chemical Science",
+   "date": "2026-12-02",
+   "tags": [],
+   "oa": {
+    "url": "https://pubs.rsc.org/sc/article-pdf/doi/10.1039/d6sc06052h/14934507/d6sc06052h.pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "chimie",
+   "ai": "L'oxydation topotactique d'un réseau organométallique au vanadium extrait ses cations bloquants, augmentant sa conductivité de près de 5 ordres de grandeur jusqu'à 0,4 S cm⁻¹. Cette approche concilie pour la première fois haute conductivité et porosité libérée."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-earth-major-oxygen-left-modern.html",
+   "kind": "vulga",
+   "title": "Earth's first major rise in oxygen may have left traces in modern proteins",
+   "summary": "Over billions of years, Earth's changing atmosphere may have left clues in the proteins of organisms alive today, according to a study published in the journal Nature Communications.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/nasa-funded-study-find.jpg",
+   "url": "https://phys.org/news/2026-12-earth-major-oxygen-left-modern.html",
+   "source": "Phys.org",
+   "date": "2026-12-03",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "biochimie",
+   "ai": "La première hausse majeure de l'oxygène atmosphérique aurait laissé des empreintes décelables dans les protéines des organismes actuels. Cette signature moléculaire permet de retracer l'adaptation évolutive du vivant à l'oxygénation terrestre."
+  },
+  {
+   "id": "doi:10.1016/j.crmeth.2026.101674",
+   "kind": "paper",
+   "title": "Interactive design and validation of antibody panels using single-cell RNA-seq atlases",
+   "summary": "Single-cell RNA sequencing (scRNA-seq) can identify novel markers of cellular variation suitable for profiling with spatial and suspension antibody-based technologies. However, augmenting antibody panels with scRNA-seq-nominated markers is difficult due to multiple experimental and biological constraints.",
+   "image": null,
+   "url": "https://doi.org/10.1016/j.crmeth.2026.101674",
+   "source": "Cell Reports Methods",
+   "date": "2026-12-01",
+   "tags": [],
+   "oa": {
+    "url": "https://doi.org/10.1016/j.crmeth.2026.101674",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "biochimie",
+   "ai": "Les plateformes Cytomarker et Scribe permettent de concevoir et valider à haut débit des panneaux d'anticorps issus de l'ARN-seq cellule unique. La méthode a été validée expérimentalement sur plus de 3,5 millions de cellules immunitaires."
+  },
+  {
+   "id": "doi:10.1038/s41421-026-00940-2",
+   "kind": "paper",
+   "title": "Complete and haplotype-resolved maps of genomic and epigenetic discordance in monozygotic twins",
+   "summary": "Telomere-to-telomere (T2T) assemblies are indispensable for the accurate detection of genetic variation and for resolving complex repetitive regions. Monozygotic (MZ) twins provide a powerful model for studying de novo mutations (DNMs) and epigenetic variation; however, comprehensive haplotype-resolved analyses integrating structural…",
+   "image": null,
+   "url": "https://doi.org/10.1038/s41421-026-00940-2",
+   "source": "Cell Discovery",
+   "date": "2026-12-01",
+   "tags": [],
+   "oa": {
+    "url": "https://www.nature.com/articles/s41421-026-00940-2.pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "biochimie",
+   "ai": "Des assemblages génomiques T2T résolus par haplotype chez des jumelles monozygotes révèlent une inversion de 800 kb et des dérives épigénétiques centromériques. Cette carte complète met en lumière une divergence d'inactivation du chromosome X chez des jumelles identiques."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-statins-composition-atherosclerotic-plaques-independently.html",
+   "kind": "vulga",
+   "title": "Statins alter the composition of atherosclerotic plaques independently of cholesterol lowering",
+   "summary": "Novel radiomic analyses presented at EACVI 2026 indicate that long-term statin treatment changes the composition of atherosclerotic plaques independently of cholesterol lowering.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2015/atherosclero.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-statins-composition-atherosclerotic-plaques-independently.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-04",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "medicaments",
+   "ai": "Des analyses radiomiques montrent que le traitement au long cours par statines modifie la composition des plaques d'athérome indépendamment de la baisse du cholestérol. Cela met en évidence un effet cardioprotecteur propre à cette classe médicamenteuse."
+  },
+  {
+   "id": "doi:10.1001/jamapsychiatry.2026.2658",
+   "kind": "paper",
+   "title": "Serial Ketamine Infusions for Treatment-Resistant Bipolar Depression: A Randomized Clinical Trial.",
+   "summary": "Importance: Antidepressant efficacy of intravenous (IV) ketamine has been demonstrated in major depressive disorder; however, the efficacy and safety of ketamine for bipolar depression remain largely unknown, with limited data available in this specific population.",
+   "image": null,
+   "url": "https://doi.org/10.1001/jamapsychiatry.2026.2658",
+   "source": "JAMA psychiatry",
+   "date": "2026-12-01",
+   "tags": [
+    "Essai randomisé"
+   ],
+   "oa": {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13539437/",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "medicaments",
+   "ai": "Cet essai clinique randomisé en double aveugle a évalué l'efficacité de 4 perfusions de kétamine contre le midazolam chez des patients souffrant de dépression bipolaire résistante. L'étude mesure l'évolution de la sévérité dépressive sur l'échelle MADRS à 14 jours."
+  },
+  {
+   "id": "doi:10.1001/jama.2026.17302",
+   "kind": "paper",
+   "title": "LDL Cholesterol Lowering With Evolocumab Before Percutaneous Coronary Intervention for Acute Myocardial Infarction: The AMUNDSEN Randomized Clinical Trial.",
+   "summary": "Importance: Proprotein convertase subtilisin-kexin type 9 (PCSK9) inhibition is recommended as second- or third-line lipid-lowering therapy after myocardial infarction (MI), resulting in prolonged periods of inadequate low-density lipoprotein cholesterol (LDL-C) control.",
+   "image": null,
+   "url": "https://doi.org/10.1001/jama.2026.17302",
+   "source": "JAMA",
+   "date": "2026-12-01",
+   "tags": [
+    "Essai randomisé"
+   ],
+   "oa": {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13526255/",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "medicaments",
+   "ai": "L'essai clinique AMUNDSEN a évalué l'injection d'évolocumab avant angioplastie coronarienne chez 2 161 patients en infarctus aigu du myocarde. L'objectif était d'obtenir rapidement un cholestérol LDL inférieur à 55 mg/dL avec au moins 50 % de baisse."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-weights-ease-depression-evidence-clinical.html",
+   "kind": "vulga",
+   "title": "Can lifting weights ease depression? What the evidence from clinical trials shows",
+   "summary": "Lifting weights can build muscle in your arms and also support the cognitive strength of the organ enclosed in your skull. Studies have time and again linked exercise to a range of physical and psychological benefits.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/strength-training-may.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-weights-ease-depression-evidence-clinical.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-03",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "muscu",
+   "ai": "L'entraînement en musculation renforce la masse musculaire tout en améliorant les capacités cognitives et en atténuant la dépression. Les données des essais cliniques confirment son utilité thérapeutique pour la santé mentale."
+  },
+  {
+   "id": "doi:10.52082/jssm.2026.950",
+   "kind": "paper",
+   "title": "Effects of Exercise Type and Dose on Cardiorespiratory Fitness in Children and Adolescents: A Systematic Review and Bayesian Multilevel Network Meta-Analysis.",
+   "summary": "Cardiorespiratory fitness (CRF), commonly assessed using maximal oxygen uptake (VO2max), is an important health marker in children and adolescents. We compared the effects of different exercise types and examined dose-response associations with CRF.",
+   "image": null,
+   "url": "https://doi.org/10.52082/jssm.2026.950",
+   "source": "Journal of sports science & medicine",
+   "date": "2026-12-01",
+   "tags": [
+    "Méta-analyse"
+   ],
+   "oa": {
+    "url": "https://www.jssm.org/hfpdf.php?volume=25&issue=4&page=950",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "muscu",
+   "ai": "Une méta-analyse bayésienne sur 52 essais (4 308 jeunes) montre que le HIIT apporte la plus forte amélioration du VO2max (gain moyen de 2,50). Une durée d'environ 40 minutes par session maximise ces bénéfices cardiorespiratoires."
+  },
+  {
+   "id": "doi:10.1002/jcsm.70428",
+   "kind": "paper",
+   "title": "Sarcopenia Assessment in Patients Post Metabolic Surgery With Suboptimal Weight Loss and Outcomes of Subsequent Liraglutide 3.0 mg.",
+   "summary": "Using measures of muscle mass and strength adjusted for BM, BMI and BFM, a high sarcopenic risk profile was observed in post-MBS at baseline. Despite liraglutide 3.0 mg resulting in a reduction of total muscle mass, relative muscle and physical functioning were preserved when using weight-adjusted indexes.",
+   "image": null,
+   "url": "https://doi.org/10.1002/jcsm.70428",
+   "source": "Journal of cachexia, sarcopenia and muscle",
+   "date": "2026-12-01",
+   "tags": [
+    "Essai randomisé"
+   ],
+   "oa": {
+    "url": "https://europepmc.org/articles/PMC13797324",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "muscu",
+   "ai": "Une analyse secondaire sur 43 patients post-chirurgie bariatrique a évalué le risque de sarcopénie sous 24 semaines de liraglutide 3,0 mg contre placebo. L'étude apporte des données précieuses sur le maintien de la masse maigre et de la force musculaire sous GLP-1."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-high-fat-diet-aging-memory.html",
+   "kind": "vulga",
+   "title": "High-fat diet may leave a lasting 'aging memory' in the liver's repair cells",
+   "summary": "Metabolic stress, often associated with obesity and excessive dietary fat intake, can lead to fat accumulation, oxidative stress, mitochondrial dysfunction and chronic inflammation in the liver. These changes can contribute to cellular aging and impaired tissue repair.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/high-fat-diet-may-leav.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-high-fat-diet-aging-memory.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-01",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "nutrition",
+   "ai": "Un régime riche en graisses induirait une mémoire de vieillissement cellulaire persistante dans les cellules hépatiques de réparation. Ce stress métabolique altère à long terme la régénération du foie et la fonction mitochondriale."
+  },
+  {
+   "id": "doi:10.1371/journal.pone.0363546",
+   "kind": "paper",
+   "title": "The association between Lipoprotein A and high-risk plaque features on coronary CT angiography (CCTA): A systematic review and meta-analysis.",
+   "summary": "Elevated Lp(a) is significantly associated with HRP features on CCTA, which may indicate heightened cardiovascular risk beyond stenosis severity.",
+   "image": null,
+   "url": "https://doi.org/10.1371/journal.pone.0363546",
+   "source": "PloS one",
+   "date": "2026-12-01",
+   "tags": [
+    "Méta-analyse"
+   ],
+   "oa": {
+    "url": "https://europepmc.org/articles/PMC13823013",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "nutrition",
+   "ai": "Une méta-analyse de 11 études associe des taux élevés de lipoprotéine(a) à la présence de plaques coronariennes à haut risque au scanner, doublant le risque d'atténuation plaque (OR 2,19). Ces résultats confirment le rôle athérogène propre de la Lp(a)."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-fluorescent-dye-surgeons-nerves.html",
+   "kind": "vulga",
+   "title": "Fluorescent dye could help surgeons see the nerves they need to save",
+   "summary": "A fluorescent dye developed by scientists at Oregon Health & Science University may improve outcomes for a delicate type of surgery. The dye, described in a study published in the journal Nature Biomedical Engineering, is the result of more than a decade of research that started with a straightforward problem in surgery: distinguishing…",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2023/surgeons.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-fluorescent-dye-surgeons-nerves.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-04",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "neuro",
+   "ai": "Un colorant fluorescent novateur permet aux chirurgiens d'identifier clairement les structures nerveuses durant des interventions complexes. Cette technologie aide à éviter les lésions nerveuses involontaires et améliore la précision opératoire."
+  },
+  {
+   "id": "doi:10.7554/elife.107993.3",
+   "kind": "paper",
+   "title": "Asymmetric neural entrainment at resonance frequencies underlies unilateral spatial neglect",
+   "summary": "Unilateral spatial neglect (USN) is a common consequence of right-hemisphere stroke, traditionally attributed to structural lesions and dysfunctional attention networks. However, the brain is fundamentally a rhythmic and dynamical system, and how disrupted neural synchronization underlies USN remains unknown.",
+   "image": null,
+   "url": "https://doi.org/10.7554/elife.107993.3",
+   "source": "eLife",
+   "date": "2026-11-30",
+   "tags": [],
+   "oa": {
+    "url": "https://doi.org/10.7554/elife.107993.3",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "neuro",
+   "ai": "L'héminégligence spatiale post-AVC découle d'une asymétrie d'entraînement des rythmes cérébraux à 9 Hz, causée par une réponse exagérée de l'hémisphère sain. Ce dysfonctionnement résonantiel modifie le couplage alpha-gamma et le flux d'information interhémisphérique."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-reveals-insights-alzheimer-variation-dementia.html",
+   "kind": "vulga",
+   "title": "Research reveals new insights into Alzheimer's variation and dementia risk in Parkinson's disease",
+   "summary": "Why do Alzheimer's and Parkinson's diseases progress differently from one person to the next?",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/mayo-clinic-research-r.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-reveals-insights-alzheimer-variation-dementia.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-03",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "longevite",
+   "ai": "De nouvelles données apportent des explications sur la variabilité de la maladie d'Alzheimer et du risque de démence chez les patients atteints de Parkinson. Ces découvertes visent à mieux comprendre les trajectoires individuelles de neurodégénérescence."
+  },
+  {
+   "id": "doi:10.1016/s1474-4422(26)00317-0",
+   "kind": "paper",
+   "title": "Dravet syndrome: clinical features across the lifespan, molecular findings, and therapeutic approaches.",
+   "summary": "Dravet syndrome is a prototypical genetic developmental and epileptic encephalopathy, caused by pathogenic variants in the sodium channel alpha-1 subunit gene (SCN1A) in 95% of individuals.",
+   "image": null,
+   "url": "https://doi.org/10.1016/s1474-4422(26)00317-0",
+   "source": "The Lancet. Neurology",
+   "date": "2026-12-01",
+   "tags": [
+    "Revue"
+   ],
+   "oa": {
+    "url": "https://doi.org/10.1016/s1474-4422(26)00317-0",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "longevite",
+   "ai": "Le syndrome de Dravet est une encéphalopathie épileptique sévère causée dans 95 % des cas par des mutations du gène SCN1A. L'émergence des oligonucléotides antisens et de la thérapie génique ouvre de nouvelles pistes thérapeutiques ciblées."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-physicists-supersolid-crystals-strongly-interacting.html",
+   "kind": "vulga",
+   "title": "Physicists create supersolid crystals from strongly interacting excitons",
+   "summary": "In contrast with liquids, solid materials generally retain their shape. At the quantum level, however, some materials can combine properties of solids and liquids, exhibiting unusual states of matter. Supersolids are materials that combine an ordered arrangement of particles with superfluid behavior.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/physicists-create-supe.jpg",
+   "url": "https://phys.org/news/2026-12-physicists-supersolid-crystals-strongly-interacting.html",
+   "source": "Phys.org",
+   "date": "2026-12-04",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "physique",
+   "ai": "Des physiciens ont créé un cristal supersolide à partir d'excitons en forte interaction. Cet état quantique associe une organisation cristalline régulière à une superfluidité sans aucune viscosité."
+  },
+  {
+   "id": "doi:10.1103/lhlp-4klx",
+   "kind": "paper",
+   "title": "Laplace space for cosmological correlators",
+   "summary": "Deep inside the horizon, every cosmological mode oscillates as a flat-space plane wave. A Laplace transform turns this fact into a general method: it resolves each curved-space mode into a superposition of plane waves dressed by a kernel that encodes the spacetime geometry, field content and dynamics, collapsing the time integrals onto…",
+   "image": null,
+   "url": "https://doi.org/10.1103/lhlp-4klx",
+   "source": "Physical Review Letters",
+   "date": "2026-12-03",
+   "tags": [],
+   "oa": {
+    "url": "https://arxiv.org/pdf/2606.27309",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "physique",
+   "ai": "L'utilisation de l'espace de Laplace simplifie le calcul des corrélateurs cosmologiques en convertissant les modes en ondes planes de l'espace plat. Cette méthode unifiée résout de manière analytique les intégrales temporelles de l'univers primitif."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-uv-lidar-temperature-middle-atmosphere.html",
+   "kind": "vulga",
+   "title": "UV LIDAR for continuous wind and temperature measurements in the middle atmosphere",
+   "summary": "Weather forecasts and climate simulations place different demands on measurement data. Weather models need current data to capture the state of the atmosphere as accurately as possible. Climate models, by contrast, require long-term measurements from widely distributed locations to map large-scale correlations.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/a-helicopter-transport.jpg",
+   "url": "https://phys.org/news/2026-12-uv-lidar-temperature-middle-atmosphere.html",
+   "source": "Phys.org",
+   "date": "2026-12-02",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "exotique",
+   "ai": "Un système LIDAR UV permet de mesurer en continu la température et les Vents dans la moyenne atmosphère. Ces données d'observation enrichissent les prévisions météorologiques et les modèles climatiques globaux."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-evidence-abridged-survey-tool-sexual.html",
+   "kind": "vulga",
+   "title": "New study provides evidence for an abridged survey tool to assess sexual victimization",
+   "summary": "Short forms of the Sexual Experiences Survey-Victimization (SES-V), the best available tool for measuring and assessing sexual exploitation among adults over age 18, has been developed and tested among 1,103 adults, with the findings published in The Journal of Sex Research.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2025/therapy-1.jpg",
+   "url": "https://phys.org/news/2026-12-evidence-abridged-survey-tool-sexual.html",
+   "source": "Phys.org",
+   "date": "2026-12-01",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "exotique",
+   "ai": "Une version raccourcie du questionnaire SES-V a été validée auprès de 1 103 adultes pour mesurer la victimisation sexuelle. Cet outil simplifié permet une évaluation plus rapide et précise lors des enquêtes de terrain."
+  },
+  {
+   "id": "url:https://techxplore.com/news/2026-12-people-chatgpt-millions-conversations.html",
+   "kind": "vulga",
+   "title": "What are people asking ChatGPT? Researchers examine millions of conversations",
+   "summary": "More than 1 in 5 ChatGPT conversations analyzed by Rutgers researchers touched on health-related topics, including emotional support.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/using-chatgpt.jpg",
+   "url": "https://techxplore.com/news/2026-12-people-chatgpt-millions-conversations.html",
+   "source": "Tech Xplore",
+   "date": "2026-12-03",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "exotique",
+   "ai": "L'analyse de millions de conversations ChatGPT par des chercheurs montre que plus d'un échange sur cinq concerne des questions de santé ou de soutien émotionnel. Ce constat souligne l'usage croissant de l'IA comme support psychologique informel."
+  }
+ ]
+}
