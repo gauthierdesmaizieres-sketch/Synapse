@@ -1,0 +1,358 @@
+{
+ "date": "2026-12-07",
+ "generated": "2026-12-07T16:35:03+00:00",
+ "domains": [
+  {
+   "id": "chimie",
+   "label": "Chimie",
+   "emoji": "⚗️",
+   "color": "#0ea5e9"
+  },
+  {
+   "id": "biochimie",
+   "label": "Biochimie",
+   "emoji": "🧬",
+   "color": "#8b5cf6"
+  },
+  {
+   "id": "medicaments",
+   "label": "Médicaments",
+   "emoji": "💊",
+   "color": "#ef4444"
+  },
+  {
+   "id": "muscu",
+   "label": "Musculation",
+   "emoji": "🏋️",
+   "color": "#f97316"
+  },
+  {
+   "id": "nutrition",
+   "label": "Nutrition",
+   "emoji": "🥗",
+   "color": "#22c55e"
+  },
+  {
+   "id": "neuro",
+   "label": "Neuro & sommeil",
+   "emoji": "🧠",
+   "color": "#ec4899"
+  },
+  {
+   "id": "longevite",
+   "label": "Longévité",
+   "emoji": "⏳",
+   "color": "#14b8a6"
+  },
+  {
+   "id": "physique",
+   "label": "Physique & astro",
+   "emoji": "🔭",
+   "color": "#6366f1"
+  },
+  {
+   "id": "exotique",
+   "label": "Hors sentiers",
+   "emoji": "🧭",
+   "color": "#a16207"
+  }
+ ],
+ "digest": null,
+ "items": [
+  {
+   "id": "url:https://phys.org/news/2026-12-ai-surface-tension-droplets-faster.html",
+   "kind": "vulga",
+   "title": "Researchers use AI to measure the surface tension of droplets 100 times faster than conventional methods",
+   "summary": "Understanding how liquids behave is important to creating products people use every day, from medicines to common food products. University of Hawaiʻi at Mānoa researchers have developed an artificial intelligence tool that can measure a key property of liquids more than 100 times faster than conventional methods.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/uh-mnoa-researchers-us.jpg",
+   "url": "https://phys.org/news/2026-12-ai-surface-tension-droplets-faster.html",
+   "source": "Phys.org",
+   "date": "2026-12-07",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "chimie"
+  },
+  {
+   "id": "doi:10.1126/science.aei2385",
+   "kind": "paper",
+   "title": "Practical synthesis of chetomin-type alkaloids",
+   "summary": "The fungal natural product (+)-chetomin is a bis-epidithiodiketopiperazine (ETP) alkaloid studied for its anticancer therapeutic potential. It is the defining member of the chetomin-type family, which includes some of the most complex ETP derivatives known.",
+   "image": null,
+   "url": "https://doi.org/10.1126/science.aei2385",
+   "source": "Science",
+   "date": "2026-12-03",
+   "tags": [],
+   "oa": {
+    "url": "https://doi.org/10.26434/chemrxiv.15005235/v1",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "chimie"
+  },
+  {
+   "id": "doi:10.1021/jacs.6c21646",
+   "kind": "paper",
+   "title": "Concise Chemoenzymatic Total Synthesis of 14-Membered Cyclophane-Type Peptides",
+   "summary": "14-Membered cyclophane-type peptide alkaloids are a structurally unique class of ribosomally synthesized and post-translationally modified peptides (RiPPs) with diverse biological activities. Limited supply of these plant-derived natural products and challenging chemical synthesis have precluded systematic biological evaluation.",
+   "image": null,
+   "url": "https://doi.org/10.1021/jacs.6c21646",
+   "source": "Journal of the American Chemical Society",
+   "date": "2026-12-06",
+   "tags": [],
+   "oa": {
+    "url": "https://doi.org/10.1021/jacs.6c21646",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "chimie"
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-bitter-truth-medicines-bad.html",
+   "kind": "vulga",
+   "title": "The bitter truth: Why medicines often taste so bad",
+   "summary": "Whether it's a bitter tablet, a chalky chewable or a liquid antibiotic that makes children make faces, medicines often seem deliberately designed to taste bad.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/spoon-medicine.jpg",
+   "url": "https://phys.org/news/2026-12-bitter-truth-medicines-bad.html",
+   "source": "Phys.org",
+   "date": "2026-12-04",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "biochimie"
+  },
+  {
+   "id": "doi:10.1126/sciadv.aeh9672",
+   "kind": "paper",
+   "title": "Extracellular vesicles enable circRNA delivery via in situ biogenesis and sorting",
+   "summary": "Extracellular vesicles (EVs) are promising vehicles for nucleic acid delivery, yet efficient delivery of circular RNA (circRNA) remains challenging due to inefficient loading and limited intracellular expression. Here, we establish an EV-based platform that enables efficient circRNA delivery via in situ biogenesis and sorting.",
+   "image": null,
+   "url": "https://doi.org/10.1126/sciadv.aeh9672",
+   "source": "Science Advances",
+   "date": "2026-12-04",
+   "tags": [],
+   "oa": {
+    "url": "https://www.science.org/doi/pdf/10.1126/sciadv.aeh9672?download=true",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "biochimie"
+  },
+  {
+   "id": "doi:10.1038/s41418-026-01936-x",
+   "kind": "paper",
+   "title": "Antagonistic SUMOylation and ubiquitination of ACSL4 control ferroptosis in colorectal cancer",
+   "summary": "Ferroptosis is an iron-dependent form of regulated cell death driven by lipid peroxidation and represents a therapeutic vulnerability in cancer. ACSL4 is a critical regulator of ferroptosis, yet how its activity is post-translationally regulated remains unclear.",
+   "image": null,
+   "url": "https://doi.org/10.1038/s41418-026-01936-x",
+   "source": "Cell Death and Differentiation",
+   "date": "2026-12-03",
+   "tags": [],
+   "oa": {
+    "url": "https://www.nature.com/articles/s41418-026-01936-x.pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "biochimie"
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-dose-rna-therapy-epilepsy-seizure.html",
+   "kind": "vulga",
+   "title": "Single-dose RNA therapy for epilepsy shows lasting seizure control in preclinical study",
+   "summary": "A single dose of a new therapy candidate has demonstrated long-lasting seizure control in a preclinical collaboration between FutureNeuro researchers at RCSI University of Medicine and Health Sciences and the Copenhagen-based biotech company Neumirna Therapeutics.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/injection-5.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-dose-rna-therapy-epilepsy-seizure.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-07",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "medicaments"
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-health-vagus-nerve.html",
+   "kind": "vulga",
+   "title": "Exercise supports health by training the vagus nerve",
+   "summary": "Regular exercise supports general health, including brain health, by making lasting changes to the functioning of the vagus nerve, finds a new study in mice led by University College London (UCL) researchers.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2021/exercise.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-health-vagus-nerve.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-03",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "muscu"
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-ultra-food-federal-definition-school.html",
+   "kind": "vulga",
+   "title": "Ultra-processed food gets a draft federal definition, and school meals could get more protein",
+   "summary": "For the first time, the federal government has spelled out what makes a food ultra-processed.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/ultra-processed-food-g.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-ultra-food-federal-definition-school.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-04",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "nutrition"
+  },
+  {
+   "id": "doi:10.64898/2026.12.01.26369435",
+   "kind": "paper",
+   "title": "Physiological Factors and Agreement Between Plasma Alzheimer Disease Biomarker Assays: A Within-Sample Comparison Across Six Platforms",
+   "summary": "Applying corrections for kidney function, body size and anaemia across plasma Alzheimer disease biomarker assays assumes each factor is associated with every assay alike. This cohort study tested that assumption within samples.",
+   "image": null,
+   "url": "https://doi.org/10.64898/2026.12.01.26369435",
+   "source": "medRxiv",
+   "date": "2026-12-03",
+   "tags": [
+    "Préprint"
+   ],
+   "oa": {
+    "url": "https://doi.org/10.64898/2026.12.01.26369435",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "nutrition"
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-diabetes-drug-classes-linked-parkinson.html",
+   "kind": "vulga",
+   "title": "Two diabetes drug classes linked to lower Parkinson's risk",
+   "summary": "People with a sleep disorder that causes them to physically act out their dreams have extremely high odds of later developing neurodegenerative diseases like Parkinson's. A new University of Florida study finds that two classes of medicines commonly used to treat type 2 diabetes may lower that risk.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/two-pill-bottles.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-diabetes-drug-classes-linked-parkinson.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-07",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "neuro"
+  },
+  {
+   "id": "doi:10.1016/j.sleep.2026.109413",
+   "kind": "paper",
+   "title": "Immune-related comorbidity and heredity in narcolepsy type 1 and other hypersomnolence disorders",
+   "summary": "Our findings are in line with the autoimmune hypothesis in NT1 due to increased prevalences of immune-related disorders compared to the general population. However, evidence for a possible autoimmune pathophysiology was seen in other sleep disorders as well, especially in NT2, IH and sleep apnea.",
+   "image": null,
+   "url": "https://doi.org/10.1016/j.sleep.2026.109413",
+   "source": "Sleep Medicine",
+   "date": "2026-12-03",
+   "tags": [],
+   "oa": {
+    "url": "https://www.sciencedirect.com/science/article/pii/S1389945726006520/pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "neuro"
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-diabetes-blood-biomarkers-linked-higher.html",
+   "kind": "vulga",
+   "title": "Type 2 diabetes and blood biomarkers linked to higher dementia risk",
+   "summary": "Older people with type 2 diabetes and elevated levels of certain blood biomarkers had a particularly high risk of developing dementia, according to a study from Karolinska Institutet published in eBioMedicine.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/type-2-diabetes-and-bl.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-diabetes-blood-biomarkers-linked-higher.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-04",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "longevite"
+  },
+  {
+   "id": "doi:10.1007/s11357-026-02705-x",
+   "kind": "paper",
+   "title": "Higher-normal serum sodium is associated with older biological age in young and middle-aged adults: evidence from general healthcare medical records and NHANES.",
+   "summary": "Poor hydration may be a modifiable risk factor for aging-related chronic disease. We tested whether serum sodium was associated with accelerated biological aging. We analyzed 20 years of electronic medical records from 363,286 adults (18-80 years) in Leumit Health Services, Israel, and data from 24,611 adults (18-80 years) in the…",
+   "image": null,
+   "url": "https://doi.org/10.1007/s11357-026-02705-x",
+   "source": "GeroScience",
+   "date": "2026-12-05",
+   "tags": [],
+   "oa": {
+    "url": "https://link.springer.com/content/pdf/10.1007/s11357-026-02705-x.pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "longevite"
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-magnetic-fields-expose-hidden-phase.html",
+   "kind": "vulga",
+   "title": "Magnetic fields could expose a hidden phase in quantum spin liquids",
+   "summary": "Physicists at The University of Hong Kong (HKU) have predicted how a magnetic field could reveal hidden behavior in a quantum spin liquid. Large-scale computer simulations have uncovered a state called the chiral flux phase and distinctive magnetic signals that could help experimentalists identify it in suitable materials.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/magnetic-fingerprints.jpg",
+   "url": "https://phys.org/news/2026-12-magnetic-fields-expose-hidden-phase.html",
+   "source": "Phys.org",
+   "date": "2026-12-07",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "physique"
+  },
+  {
+   "id": "doi:10.1103/srp1-24mk",
+   "kind": "paper",
+   "title": "Quantum simulation of the Sachdev-Ye-Kitaev model using time-dependent disorder in optical cavities",
+   "summary": "The Sachdev–Ye–Kitaev (SYK) model is a paradigm for extreme quantum chaos, non-Fermi-liquid behavior, and holographic matter. Yet, the dense random all-to-all interactions that characterize it are an extreme challenge for realistic laboratory realizations.",
+   "image": null,
+   "url": "https://doi.org/10.1103/srp1-24mk",
+   "source": "Physical Review Letters",
+   "date": "2026-12-03",
+   "tags": [],
+   "oa": {
+    "url": "https://arxiv.org/pdf/2411.17802",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "physique"
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-doana-national-iconic-yellow-rockrose.html",
+   "kind": "vulga",
+   "title": "Doñana National Park's iconic yellow rockrose loses ground to rosemary",
+   "summary": "One of the most iconic sights in Doñana National Park is the blanket of grayish leaves and characteristic small yellow flowers of the yellow rockrose (Halimium halimifolium). These colors are, in fact, what give the national park's shrubland ecosystem—known as \"monte blanco\"—its name.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/doana-national-parks-i.jpg",
+   "url": "https://phys.org/news/2026-12-doana-national-iconic-yellow-rockrose.html",
+   "source": "Phys.org",
+   "date": "2026-12-04",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "exotique"
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-chandra-team-machine-cosmic-images.html",
+   "kind": "vulga",
+   "title": "Chandra team uses machine learning to describe cosmic images faster",
+   "summary": "Researchers at NASA's Chandra X-ray Center have demonstrated how machine learning can make vast archives of space data easier to describe, interpret and share—with humans guiding the process.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/chandra-team-uses-mach.jpg",
+   "url": "https://phys.org/news/2026-12-chandra-team-machine-cosmic-images.html",
+   "source": "Phys.org",
+   "date": "2026-12-04",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "exotique"
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-southwest-china-millennia-due-absence.html",
+   "kind": "vulga",
+   "title": "Southwest China's 'missing millennia' may be due to absence of evidence, not evidence of absence",
+   "summary": "While civilizations along the Yellow and Yangtze rivers flourished during the mid-Holocene, areas in southwest (SW) China appear almost abandoned. No one is quite certain why so little archaeological evidence exists in SW China for this period, known as the \"missing millennia.\"",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/southwest-chinas-missi.jpg",
+   "url": "https://phys.org/news/2026-12-southwest-china-millennia-due-absence.html",
+   "source": "Phys.org",
+   "date": "2026-12-05",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "exotique"
+  }
+ ]
+}

@@ -1,6 +1,113 @@
 {
  "episodes": [
   {
+   "id": "https://www.hubermanlab.com/episode/master-focus-learning-and-creativity-vinod-menon",
+   "title": "Master Focus, Learning and Creativity | Dr. Vinod Menon",
+   "url": "https://www.hubermanlab.com/episode/master-focus-learning-and-creativity-vinod-menon",
+   "date": "2026-12-07",
+   "duration": 8056,
+   "resume": "L'épisode explore les neurosciences de l'attention, de la focalisation et de la créativité en examinant le fonctionnement du réseau de saillie, du réseau du mode par défaut et du réseau exécutif. Le Dr. Vinod Menon explique comment ces réseaux interagissent pour réguler notre concentration face aux distractions externes et internes. Il aborde également les mécanismes neuronaux sous-tendant les troubles comme le TDAH et l'autisme, ainsi que des stratégies pour améliorer la plasticité cérébrale et l'apprentissage.",
+   "points": [
+    "Le cerveau bascule constamment entre le réseau du mode par défaut (rêverie) et le réseau de saillie qui détecte les stimuli importants.",
+    "Les distractions internes, comme les ruminations ou les textos en suspens, sapent la capacité à se concentrer profondément.",
+    "Le réseau de saillie filtre les informations pertinentes pour rediriger l'attention vers l'extérieur ou l'intérieur.",
+    "Le TDAH et l'autisme impliquent des dysfonctionnements dans la dynamique de ces grands réseaux cérébraux.",
+    "La pratique de la méditation et du yoga modifie la connectivité cérébrale pour renforcer le contrôle attentionnel."
+   ],
+   "protocoles": [
+    {
+     "quoi": "Pratiquer le Yoga Nidra",
+     "comment": "À utiliser pour la transition et la récupération de l'attention, sans dose ou durée stricte mentionnée au-delà d'une session de relaxation."
+    }
+   ],
+   "chapitres": [
+    {
+     "t": "(00:00:00)",
+     "titre": "Vinod Menon"
+    },
+    {
+     "t": "(00:02:43)",
+     "titre": "Attention, pertinence personnelle, réseau de saillie"
+    },
+    {
+     "t": "(00:07:51)",
+     "titre": "Distraction, réseau du mode par défaut"
+    },
+    {
+     "t": "(00:15:30)",
+     "titre": "Distractions externes et internes, créativité"
+    },
+    {
+     "t": "(00:19:55)",
+     "titre": "RMD ; divagation mentale, rumination dépressive, réflexion"
+    },
+    {
+     "t": "(00:24:35)",
+     "titre": "Algorithmes des réseaux sociaux et engagement ; nouveauté, surprise"
+    },
+    {
+     "t": "(00:31:00)",
+     "titre": "Omission d'attention, TDAH, RMD"
+    },
+    {
+     "t": "(00:33:39)",
+     "titre": "Méditation, focus externe vs interne ; yoga"
+    },
+    {
+     "t": "(00:39:15)",
+     "titre": "États de flux, respiration, performance athlétique"
+    },
+    {
+     "t": "(00:42:24)",
+     "titre": "État réactif vs réflexif ; pensée profonde"
+    },
+    {
+     "t": "(00:48:37)",
+     "titre": "Textos, anticipation de la parole, RMD"
+    },
+    {
+     "t": "(00:52:54)",
+     "titre": "Autisme, cognition sociale ; charisme"
+    },
+    {
+     "t": "(01:00:47)",
+     "titre": "Autisme, plasticité, développement des compétences ; compromis, spécialistes"
+    },
+    {
+     "t": "(01:07:55)",
+     "titre": "Tuteur IA, pensée critique"
+    },
+    {
+     "t": "(01:10:03)",
+     "titre": "Développement des compétences, mathématiques, troubles de l'apprentissage, anxiété liée aux maths, dyslexie"
+    },
+    {
+     "t": "(01:19:11)",
+     "titre": "Caféine, nicotine, stimulants et concentration ; effet placebo"
+    },
+    {
+     "t": "(01:26:50)",
+     "titre": "L'attention peut-elle être entraînée ?, TDAH, intérêts personnels"
+    },
+    {
+     "t": "(01:32:07)",
+     "titre": "Apprentissage personnalisé, utilisation consciente de la technologie"
+    },
+    {
+     "t": "(01:41:48)",
+     "titre": "Désactivation de l'attention et désengagement, sommeil, outil : Yoga Nidra"
+    },
+    {
+     "t": "(01:53:35)",
+     "titre": "Intelligence, processus créatif et RMD"
+    },
+    {
+     "t": "(02:03:26)",
+     "titre": "Parcours de carrière, mathématiques et biologie humaine ; cerveau artificiel"
+    }
+   ]
+  },
+  {
    "id": "https://www.hubermanlab.com/episode/essentials-how-to-build-physical-fitness-and-endurance-andy-galpin",
    "title": "Essentials: How to Build Physical Fitness & Endurance | Dr. Andy Galpin",
    "url": "https://www.hubermanlab.com/episode/essentials-how-to-build-physical-fitness-and-endurance-andy-galpin",
