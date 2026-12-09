@@ -1360,6 +1360,129 @@
      "titre": "Conclusion et soutiens du podcast"
     }
    ]
+  },
+  {
+   "id": "https://www.hubermanlab.com/episode/essentials-developing-a-rational-approach-to-supplementation-for-health-and-performance",
+   "title": "Essentials: Developing a Rational Approach to Supplementation for Health & Performance",
+   "url": "https://www.hubermanlab.com/episode/essentials-developing-a-rational-approach-to-supplementation-for-health-and-performance",
+   "date": "2026-10-22",
+   "duration": 2303,
+   "resume": "Dans cet épisode, Andrew Huberman propose un cadre méthodologique pour aborder la supplémentation de manière rationnelle, personnalisée et efficace. Il rappelle que les habitudes comportementales et la nutrition doivent toujours constituer le socle fondamental avant d'envisager des compléments ou des médicaments. L'accent est mis sur l'utilisation de molécules à ingrédient unique, testées de manière séquentielle, afin d'identifier précisément ce qui fonctionne pour ses propres besoins. En conclusion, les compléments alimentaires sont des outils puissants d'optimisation qui ne doivent jamais se substituer à une hygiène de vie saine.",
+   "points": [
+    "Les outils comportementaux et une alimentation adéquate forment la base incontournable de la santé mentale et physique.",
+    "Les formules multi-ingrédients à large spectre doivent être réservées au soutien nutritionnel de base en cas de carences ou de budget dédié.",
+    "Pour des cibles précises (sommeil, hormones, concentration), il convient de tester un seul composé à la fois pendant environ une semaine.",
+    "La mélatonine est déconseillée pour le sommeil au profit de molécules comme le thréonate de magnésium, l'apigénine ou le myo-inositol.",
+    "Un apport quotidien d'au moins 1 g d'EPA via des oméga-3 de haute qualité est le complément à ingrédient unique le plus polyvalent."
+   ],
+   "protocoles": [
+    {
+     "quoi": "Faciliter l'endormissement",
+     "comment": "Prendre du L-thréonate de magnésium (ou bisglycinate de magnésium) et/ou de l'apigénine 30 à 60 minutes avant le coucher. Tester un composé à la fois pendant une semaine avant d'envisager une combinaison."
+    },
+    {
+     "quoi": "Limiter les réveils au milieu de la nuit",
+     "comment": "Prendre 900 mg de myo-inositol avant le coucher. Éviter la théanine (100-400 mg) si vous faites des rêves trop intenses qui provoquent des réveils anxieux."
+    },
+    {
+     "quoi": "Améliorer la concentration (voie cholinergique)",
+     "comment": "Prendre 300 à 600 mg d'Alpha-GPC avant une session de travail mental intense ou un entraînement. Demi-vie de 4 à 6 heures ; éviter d'en prendre juste avant le coucher."
+    },
+    {
+     "quoi": "Soutien de la santé cardiovasculaire, de l'humeur et du cerveau",
+     "comment": "Consommer 1 à 3 g d'EPA pur par jour sous forme d'huile de poisson liquide ou en capsules (bien vérifier le dosage d'EPA et non le total d'huile de poisson)."
+    },
+    {
+     "quoi": "Optimisation hormonale avec Fadogia Agrestis",
+     "comment": "Dose maximale de 600 mg par jour avec cyclage obligatoire (ex. 8 semaines de prise et 2 semaines de pause, ou 12 semaines de prise et 4 semaines de pause) pour éviter toute toxicité cellulaire."
+    },
+    {
+     "quoi": "Optimisation de la testostérone libre avec Tongkat Ali",
+     "comment": "Prendre 200 à 600 mg par jour. Ne requiert pas de cyclage particulier, les effets s'installant progressivement sur 8 à 12 semaines."
+    }
+   ],
+   "chapitres": [
+    {
+     "t": "00:00:00",
+     "titre": "Introduction à la supplémentation"
+    },
+    {
+     "t": "00:00:12",
+     "titre": "Comportement, nutrition, suppléments et médicaments sur ordonnance"
+    },
+    {
+     "t": "00:03:16",
+     "titre": "Contexte de la supplémentation et besoins individuels"
+    },
+    {
+     "t": "00:04:44",
+     "titre": "Suppléments fondamentaux ; Outil : vitamines et minéraux"
+    },
+    {
+     "t": "00:06:20",
+     "titre": "Outil : questions sur le sommeil, la nutrition et le budget ; suppléments à large spectre"
+    },
+    {
+     "t": "00:09:45",
+     "titre": "Suppléments pour le sommeil ; Outil : timing de la caféine et des repas"
+    },
+    {
+     "t": "00:10:40",
+     "titre": "Outil : réveils nocturnes, myo-inositol, théanine et rêves intenses"
+    },
+    {
+     "t": "00:11:43",
+     "titre": "Outil : endormissement, thréonate de magnésium et apigénine"
+    },
+    {
+     "t": "00:12:58",
+     "titre": "Outil : tester les suppléments à ingrédient unique"
+    },
+    {
+     "t": "00:15:00",
+     "titre": "Mélatonine"
+    },
+    {
+     "t": "00:15:48",
+     "titre": "Soutien hormonal, comportements et nutrition"
+    },
+    {
+     "t": "00:17:05",
+     "titre": "Fadogia Agrestis : posologie et cyclage"
+    },
+    {
+     "t": "00:19:24",
+     "titre": "Tongkat Ali et testostérone libre"
+    },
+    {
+     "t": "00:20:24",
+     "titre": "Cycle menstruel et effets des suppléments"
+    },
+    {
+     "t": "00:22:41",
+     "titre": "Amélioration cognitive et concentration ; stimulants, caféine et alpha-yohimbine"
+    },
+    {
+     "t": "00:25:08",
+     "titre": "Neuromodulateurs, Alpha-GPC et L-tyrosine"
+    },
+    {
+     "t": "00:26:51",
+     "titre": "Stimulants vs neuromodulateurs ; Outil : tester les suppléments séparément"
+    },
+    {
+     "t": "00:30:19",
+     "titre": "Acides gras oméga-3 et EPA"
+    },
+    {
+     "t": "00:32:14",
+     "titre": "Protéines et substituts alimentaires"
+    },
+    {
+     "t": "00:34:44",
+     "titre": "Récapitulatif et points clés à retenir"
+    }
+   ]
   }
  ],
  "failed": {}

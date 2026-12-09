@@ -1,0 +1,449 @@
+{
+ "date": "2026-12-09",
+ "generated": "2026-12-09T18:38:50+00:00",
+ "domains": [
+  {
+   "id": "chimie",
+   "label": "Chimie",
+   "emoji": "⚗️",
+   "color": "#0ea5e9"
+  },
+  {
+   "id": "biochimie",
+   "label": "Biochimie",
+   "emoji": "🧬",
+   "color": "#8b5cf6"
+  },
+  {
+   "id": "medicaments",
+   "label": "Médicaments",
+   "emoji": "💊",
+   "color": "#ef4444"
+  },
+  {
+   "id": "muscu",
+   "label": "Musculation",
+   "emoji": "🏋️",
+   "color": "#f97316"
+  },
+  {
+   "id": "nutrition",
+   "label": "Nutrition",
+   "emoji": "🥗",
+   "color": "#22c55e"
+  },
+  {
+   "id": "neuro",
+   "label": "Neuro & sommeil",
+   "emoji": "🧠",
+   "color": "#ec4899"
+  },
+  {
+   "id": "longevite",
+   "label": "Longévité",
+   "emoji": "⏳",
+   "color": "#14b8a6"
+  },
+  {
+   "id": "physique",
+   "label": "Physique & astro",
+   "emoji": "🔭",
+   "color": "#6366f1"
+  },
+  {
+   "id": "exotique",
+   "label": "Hors sentiers",
+   "emoji": "🧭",
+   "color": "#a16207"
+  }
+ ],
+ "digest": "• Synthèse organique : des sélénuranes cationiques permettent d'obtenir directement des sels de sélénonium pour la fonctionnalisation C-H d'arènes sans activateur.\n• Conception biochimique : l'outil de diffusion RFDpoly réussit le design de novo de structures d'ARN complexes et d'assemblages nucléoprotéiques.\n• Musculation & Programmation : une méta-régression confirme une relation dose-réponse positive du volume par séance sur l'hypertrophie, mais marquée par des rendements décroissants.\n• Performance & Compléments : chez des athlètes, 20 mg/jour de PQQ améliorent la puissance pic au Wingate et atténuent significativement les courbatures à 48 h.\n• Pharmacologie : un nouvel antiviral à large spectre protège in vivo contre 19 coronavirus, tandis que la tétracycline topique accélère la guérison du loxoscélisme cutané.",
+ "items": [
+  {
+   "id": "url:https://phys.org/news/2026-12-uv-powered-treatment-chemicals-room.html",
+   "kind": "vulga",
+   "title": "UV-powered treatment breaks down two 'forever chemicals' in water at room temperature",
+   "summary": "Per- and polyfluoroalkyl substances (PFAS), the so-called \"forever chemicals,\" are now found in water and soil around the world, and exposure to them has been linked to a range of health effects in people. Getting rid of them has proved difficult for the same reason they are useful.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/breaking-down-forever-1.jpg",
+   "url": "https://phys.org/news/2026-12-uv-powered-treatment-chemicals-room.html",
+   "source": "Phys.org",
+   "date": "2026-12-09",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "chimie",
+   "ai": "Un traitement photochimique par UV permet de dégrader deux polluants éternels (PFAS) dans l'eau à température ambiante. Cette découverte ouvre une voie prometteuse pour éliminer ces molécules fluorées très stables sans recourir à des conditions thermiques extrêmes."
+  },
+  {
+   "id": "doi:10.1021/jacs.6c18929",
+   "kind": "paper",
+   "title": "Cationic Selenuranes Enable Direct Linchpin Formation in Arenes",
+   "summary": "The formation of linchpins is a powerful strategy for increasing molecular complexity. Chalcogenonium salts have become valuable intermediates for molecular diversification, owing to their exceptional chemoselectivity in arene C-H functionalization and a synthetic versatility comparable to that of halides and pseudohalides.",
+   "image": null,
+   "url": "https://doi.org/10.1021/jacs.6c18929",
+   "source": "Journal of the American Chemical Society",
+   "date": "2026-12-05",
+   "tags": [],
+   "oa": {
+    "url": "https://pubs.acs.org/jacsat/article-pdf/doi/10.1021/jacs.6c18929/69391168/jacs.6c18929.pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "chimie",
+   "ai": "La préparation directe de sels de sélénonium à partir de sélénuranes cationiques de Se(III) s'effectue sans activateur à l'air ambiant. Scalable jusqu'à 10,0 mmol (>6,2 g), ce procédé fournit des intermédiaires polyvalents pour la fonctionnalisation tardive d'arènes complexes."
+  },
+  {
+   "id": "doi:10.1021/jacs.6c20738",
+   "kind": "paper",
+   "title": "Nucleus-Independent Chemical Shifts in Disordered Nanoporous Carbons are Governed by the Long-Range Magnetic Response of the Carbon Framework",
+   "summary": "Nanoporous carbons are widely used in energy storage, gas storage, and separation technologies due to their high surface area, porosity, and electrical conductivity. Understanding atomic-scale structure is critical for interpreting performance, yet disorder greatly complicates characterization.",
+   "image": null,
+   "url": "https://doi.org/10.1021/jacs.6c20738",
+   "source": "Journal of the American Chemical Society",
+   "date": "2026-12-07",
+   "tags": [],
+   "oa": {
+    "url": "https://pubs.acs.org/jacsat/article-pdf/doi/10.1021/jacs.6c20738/69401593/jacs.6c20738.pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "chimie",
+   "ai": "Des calculs DFT démontrent que les déplacements chimiques NICS dans les carbones nanoporeux désordonnés dépendent de la susceptibilité magnétique globale du réseau. La RMN devient ainsi une sonde quantitative du désordre structural macroscopique plutôt qu'un simple indicateur de domaines aromatiques locaux."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-simpler-artificial-enzyme-nature-molecule.html",
+   "kind": "vulga",
+   "title": "Simpler artificial enzyme nearly matches nature's speed at breaking down a damaging molecule",
+   "summary": "Every organism that breathes oxygen produces a toxic byproduct called superoxide, and life depends on enzymes that destroy it almost as soon as it forms. These enzymes, called superoxide dismutases (SODs), are incredibly fast, eliminating superoxide nearly as quickly as the molecules can bump into one another.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/chemists-design-the-fa.jpg",
+   "url": "https://phys.org/news/2026-12-simpler-artificial-enzyme-nature-molecule.html",
+   "source": "Phys.org",
+   "date": "2026-12-09",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "biochimie",
+   "ai": "Une enzyme artificielle simplifiée reproduit presque la vitesse catalytique exceptionnelle des superoxyde dismutases naturelles in vitro. Cette avancée permet d'envisager des antioxydants synthétiques hautement performants capables d'éliminer rapidement les radicaux superoxydes cytotoxiques."
+  },
+  {
+   "id": "doi:10.1038/s41467-026-80040-7",
+   "kind": "paper",
+   "title": "Structural basis of translation in transcription-translation coupling",
+   "summary": "In the bacterium Escherichia coli , efficient protein expression is achieved through physical coupling between RNA polymerase (RNAP) synthesizing mRNA and the first ribosome translating it, bridged by NusG and NusA in a transcription-translation complex (TTC).",
+   "image": null,
+   "url": "https://doi.org/10.1038/s41467-026-80040-7",
+   "source": "Nature Communications",
+   "date": "2026-12-07",
+   "tags": [],
+   "oa": {
+    "url": "https://www.nature.com/articles/s41467-026-80040-7_reference.pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "biochimie",
+   "ai": "Des structures cryo-EM chez Escherichia coli révèlent les étapes dynamiques du couplage transcription-traduction médié par NusG et NusA. L'état de collision (TTC-A) applique une force mécanique sur l'ARN polymérase et bloque le ribosome, déclenchant le découplage de la machinerie."
+  },
+  {
+   "id": "doi:10.1038/s41592-026-03340-2",
+   "kind": "paper",
+   "title": "De novo design of RNA and nucleoprotein complexes",
+   "summary": "Nucleic acids fold into sequence-dependent tertiary structures and carry out diverse biological functions, much like proteins. However, although considerable advances have been made in the de novo design of protein structure and function, the same has not yet been achieved for RNA tertiary structures of similar intricacy.",
+   "image": null,
+   "url": "https://doi.org/10.1038/s41592-026-03340-2",
+   "source": "Nature Methods",
+   "date": "2026-12-07",
+   "tags": [],
+   "oa": {
+    "url": "https://www.nature.com/articles/s41592-026-03340-2.pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "biochimie",
+   "ai": "Le modèle génératif par diffusion RFDpoly permet la conception computationnelle de novo d'ARN tertiaires et de complexes nucléoprotéiques inédits. Validées par cryo-EM et SHAPE-seq, ces architectures ouvrent la voie à une ingénierie rationnelle des biopolymères d'acides nucléiques."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-antiviral-drug-common-coronavirus-variants.html",
+   "kind": "vulga",
+   "title": "New antiviral drug targets most common coronavirus variants affecting humans and animals",
+   "summary": "University of Alberta researchers have developed an antiviral compound that targets 19 of the most common coronaviruses that affect humans, cats, horses and other animals. In their recent paper in the Journal of Medicinal Chemistry, the team shows that the new drug prevents serious illness and death in mice infected with a lethal…",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/coronaviruses.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-antiviral-drug-common-coronavirus-variants.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-09",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "medicaments",
+   "ai": "Dans une étude animale menée sur des souris, un nouveau composé antiviral prévient les formes graves et la mort face à 19 coronavirus différents. Cette molécule constitue un candidat prometteur pour un traitement universel des infections à coronavirus chez l'humain et l'animal."
+  },
+  {
+   "id": "doi:10.1007/s00408-026-00969-w",
+   "kind": "paper",
+   "title": "Efficacy and Safety of Roflumilast in Bronchiectasis Patients: A Cross-Over, Double-Blinded Placebo-Controlled Trial.",
+   "summary": "Roflumilast did not improve overall quality of life in bronchiectasis but demonstrated beneficial effects on FVC and sputum MUC5AC. These findings support a potential anti-inflammatory role of roflumilast in bronchiectasis, warranting larger and longer trials.",
+   "image": null,
+   "url": "https://doi.org/10.1007/s00408-026-00969-w",
+   "source": "Lung",
+   "date": "2026-12-07",
+   "tags": [
+    "Essai randomisé"
+   ],
+   "oa": {
+    "url": "https://link.springer.com/content/pdf/10.1007/s00408-026-00969-w.pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "medicaments",
+   "ai": "Dans un essai clinique contrôlé sur la bronchectasie, le roflumilast n'améliore pas la qualité de vie (score SGRQ : -2,13 points, p = 0,502). Il induit néanmoins un gain significatif de capacité vitale forcée (+169,5 mL, p = 0,020) et diminue la mucine MUC5AC."
+  },
+  {
+   "id": "doi:10.1371/journal.pntd.0014909",
+   "kind": "paper",
+   "title": "Topical 5% tetracycline accelerates healing of dermonecrotic lesions in cutaneous loxoscelism: A multicentre randomised placebo‑controlled trial.",
+   "summary": "Adjunctive 5% topical tetracycline accelerated the healing of dermonecrotic lesions during the acute phase of cutaneous loxoscelism and was well tolerated, supporting its consideration as a low-cost adjunct to standard care.",
+   "image": null,
+   "url": "https://doi.org/10.1371/journal.pntd.0014909",
+   "source": "PLoS neglected tropical diseases",
+   "date": "2026-12-07",
+   "tags": [
+    "Essai randomisé"
+   ],
+   "oa": {
+    "url": "https://journals.plos.org/plosntds/article/file?id=10.1371/journal.pntd.0014909&type=printable",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "medicaments",
+   "ai": "Un essai clinique randomisé démontre que la tétracycline topique à 5 % appliquée dix jours accélère la cicatrisation des ulcères dus au loxoscélisme cutané. Cette approche locale et économique limite les séquelles dermo-nécrotiques consécutives aux morsures d'araignées en complément des corticoïdes."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-fodmap-diet-ease-athletes-gut.html",
+   "kind": "vulga",
+   "title": "Low-FODMAP diet could ease athletes' gut problems, study finds",
+   "summary": "Endurance athletes who struggle with stomach and bowel issues may benefit from temporarily cutting back on certain foods before training sessions or races, according to a University of the Sunshine Coast study.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/endurance-training.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-fodmap-diet-ease-athletes-gut.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-09",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "muscu",
+   "ai": "L'adoption temporaire d'un régime pauvre en FODMAP avant l'effort pourrait atténuer les troubles gastro-intestinaux fréquents chez les sportifs d'endurance. Cette stratégie nutritionnelle préventive permettrait de préserver le confort digestif et d'optimiser les performances lors d'épreuves prolongées."
+  },
+  {
+   "id": "doi:10.1007/s40279-026-02590-6",
+   "kind": "paper",
+   "title": "Is There Too Much of a Good Thing? Meta-regressions of the Effect of Per-Session Volume on Hypertrophy and Strength: A Systematic Review.",
+   "summary": "Recent research has quantified the dose-response relationship between weekly resistance training set volume and muscle hypertrophy and strength gains. However, the nature of the dose response of per-session set volume remains underexplored.",
+   "image": null,
+   "url": "https://doi.org/10.1007/s40279-026-02590-6",
+   "source": "Sports medicine (Auckland, N.Z.)",
+   "date": "2026-12-08",
+   "tags": [
+    "Revue systématique"
+   ],
+   "oa": {
+    "url": "https://sportrxiv.org/index.php/server/preprint/download/537/1148/1071",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "muscu",
+   "ai": "Une méta-régression confirme une dose-réponse positive entre le nombre de séries par séance, l'hypertrophie et le gain de force musculaire. Les modèles indiquent toutefois des rendements décroissants, suggérant qu'accumuler trop de volume au cours d'une même séance devient rapidement sous-optimal."
+  },
+  {
+   "id": "doi:10.2174/0118746098487380260922120042",
+   "kind": "paper",
+   "title": "Impact of Blood Flow Restriction Exercise on Functional Mobility in Older Adults: A Systematic Review with Meta-Analysis.",
+   "summary": "Blood Flow Restriction (BFR) is a method that uses pneumatic cuffs to partially reduce arterial circulation. This technique can be applied to both older adults and individuals with functional limitations. This study was conducted as a systematic review and meta-analysis. The PRISMA guidelines and the PICOS strategy were applied.",
+   "image": null,
+   "url": "https://doi.org/10.2174/0118746098487380260922120042",
+   "source": "Current aging science",
+   "date": "2026-12-07",
+   "tags": [
+    "Méta-analyse"
+   ],
+   "oa": null,
+   "domain": "muscu",
+   "ai": "Une méta-analyse de 6 études (143 participants) montre que l'entraînement avec restriction du flux sanguin (BFR) améliore significativement la mobilité des seniors (-0,85 seconde, p < 0,001). Cette méthode offre des bénéfices fonctionnels équivalents aux charges lourdes tout en épargnant les articulations."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-diets-crohn-disease-evidence-lacking.html",
+   "kind": "vulga",
+   "title": "Some diets might help manage Crohn's disease, but evidence lacking for ulcerative colitis",
+   "summary": "People living with Crohn's disease or ulcerative colitis are often told that what they eat can affect their disease, but a new UCLA Health review finds that only a few diets have shown benefit, and the evidence for those is limited.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2023/mediterranean-diet-1.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-diets-crohn-disease-evidence-lacking.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-09",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "nutrition",
+   "ai": "Une revue de l'UCLA souligne que seules de rares approches diététiques apportent des bénéfices limités contre la maladie de Crohn, et aucune preuve probante pour la colite ulcéreuse. Les ajustements nutritionnels ne remplacent donc pas les thérapies médicales conventionnelles de ces maladies inflammatoires."
+  },
+  {
+   "id": "doi:10.1080/15502783.2026.2760648",
+   "kind": "paper",
+   "title": "Post-supplementation performance and muscle soreness in collegiate basketball players receiving pyrroloquinoline quinone: a preliminary randomized controlled trial.",
+   "summary": "These exploratory findings require confirmation and do not establish improvement from baseline or faster physiological recovery.",
+   "image": null,
+   "url": "https://doi.org/10.1080/15502783.2026.2760648",
+   "source": "Journal of the International Society of Sports Nutrition",
+   "date": "2026-12-07",
+   "tags": [
+    "Essai randomisé"
+   ],
+   "oa": {
+    "url": "https://www.tandfonline.com/doi/pdf/10.1080/15502783.2026.2760648?needAccess=true",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "nutrition",
+   "ai": "Chez 16 basketteurs universitaires, 20 mg/jour de pyrroloquinoline quinone (PQQ) pendant 28 jours ont augmenté la puissance pic au Wingate (1025 contre 928 W, p = 0,049). La supplémentation a également réduit de manière significative les courbatures musculaires à 48 heures (-15,9 mm)."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-explores-power-brain-internal-gps.html",
+   "kind": "vulga",
+   "title": "Study explores surprising power of the brain's internal GPS system",
+   "summary": "A University of Missouri researcher has developed mathematical models suggesting that the brain's navigation systems may be capable of more than helping us find our way around.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/gps-1.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-explores-power-brain-internal-gps.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-09",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "neuro",
+   "ai": "Des modèles mathématiques indiquent que le système de navigation interne cérébral assure des fonctions de calcul bien plus vastes que le repérage spatial. Ces circuits neuronaux pourraient structurer d'autres dimensions cognitives complexes et la mémoire relationnelle."
+  },
+  {
+   "id": "doi:10.1038/s41467-026-79438-0",
+   "kind": "paper",
+   "title": "Continuous input drives motor cortical dynamics during reaching",
+   "summary": "In a departure from current models of autonomous cortical activity, we examined the effect of continuous input on the dynamic activity of motor cortical neurons throughout a reaching task using male rhesus macaques. We found a series of distinct state transitions in the firing rates of these recorded neural populations.",
+   "image": null,
+   "url": "https://doi.org/10.1038/s41467-026-79438-0",
+   "source": "Nature Communications",
+   "date": "2026-12-07",
+   "tags": [],
+   "oa": {
+    "url": "https://www.nature.com/articles/s41467-026-79438-0_reference.pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "neuro",
+   "ai": "Une étude chez le macaque révèle que les transitions d'état du cortex moteur lors du mouvement dépendent d'entrées externes continues plutôt que d'une dynamique autonome. Modélisé par des réseaux neuronaux hybrides, ce résultat modifie la compréhension du contrôle cortical de la motricité."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-short-incidental-vigorous-physical-substantially.html",
+   "kind": "vulga",
+   "title": "Short bursts of incidental vigorous physical activity may substantially lower dementia risk",
+   "summary": "Brief 1–2-minute bursts of incidental vigorous physical activity, such as stair climbing, brisk walking or carrying heavy shopping bags, may substantially lower the risk of dementia, with meaningful benefits even when the bursts are infrequent, finds a large study published online in the British Journal of Sports Medicine.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/older-woman-walking-1.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-short-incidental-vigorous-physical-substantially.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-09",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "longevite",
+   "ai": "De courts épisodes d'activité physique vigoureuse de 1 à 2 minutes au quotidien, comme monter des escaliers, réduiraient sensiblement le risque de démence. Même occasionnels, ces efforts fractionnés et intenses procurent un bénéfice neuroprotecteur mesurable accessible à tous."
+  },
+  {
+   "id": "doi:10.1038/s43587-026-01286-w",
+   "kind": "paper",
+   "title": "Regional perspectives on healthy aging across heterogeneous Asia with Taiwan as a case study.",
+   "summary": "Rapid population aging within a narrow economic development window, alongside eroding family-based care, the absence of mature long-term care infrastructure and extraordinary demographic heterogeneity, has created a complex landscape for geriatric care across Asia.",
+   "image": null,
+   "url": "https://doi.org/10.1038/s43587-026-01286-w",
+   "source": "Nature aging",
+   "date": "2026-12-08",
+   "tags": [
+    "Revue"
+   ],
+   "oa": null,
+   "domain": "longevite",
+   "ai": "Une étude consacrée au vieillissement en Asie analyse le système gériatrique de Taïwan face aux transitions démographiques ultrarapides. Elle met en lumière l'importance clé de la formation soignante et des solutions numériques pour bâtir un modèle de soins pérenne et scalable."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-scrambled-lost-black-hole-route.html",
+   "kind": "vulga",
+   "title": "Scrambled, not lost: A black-hole-inspired route to two-way quantum teleportation",
+   "summary": "In a recent Physical Review Letters (PRL) study, researchers showed theoretically that quantum information scrambling can be used to swap the collective states of two many-body systems.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/scrambled-not-lost-a-b.jpg",
+   "url": "https://phys.org/news/2026-12-scrambled-lost-black-hole-route.html",
+   "source": "Phys.org",
+   "date": "2026-12-09",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "physique",
+   "ai": "Des chercheurs démontrent théoriquement que le brouillage de l'information quantique, inspiré des trous noirs, permet d'échanger les états de deux systèmes à plusieurs corps. Ce mécanisme de téléportation quantique bidirectionnelle ouvre des perspectives novatrices pour les futurs réseaux de communication quantique."
+  },
+  {
+   "id": "doi:10.1103/h8w5-dybk",
+   "kind": "paper",
+   "title": "Equivalence principle at high energies completes the spectrum",
+   "summary": "We prove a version of the completeness hypothesis that follows from the coexistence of symmetry and gravity: tree-level gravitational scattering mandates single-particle states in all possible irreducible representations of the symmetry group constructible from a single seed charge.",
+   "image": null,
+   "url": "https://doi.org/10.1103/h8w5-dybk",
+   "source": "Physical Review Letters",
+   "date": "2026-12-08",
+   "tags": [],
+   "oa": {
+    "url": "https://arxiv.org/pdf/2605.20319",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "physique",
+   "ai": "L'application du principe d'équivalence à haute énergie prouve que la diffusion gravitationnelle engendre l'ensemble des représentations irréductibles d'un groupe de symétrie à partir d'une charge unique. Fait remarquable, ces nouveaux états émergents contribuent tous à la diffusion avec des couplages rigoureusement égaux."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-fish-farms-emerge-major-source.html",
+   "kind": "vulga",
+   "title": "Fish farms emerge as a major source of antibiotic resistance genes in rivers and lakes",
+   "summary": "Antimicrobial resistance causes over 1 million deaths globally each year by preventing the successful treatment of infections, according to the Centers for Disease Control and Prevention. And according to a new study, published in Nature Microbiology, antimicrobial resistance genes (ARGs) are leaking into the world's lakes and rivers at…",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/antibiotic-resistance-5.jpg",
+   "url": "https://phys.org/news/2026-12-fish-farms-emerge-major-source.html",
+   "source": "Phys.org",
+   "date": "2026-12-09",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "exotique",
+   "ai": "Une étude révèle que les fermes piscicoles disséminent d'importantes quantités de gènes de résistance aux antibiotiques dans les cours d'eau et les lacs. Cette pollution environnementale alimente la prolifération de superbactéries résistantes, aggravant un fardeau mondial qui dépasse déjà un million de décès annuels."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-scholars-literature-history.html",
+   "kind": "vulga",
+   "title": "How scholars are using computing to study literature and history",
+   "summary": "What can machine learning reveal about the writing style of Charles Dickens? How can thousands of historical maps help researchers understand the social effects of industrialization? And what can the humanities contribute to the rapidly evolving world of artificial intelligence?",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/computing-and-books.jpg",
+   "url": "https://phys.org/news/2026-12-scholars-literature-history.html",
+   "source": "Phys.org",
+   "date": "2026-12-08",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "exotique",
+   "ai": "L'utilisation conjointe de l'apprentissage automatique et de la cartographie ancienne permet de quantifier le style littéraire d'auteurs classiques et d'analyser l'industrialisation. Ces méthodes computationnelles offrent de nouveaux outils analytiques pour explorer l'histoire sociale et la linguistique textuelle."
+  },
+  {
+   "id": "url:https://techxplore.com/news/2026-12-realistic-outlook-manganese-based-batteries.html",
+   "kind": "vulga",
+   "title": "Realistic testing improves outlook for manganese-based batteries",
+   "summary": "Battery researchers at the Department of Energy's (DOE) Oak Ridge National Laboratory (ORNL) and Argonne National Laboratory have overturned a common misconception about the internal reactions powering manganese-based lithium-ion batteries.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/realistic-testing-impr.jpg",
+   "url": "https://techxplore.com/news/2026-12-realistic-outlook-manganese-based-batteries.html",
+   "source": "Tech Xplore",
+   "date": "2026-12-08",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "exotique",
+   "ai": "Des essais en conditions réalistes menés par l'ORNL réfutent les idées reçues concernant la dégradation interne des batteries lithium-ion à base de manganèse. Cette découverte réhabilite le manganèse en tant que composant stable, abondant et très économique pour le stockage d'énergie."
+  }
+ ]
+}
