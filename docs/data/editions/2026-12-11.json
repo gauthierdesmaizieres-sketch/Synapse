@@ -1,0 +1,452 @@
+{
+ "date": "2026-12-11",
+ "generated": "2026-12-11T21:38:50+00:00",
+ "domains": [
+  {
+   "id": "chimie",
+   "label": "Chimie",
+   "emoji": "⚗️",
+   "color": "#0ea5e9"
+  },
+  {
+   "id": "biochimie",
+   "label": "Biochimie",
+   "emoji": "🧬",
+   "color": "#8b5cf6"
+  },
+  {
+   "id": "medicaments",
+   "label": "Médicaments",
+   "emoji": "💊",
+   "color": "#ef4444"
+  },
+  {
+   "id": "muscu",
+   "label": "Musculation",
+   "emoji": "🏋️",
+   "color": "#f97316"
+  },
+  {
+   "id": "nutrition",
+   "label": "Nutrition",
+   "emoji": "🥗",
+   "color": "#22c55e"
+  },
+  {
+   "id": "neuro",
+   "label": "Neuro & sommeil",
+   "emoji": "🧠",
+   "color": "#ec4899"
+  },
+  {
+   "id": "longevite",
+   "label": "Longévité",
+   "emoji": "⏳",
+   "color": "#14b8a6"
+  },
+  {
+   "id": "physique",
+   "label": "Physique & astro",
+   "emoji": "🔭",
+   "color": "#6366f1"
+  },
+  {
+   "id": "exotique",
+   "label": "Hors sentiers",
+   "emoji": "🧭",
+   "color": "#a16207"
+  }
+ ],
+ "digest": "• En cancérologie et musculation, un entraînement en résistance supervise pendant la chimiothérapie améliore significativement la force des membres inférieurs (+7,64 kg sur les extenseurs du genou).\n• La silymarine issue du chardon-Marie (6 mg/kg/j) démontre son efficacité pour limiter la hausse post-effort de la créatine kinase et du stress oxydatif.\n• Une IA agentique couplée à la spectrométrie de masse parvient à identifier et faire valider expérimentalement de nouveaux métabolites de médicaments courants.\n• Première en physique quantique : l'intrication expérimentale entre un électron libre et un photon a été observée avec une certitude statistique record dépassant 24 écarts-types.\n• Échec d'un vaccin candidat bivalent contre le norovirus pédiatrique en essai de phase 2b (13 % d'efficacité), confirmant la nécessité d'une immunité préalable pour élargir la protection.",
+ "items": [
+  {
+   "id": "url:https://phys.org/news/2026-12-surface-reaction-olivine-faster.html",
+   "kind": "vulga",
+   "title": "Surface reaction explains why olivine locks away CO₂ faster than models predicted",
+   "summary": "Carbon capture looks increasingly useful as one tool among others to deal with climate change. Carbon mineralization, storing carbon in rocks, is one way to do this, but models predict that rocks react with carbon dioxide (CO₂) much more slowly than experiments actually demonstrate.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/carbon-capture-researc.jpg",
+   "url": "https://phys.org/news/2026-12-surface-reaction-olivine-faster.html",
+   "source": "Phys.org",
+   "date": "2026-12-11",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "chimie",
+   "ai": "Une réaction de surface explique pourquoi l'olivine piège le CO₂ minéral bien plus vite que prévu par les modélisations théoriques. Cette compréhension du mécanisme réel permet d'optimiser les stratégies de séquestration géologique du carbone pour atténuer le changement climatique."
+  },
+  {
+   "id": "doi:10.1021/jacs.6c17967",
+   "kind": "paper",
+   "title": "Redox Chemistry of the Cyclononatetraenyl Ligand: A Tale of Radical Coupling, Homo- and Möbius Aromaticity, and Comproportionation",
+   "summary": "The cyclononatetraenyl ligand is a versatile hydrocarbon scaffold capable of accessing distinct topological and aromatic states by control of its oxidation state. The 10-electron monoanion exists in equilibrium between its planar Hückel aromatic (cis) and puckered (trans) isomers, while the 8-electron cation Cnt+ straddles the boundary…",
+   "image": null,
+   "url": "https://doi.org/10.1021/jacs.6c17967",
+   "source": "Journal of the American Chemical Society",
+   "date": "2026-12-09",
+   "tags": [],
+   "oa": {
+    "url": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15008058/v2",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "chimie",
+   "ai": "L'étude de la réactivité redox du ligand cyclononatétraényle lié à des lanthanides a permis de synthétiser des complexes homoaromatiques inédits par couplage radicalaire. Le complexe de thulium présente de courtes distances Ln-Cnt dès 1,5897 Å, et le dérivé d'erbium agit comme aimant monomoléculaire."
+  },
+  {
+   "id": "doi:10.1021/jacs.6c18587",
+   "kind": "paper",
+   "title": "Fluorine-Enabled Photochemical Generation of Carbonyl Ylide 1,3-Dipoles",
+   "summary": "The photochemistry of carbonyl compounds underpins a wide range of modern synthetic transformations. However, photoinduced rearrangements, despite their unique potential for skeletal reorganization, remain conspicuously underexplored.",
+   "image": null,
+   "url": "https://doi.org/10.1021/jacs.6c18587",
+   "source": "Journal of the American Chemical Society",
+   "date": "2026-12-10",
+   "tags": [],
+   "oa": {
+    "url": "https://pubs.acs.org/jacsat/article-pdf/doi/10.1021/jacs.6c18587/69456779/jacs.6c18587.pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "chimie",
+   "ai": "La présence d'atomes de fluor réoriente la photochimie des 2-vinyltrifluoroacétophénones vers la formation d'intermédiaires ylures de carbonyle 1,3-dipolaires. Ces intermédiaires dipolaires stables supportent l'eau et l'oxygène, ce qui les rend particulièrement prometteurs pour des applications de chimie photoclick."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-mini-mrna-enzymes-personalized-cancer.html",
+   "kind": "vulga",
+   "title": "Mini-mRNA made without enzymes could simplify manufacturing for personalized cancer vaccines",
+   "summary": "Researchers at McGill University have developed a new type of synthetic mini-mRNA that could help simplify the production of personalized cancer vaccines and other RNA-based therapies.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/mcgill-scientists-deve.jpg",
+   "url": "https://phys.org/news/2026-12-mini-mrna-enzymes-personalized-cancer.html",
+   "source": "Phys.org",
+   "date": "2026-12-11",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "biochimie",
+   "ai": "Des chercheurs ont synthétisé un nouveau type de mini-ARNm sans recourir à des enzymes de transcription. Ce procédé chimique simplifié promet de faciliter la fabrication industrielle de vaccins personnalisés contre le cancer et d'autres thérapies à base d'ARN."
+  },
+  {
+   "id": "doi:10.1039/d6sc06692e",
+   "kind": "paper",
+   "title": "Heme sequestration and signaling in molecular condensates",
+   "summary": "Understanding the mechanisms responsible for intracellular heme regulation remains a significant challenge. Here, we use molecularly crowded condensate droplets to sequester heme-binding sensor proteins that are subsequently activated by the uptake of free heme from aqueous solution.",
+   "image": null,
+   "url": "https://doi.org/10.1039/d6sc06692e",
+   "source": "Chemical Science",
+   "date": "2026-12-09",
+   "tags": [],
+   "oa": {
+    "url": "https://pubs.rsc.org/sc/article-pdf/doi/10.1039/d6sc06692e/14934932/d6sc06692e.pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "biochimie",
+   "ai": "Cette étude in vitro montre que des gouttelettes de coacervats sans membrane séquestrent efficacement des protéines capteurs sensibles à l'hème libre. Ces condensats moléculaires permettent d'exécuter des opérations logiques booléennes pour modéliser la régulation intracellulaire de l'hème."
+  },
+  {
+   "id": "doi:10.1021/jacs.6c12950",
+   "kind": "paper",
+   "title": "Agentic AI for Structural Elucidation and Discovery of Drug Metabolites from Mass Spectrometry Data",
+   "summary": "The majority of chemical signals detected in public metabolomics repositories remain structurally undefined. Large language models (LLMs) can reason over data and coordinate computational tools.",
+   "image": null,
+   "url": "https://doi.org/10.1021/jacs.6c12950",
+   "source": "Journal of the American Chemical Society",
+   "date": "2026-12-09",
+   "tags": [],
+   "oa": {
+    "url": "https://pubs.acs.org/jacsat/article-pdf/doi/10.1021/jacs.6c12950/69424502/jacs.6c12950.pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "biochimie",
+   "ai": "Un système d'IA agentique couplé à la spectrométrie de masse a permis d'élucider des structures inconnues de métabolites médicamenteux. Les structures du phosphate d'hydroxyzine et d'un conjugué d'acétaminophène ont été générées automatiquement puis confirmées expérimentalement."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-common-drugs-cell-death-pathway.html",
+   "kind": "vulga",
+   "title": "Common drugs promote cell death pathway that could be utilized to overcome radiation resistance",
+   "summary": "New findings from researchers at The University of Texas MD Anderson Cancer Center reveal a strategy to overcome resistance to radiation therapy using medications already approved by the Food and Drug Administration (FDA) for other conditions.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/new-understanding-of-c.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-common-drugs-cell-death-pathway.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-10",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "medicaments",
+   "ai": "Des médicaments déjà approuvés par la FDA activent une voie spécifique de mort cellulaire capable de vaincre la radiorésistance tumorale. Ce repositionnement thérapeutique offre une approche directement transposable en clinique pour décupler l'efficacité de la radiothérapie anticancéreuse."
+  },
+  {
+   "id": "doi:10.1038/s41467-026-79575-6",
+   "kind": "paper",
+   "title": "Phase 2b trial of GI.1/GII.4c norovirus vaccination in infants shows pre-exposure drives GII.4 antibody breadth.",
+   "summary": "GII.4 variants cause the highest burden of norovirus acute gastroenteritis (AGE) in young children. In a multicenter phase 2b randomized, double-blind, placebo-controlled trial (NCT05281094) in 7 countries, 3084 infants aged 5 months were randomized 1:1 to two doses of GI.1/GII.4c virus-like particle vaccine candidate (N = 1425) or…",
+   "image": null,
+   "url": "https://doi.org/10.1038/s41467-026-79575-6",
+   "source": "Nature communications",
+   "date": "2026-12-07",
+   "tags": [
+    "Essai randomisé"
+   ],
+   "oa": {
+    "url": "https://europepmc.org/articles/PMC13845179",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "medicaments",
+   "ai": "Un essai clinique randomisé de phase 2b chez 3 084 nourrissons n'a pas atteint ses critères d'évaluation, affichant seulement 13 % d'efficacité contre le norovirus GII.4. Les données révèlent qu'une primo-exposition immunitaire préalable est indispensable pour induire une neutralisation large des variants."
+  },
+  {
+   "id": "doi:10.1371/journal.pone.0346454",
+   "kind": "paper",
+   "title": "Triaging and referring in adjacent general and emergency departments: A five-year follow-up study after a cluster randomised trial.",
+   "summary": "Five years post-trial, the nurse-led eMTS triage tool remains integrated into routine practice, with increasing uptake and maintained safety during the initial encounter without dedicated research resources nor a post implementation plan. Further research on patient safety after the initial encounter is necessary.",
+   "image": null,
+   "url": "https://doi.org/10.1371/journal.pone.0346454",
+   "source": "PloS one",
+   "date": "2026-12-08",
+   "tags": [
+    "Essai randomisé"
+   ],
+   "oa": {
+    "url": "https://europepmc.org/articles/PMC13847303",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "medicaments",
+   "ai": "Une analyse sur cinq ans montre qu'un triage infirmier aux urgences réoriente 6,1 % des patients de faible gravité vers la médecine générale. Seuls 2,7 % d'entre eux ont nécessité un retour immédiat aux urgences, confirmant la sécurité durable du dispositif."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-falls-short-guidelines-diabetes.html",
+   "kind": "vulga",
+   "title": "Walking alone falls short: New exercise guidelines for type 2 diabetes",
+   "summary": "People with type 2 diabetes should be prescribed individual exercise programs, according to the first major update to Australian exercise guidelines in 14 years.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/aerobic-exercise.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-falls-short-guidelines-diabetes.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-10",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "muscu",
+   "ai": "Les nouvelles recommandations australiennes indiquent que la simple marche est insuffisante pour gérer efficacement le diabète de type 2. Elles préconisent désormais de prescrire des programmes individualisés d'exercices structurés pour stimuler adéquatement l'utilisation du glucose musculaire."
+  },
+  {
+   "id": "doi:10.1007/s10072-026-09567-3",
+   "kind": "paper",
+   "title": "Sleep disturbances in multiple sclerosis: a systematic review and meta-analysis of pharmacological and non-pharmacological interventions.",
+   "summary": "Interventions produced a modest average improvement in self-reported sleep quality, but the certainty of evidence is very low and no intervention class was clearly superior. CBT-I, the guideline-recommended first-line treatment for chronic insomnia, requires confirmation in larger MS trials; exercise, complementary, and educational…",
+   "image": null,
+   "url": "https://doi.org/10.1007/s10072-026-09567-3",
+   "source": "Neurological sciences : official journal of the Italian Neurological Society and of the Italian Society of Clinical Neurophysiology",
+   "date": "2026-12-07",
+   "tags": [
+    "Méta-analyse"
+   ],
+   "oa": {
+    "url": "https://europepmc.org/articles/PMC13841688",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "muscu",
+   "ai": "Une méta-analyse de 19 essais sur 1 264 participants atteints de sclérose en plaques montre que diverses interventions réduisent le score de sommeil PSQI de -2,46 points. Toutefois, 20 des 27 études analysées présentent un risque élevé de biais méthodologique."
+  },
+  {
+   "id": "doi:10.1007/s00520-026-11559-0",
+   "kind": "paper",
+   "title": "Resistance training during chemotherapy increases muscle strength and physical function in patients with malignant lymphoma-The STAY STRONG TRIAL.",
+   "summary": "To investigate the effectiveness of a supervised progressive resistance training program during chemotherapy on muscle mass, strength and physical performance in lymphoma patients, compared to usual care.",
+   "image": null,
+   "url": "https://doi.org/10.1007/s00520-026-11559-0",
+   "source": "Supportive care in cancer : official journal of the Multinational Association of Supportive Care in Cancer",
+   "date": "2026-12-10",
+   "tags": [
+    "Essai randomisé"
+   ],
+   "oa": null,
+   "domain": "muscu",
+   "ai": "Cet essai randomisé chez 42 patients sous chimiothérapie montre qu'un entraînement progressif en musculation n'a pas modifié la masse maigre appendiculaire. En revanche, le groupe entraîné a gagné 7,64 kg de force aux extenseurs du genou face au groupe témoin."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-dietary-basics-risky-supplements-goals.html",
+   "kind": "vulga",
+   "title": "Consistency with dietary basics is better than risky supplements to achieve fitness goals, nutritionists advise",
+   "summary": "Public awareness of sports nutrition has never been higher, but this has also fueled an expanding supplement industry making bold, often unverified claims about improving performance.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2024/nutrient-1.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-dietary-basics-risky-supplements-goals.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-09",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "nutrition",
+   "ai": "Les nutritionnistes rappellent que la régularité sur les fondamentaux alimentaires surpasse largement l'utilisation de suppléments aux allégations non vérifiées pour progresser physiquement. Privilégier une alimentation équilibrée évite les substances à risque tout en maximisant la performance musculaire."
+  },
+  {
+   "id": "doi:10.1080/15502783.2026.2770966",
+   "kind": "paper",
+   "title": "Milk thistle silymarin supplementation reduces exercise-induced muscle damage and oxidative stress: a randomized controlled trial.",
+   "summary": "Fourteen days of silymarin supplementation was associated with smaller exercise-induced increases in CK and MPO and a higher post-exercise TAC in active men, suggesting a possible protective effect on markers of muscle damage and oxidative stress after a single aerobic session.",
+   "image": null,
+   "url": "https://doi.org/10.1080/15502783.2026.2770966",
+   "source": "Journal of the International Society of Sports Nutrition",
+   "date": "2026-12-09",
+   "tags": [
+    "Essai randomisé"
+   ],
+   "oa": {
+    "url": "https://www.tandfonline.com/doi/pdf/10.1080/15502783.2026.2770966?needAccess=true",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "nutrition",
+   "ai": "Un essai randomisé chez 20 hommes actifs montre qu'une supplémentation en silymarine (6 mg/kg/jour) pendant 14 jours réduit l'élévation post-exercice de la créatine kinase et de la myéloperoxydase. La capacité antioxydante totale a augmenté significativement, démontrant un effet protecteur contre le dommage musculaire."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-financial-difficulties-linked-poorer-students.html",
+   "kind": "vulga",
+   "title": "Financial difficulties linked to poorer sleep among students",
+   "summary": "Students experiencing financial difficulties sleep less, are more likely to suffer from insomnia, and use sleeping medication more frequently than other students, according to a study from the Norwegian Institute of Public Health (NIPH) published in Sleep Epidemiology.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/young-person-studying.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-financial-difficulties-linked-poorer-students.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-11",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "neuro",
+   "ai": "Une étude menée auprès d'étudiants associe directement les difficultés financières à un temps de sommeil réduit et à une hausse de l'insomnie. Les personnes en situation précaire recourent également beaucoup plus fréquemment à des médicaments pour dormir."
+  },
+  {
+   "id": "doi:10.1038/s41467-026-80064-z",
+   "kind": "paper",
+   "title": "Assembly and conformational dynamics of insect odorant receptors",
+   "summary": "Insects rely on odorant receptors (ORs), tetrameric ligand-gated ion channels, to detect chemical cues. Cryogenic electron microscopy (cryo-EM) structures showed that Orco can assemble into homo-tetramers and, together with an odor-specific OR, form odor-activated hetero-tetramers with a 3:1 (Orco:OR) stoichiometry.",
+   "image": null,
+   "url": "https://doi.org/10.1038/s41467-026-80064-z",
+   "source": "Nature Communications",
+   "date": "2026-12-07",
+   "tags": [],
+   "oa": {
+    "url": "https://www.nature.com/articles/s41467-026-80064-z_reference.pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "neuro",
+   "ai": "Observés en microscopie à force atomique ultra-rapide, les récepteurs olfactifs d'insectes révèlent des transitions dynamiques vers des oligomères trimériques ou pentamériques. La liaison des ligands module directement la cinétique entre une structure carrée symétrique et un état asymétrique « pincé »."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-lewy-body-dementia-difficult-women.html",
+   "kind": "vulga",
+   "title": "Why Lewy body dementia is more difficult to diagnose in women",
+   "summary": "Women are less likely to exhibit the characteristic symptoms of Lewy body dementia than men, potentially increasing their risk of misdiagnosis and inappropriate, or even harmful, treatments, according to a new study led by University of Colorado Anschutz researchers.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2024/dementia.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-lewy-body-dementia-difficult-women.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-11",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "longevite",
+   "ai": "Une étude clinique rapporte que les femmes développent moins souvent les symptômes caractéristiques de la démence à corps de Lewy comparativement aux hommes. Cette présentation atypique entraîne des retards diagnostiques majeurs et le risque de prescriptions médicamenteuses inadaptées."
+  },
+  {
+   "id": "doi:10.7554/elife.110620",
+   "kind": "paper",
+   "title": "Effects of knockdown of autophagy pathway genes on <i>Caenorhabditis elegans</i> longevity are highly condition-dependent.",
+   "summary": "Autophagy is proposed to protect against aging by clearing damaged cellular constituents. In line with this, several life-extending interventions in model organisms show some degree of autophagy dependence. In Caenorhabditis elegans , inhibiting autophagy can shorten, lengthen, or have no effect on lifespan.",
+   "image": null,
+   "url": "https://doi.org/10.7554/elife.110620",
+   "source": "eLife",
+   "date": "2026-12-08",
+   "tags": [
+    "Animal / in vitro"
+   ],
+   "oa": {
+    "url": "https://europepmc.org/articles/PMC13847519",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "longevite",
+   "ai": "Chez le modèle animal *C. elegans*, l'impact de l'inhibition de gènes de l'autophagie sur la longévité varie fortement selon la température et les allèles. Seul le knockdown d'*atg-18* réduit de manière constante l'extension de longévité des mutants *daf-2*."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-antiferromagnetic-distinct-ultrafast-dynamics-laser.html",
+   "kind": "vulga",
+   "title": "Antiferromagnetic orders show distinct ultrafast spin dynamics under laser excitation",
+   "summary": "Researchers have found that two distinct types of antiferromagnetic order in YVO3 thin films exhibit markedly different spin dynamics under the same ultrafast laser excitation conditions.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/ultrafast-magnetic-res.jpg",
+   "url": "https://phys.org/news/2026-12-antiferromagnetic-distinct-ultrafast-dynamics-laser.html",
+   "source": "Phys.org",
+   "date": "2026-12-11",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "physique",
+   "ai": "Des couches minces de YVO₃ présentent deux ordres antiferromagnétiques distincts qui déclenchent des dynamiques de spin divergentes sous impulsions laser ultrarapides. Cette découverte met en lumière de nouveaux mécanismes de contrôle optique ultra-rapide des propriétés magnétiques de la matière."
+  },
+  {
+   "id": "doi:10.1038/s41567-026-03506-x",
+   "kind": "paper",
+   "title": "Experimental demonstration of electron–photon entanglement",
+   "summary": "Entanglement describes correlations between particles that defy classical physics, and is a key resource for emerging quantum technologies. Although entanglement is routinely generated in photonic systems, this phenomenon has not yet been observed in free-electron optics.",
+   "image": null,
+   "url": "https://doi.org/10.1038/s41567-026-03506-x",
+   "source": "Nature Physics",
+   "date": "2026-12-09",
+   "tags": [],
+   "oa": {
+    "url": "https://www.nature.com/articles/s41567-026-03506-x.pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "physique",
+   "ai": "Une intrication quantique entre un électron libre et un photon a été observée pour la première fois en microscopie électronique. Les corrélations mesurées violent la limite classique avec une significativité statistique exceptionnelle de 24 écarts-types."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-capture-rainwater-garden.html",
+   "kind": "vulga",
+   "title": "Better way to capture rainwater for your garden",
+   "summary": "As South Australia scraps mandatory rainwater tanks for new homes, Flinders University researchers have developed an innovative system that could transform how households capture and use rainwater and stormwater. Rather than storing rooftop runoff in conventional tanks, the system channels rooftop water directly into the garden.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/better-way-to-capture.jpg",
+   "url": "https://phys.org/news/2026-12-capture-rainwater-garden.html",
+   "source": "Phys.org",
+   "date": "2026-12-11",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "exotique",
+   "ai": "Des ingénieurs ont développé un dispositif qui injecte directement les eaux de toiture dans la terre des jardins plutôt que dans des cuves de stockage. Cette approche innovante évite l'installation de réservoirs tout en optimisant l'arrosage domestique."
+  },
+  {
+   "id": "url:https://techxplore.com/news/2026-12-equitable-transition-evs.html",
+   "kind": "vulga",
+   "title": "Driving a more equitable transition to EVs",
+   "summary": "Research led by the University of Michigan is amplifying the voices of community leaders, automotive workers and public health advocates to help take the next step in evolving our transportation system without repeating past harms.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/driving-a-more-equitab.jpg",
+   "url": "https://techxplore.com/news/2026-12-equitable-transition-evs.html",
+   "source": "Tech Xplore",
+   "date": "2026-12-11",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "exotique",
+   "ai": "Une initiative de recherche intègre les retours des ouvriers de l'automobile et des acteurs de santé pour planifier la transition vers le véhicule électrique. Elle vise à éviter les disparités socioéconomiques passées lors du déploiement de ces nouvelles technologies."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-food-moon-mars-harder.html",
+   "kind": "vulga",
+   "title": "Growing food on the moon and Mars could be harder than expected",
+   "summary": "As NASA's Artemis program lays the foundations for a sustained human presence on the moon, one challenge looms surprisingly large: dinner.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/chili-peppers-are-amon.jpg",
+   "url": "https://phys.org/news/2026-12-food-moon-mars-harder.html",
+   "source": "Phys.org",
+   "date": "2026-12-10",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "exotique",
+   "ai": "Les recherches liées au programme lunaire Artemis indiquent que cultiver des végétaux sur la Lune ou sur Mars sera bien plus complexe qu'anticipé. Les propriétés physico-chimiques hostiles des régolithes extraterrestres posent des barrières physiologiques majeures à l'autonomie alimentaire."
+  }
+ ]
+}

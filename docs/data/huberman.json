@@ -1,6 +1,81 @@
 {
  "episodes": [
   {
+   "id": "https://www.hubermanlab.com/episode/essentials-the-science-of-meditation-and-effective-meditation-practices",
+   "title": "Essentials: How Meditation Works & Science-Based Effective Meditations",
+   "url": "https://www.hubermanlab.com/episode/essentials-the-science-of-meditation-and-effective-meditation-practices",
+   "date": "2026-12-10",
+   "duration": 2117,
+   "resume": "Cet épisode aborde les mécanismes neurobiologiques de la méditation et son impact sur le cerveau et le corps, notamment via le cortex préfrontal dorsolatéral et le réseau du mode par défaut. Andrew Huberman explique comment adapter sa pratique selon ses besoins grâce à l'équilibre entre intéroception et extéroception, ainsi qu'au contrôle de la respiration. Il détaille également les différences d'effets entre la méditation traditionnelle et les protocoles de relaxation profonde comme le Yoga Nidra ou le NSDR pour le sommeil. En conclusion, choisir délibérément une méthode méditative permet d'améliorer la flexibilité cognitive, la concentration et la régulation de l'humeur.",
+   "points": [
+    "Fermer les yeux déplace l'attention de l'extéroception vers l'intéroception en activant le cortex cingulaire antérieur et l'insula.",
+    "Un esprit qui vagabonde est généralement associé à un niveau de bonheur moindre, d'où l'intérêt de la pleine conscience pour rester engagé dans l'instant présent.",
+    "L'efficacité et la plasticité neuronale induite par la méditation reposent sur l'effort répété de recentrage de l'attention lorsque l'esprit dérive.",
+    "La respiration module l'état d'éveil : privilégier des inspirations plus longues stimule la vigilance, tandis que des expirations prolongées favorisent le calme.",
+    "Le Yoga Nidra et le NSDR sont plus efficaces que la méditation standard pour récupérer d'un manque de sommeil et réduire le cortisol."
+   ],
+   "protocoles": [
+    {
+     "quoi": "Méditation de compensation (biais intéroceptif ou extéroceptif)",
+     "comment": "Pratiquer environ 3 minutes (ou plus selon vos disponibilités) quotidiennement. Si vous êtes naturellement trop focalisé sur vos sensations internes, entraînez-vous à fixer votre attention sur un point extérieur ; si vous êtes distrait par l'environnement, fermez les yeux et concentrez-vous sur votre respiration ou vos organes internes."
+    },
+    {
+     "quoi": "Modulation de l'état d'éveil par la respiration",
+     "comment": "Avant ou pendant la méditation : pour augmenter la vigilance, réalisez des inspirations plus longues et vigoureuses que les expirations (respiration active/passive) ; pour vous apaiser, allongez et accentuez les expirations par rapport aux inspirations."
+    },
+    {
+     "quoi": "Yoga Nidra ou NSDR (Non-Sleep Deep Rest)",
+     "comment": "À réaliser à tout moment de la journée, particulièrement en cas de privation de sommeil, de réveils nocturnes ou de difficultés d'endormissement, via des enregistrements audio de scan corporel visant à désactiver le cortex préfrontal."
+    },
+    {
+     "quoi": "Méditation de transition spatio-temporelle (Space-Time Bridging)",
+     "comment": "Idéalement en extérieur ou près d'une fenêtre : fermer les yeux et se focaliser à 100 % sur l'intéroception pendant 3 respirations ; ouvrir les yeux et fixer sa main (50 % interne, 50 % externe) pendant 3 respirations ; fixer un objet à 3-5 mètres pendant 3 respirations ; fixer l'horizon lointain pendant 3 respirations ; prendre conscience de sa présence sur Terre dans l'univers pendant 3 respirations ; refermer les yeux et revenir à l'intéroception pure pendant 3 respirations."
+    }
+   ],
+   "chapitres": [
+    {
+     "t": "00:00:00",
+     "titre": "Méditation"
+    },
+    {
+     "t": "00:01:08",
+     "titre": "Brève histoire de la méditation et ses bienfaits"
+    },
+    {
+     "t": "00:05:41",
+     "titre": "Comment le cerveau interprète le corps et l'environnement"
+    },
+    {
+     "t": "00:09:28",
+     "titre": "Méditation et cerveau : faisceaux attentionnels, intéroception vs extéroception"
+    },
+    {
+     "t": "00:12:40",
+     "titre": "Réseau du mode par défaut, vagabondage de l'esprit et méditation de pleine conscience"
+    },
+    {
+     "t": "00:16:40",
+     "titre": "Outil : biais intéroceptif ou extéroceptif, le défi de la méditation"
+    },
+    {
+     "t": "00:19:15",
+     "titre": "Le recentrage de l'attention pendant la méditation"
+    },
+    {
+     "t": "00:20:21",
+     "titre": "Outils : méditations courtes, travail respiratoire cyclique vs complexe"
+    },
+    {
+     "t": "00:26:44",
+     "titre": "Méditation et sommeil, outil : Yoga Nidra, repos profond sans sommeil (NSDR)"
+    },
+    {
+     "t": "00:30:30",
+     "titre": "Choisir sa pratique méditative ; Outil : méditation de transition spatio-temporelle"
+    }
+   ]
+  },
+  {
    "id": "https://www.hubermanlab.com/episode/master-focus-learning-and-creativity-vinod-menon",
    "title": "Master Focus, Learning and Creativity | Dr. Vinod Menon",
    "url": "https://www.hubermanlab.com/episode/master-focus-learning-and-creativity-vinod-menon",
