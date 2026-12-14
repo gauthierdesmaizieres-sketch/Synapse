@@ -1,6 +1,141 @@
 {
  "episodes": [
   {
+   "id": "https://www.hubermanlab.com/episode/maximize-whole-body-health-and-vigor-with-science-daniel-lieberman",
+   "title": "Maximize Whole-Body Health & Vigor with Science | Dr. Daniel Lieberman",
+   "url": "https://www.hubermanlab.com/episode/maximize-whole-body-health-and-vigor-with-science-daniel-lieberman",
+   "date": "2026-12-14",
+   "duration": 8845,
+   "resume": "Dans cet épisode, Andrew Huberman reçoit le Dr Daniel Lieberman pour explorer la santé et la longévité sous l'angle de la biologie évolutive. Ils expliquent que la majorité des maladies chroniques modernes résultent d'une « inadéquation évolutive » entre notre organisme ajusté à l'effort et à la rareté, et notre environnement moderne saturé de confort, de sédentarité et d'aliments ultra-transformés. L'épisode souligne l'importance d'adopter une routine d'exercice équilibrée combinant cardiovasculaire et renforcement musculaire pour préserver la densité osseuse, éviter la sarcopénie et prolonger la durée de vie en bonne santé.",
+   "points": [
+    "Les maladies chroniques actuelles découlent principalement d'une inadéquation entre notre génétique ancestrale et notre mode de vie moderne.",
+    "L'être humain a évolué pour rester physiquement actif tout au long de sa vie, y compris durant le vieillissement pour soutenir sa descendance.",
+    "La musculation et le travail cardiovasculaire agissent de manière complémentaire pour protéger les os, les muscles et le système métabolique.",
+    "La respiration nasale et la mastication d'aliments durs stimulent le développement facial et favorisent une meilleure physiologie respiratoire.",
+    "Aucun supplément ou comprimé ne peut remplacer les bénéfices cumulés de l'exercice, d'un sommeil suffisant et d'une alimentation peu transformée."
+   ],
+   "protocoles": [
+    {
+     "quoi": "Entraînement cardiovasculaire et musculaire combiné",
+     "comment": "Pratiquer environ 150 minutes par semaine d'exercice cardiovasculaire modéré (ex. marche rapide, course) couplées à 2 séances hebdomadaires de renforcement musculaire (10 à 12 répétitions par série) pour maintenir la masse musculaire et la densité osseuse avec l'âge."
+    },
+    {
+     "quoi": "Respiration nasale au quotidien",
+     "comment": "Favoriser la respiration par le nez au repos et lors d'exercices d'intensité légère à modérée afin d'humidifier l'air, réguler la température corporelle et stimuler la tonicité parasympathique."
+    },
+    {
+     "quoi": "Mastication stimulante pour la structure faciale",
+     "comment": "Consommer régulièrement des aliments fermes nécessitant un effort de mastication (ou mâcher de la gomme de mastic pour les plus jeunes) afin de stimuler le développement de la mâchoire et l'alignement dentaire."
+    },
+    {
+     "quoi": "Optimisation du sommeil sans obsession",
+     "comment": "Cibler environ 7 heures de sommeil régulier par nuit en évitant l'anxiété liée aux mesures précises des traqueurs de sommeil (orthosomnie)."
+    },
+    {
+     "quoi": "Jeûne intermittent modéré",
+     "comment": "Ménager des périodes régulières sans apport calorique (par exemple en sautant le petit-déjeuner) pour stimuler les mécanismes cellulaires de réparation métabolique."
+    }
+   ],
+   "chapitres": [
+    {
+     "t": "00:00:00",
+     "titre": "Daniel Lieberman"
+    },
+    {
+     "t": "00:03:48",
+     "titre": "Inadéquation évolutive et maladies chroniques"
+    },
+    {
+     "t": "00:10:06",
+     "titre": "Régimes ancestraux, diversité alimentaire et microbiote"
+    },
+    {
+     "t": "00:16:10",
+     "titre": "Longévité humaine, chasseurs-cueilleurs, grands-parents et exercice"
+    },
+    {
+     "t": "00:21:30",
+     "titre": "Durée de vie en bonne santé vs longévité, maladies chroniques et bilan énergétique"
+    },
+    {
+     "t": "00:26:21",
+     "titre": "Utilisation de l'énergie, suralimentation, génétique et populations occidentales"
+    },
+    {
+     "t": "00:32:37",
+     "titre": "Évolution de l'exercice, activité physique et tendance à l'éviter"
+    },
+    {
+     "t": "00:39:30",
+     "titre": "Confort moderne, aliments ultra-transformés et exercice"
+    },
+    {
+     "t": "00:44:23",
+     "titre": "Objectifs à long terme et philosophie du corps"
+    },
+    {
+     "t": "00:52:53",
+     "titre": "Évolution de la course à pied et jeûne intermittent"
+    },
+    {
+     "t": "01:00:38",
+     "titre": "Politiques de santé publique, taxe sur le sucre et éducation physique"
+    },
+    {
+     "t": "01:10:21",
+     "titre": "Tabagisme, disparités de santé et valorisation de l'exercice"
+    },
+    {
+     "t": "01:15:22",
+     "titre": "Santé osseuse, ostéoporose, charge mécanique et œstrogènes"
+    },
+    {
+     "t": "01:20:57",
+     "titre": "Entraînement cardiovasculaire vs musculation, sarcopénie et analogie du hérisson et du renard"
+    },
+    {
+     "t": "01:26:51",
+     "titre": "Renforcement musculaire, vieillissement et fragilité"
+    },
+    {
+     "t": "01:31:30",
+     "titre": "Évolution du nez, respiration nasale vs buccale et course pieds nus"
+    },
+    {
+     "t": "01:40:14",
+     "titre": "Développement facial, mastication d'aliments durs et gomme de mastic"
+    },
+    {
+     "t": "01:46:38",
+     "titre": "Santé ancestrale vs moderne, sophisme naturaliste et fantasme paléo"
+    },
+    {
+     "t": "01:50:53",
+     "titre": "Course pieds nus, attaque du pied et chaussures de course"
+    },
+    {
+     "t": "01:55:43",
+     "titre": "Gilet lesté, essais contrôlés randomisés et évaluation des preuves"
+    },
+    {
+     "t": "02:05:51",
+     "titre": "Comprimé d'exercice, comportements de santé fondamentaux et longévité"
+    },
+    {
+     "t": "02:09:49",
+     "titre": "Populations non industrialisées, maladies chroniques et inadéquation évolutive"
+    },
+    {
+     "t": "02:15:56",
+     "titre": "Rythmes circadiens, sommeil, orthosomnie et variabilité"
+    },
+    {
+     "t": "02:24:01",
+     "titre": "Remerciements et livre « Fed Up »"
+    }
+   ]
+  },
+  {
    "id": "https://www.hubermanlab.com/episode/essentials-the-science-of-meditation-and-effective-meditation-practices",
    "title": "Essentials: How Meditation Works & Science-Based Effective Meditations",
    "url": "https://www.hubermanlab.com/episode/essentials-the-science-of-meditation-and-effective-meditation-practices",

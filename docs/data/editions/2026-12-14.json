@@ -1,0 +1,452 @@
+{
+ "date": "2026-12-14",
+ "generated": "2026-12-14T21:51:53+00:00",
+ "domains": [
+  {
+   "id": "chimie",
+   "label": "Chimie",
+   "emoji": "⚗️",
+   "color": "#0ea5e9"
+  },
+  {
+   "id": "biochimie",
+   "label": "Biochimie",
+   "emoji": "🧬",
+   "color": "#8b5cf6"
+  },
+  {
+   "id": "medicaments",
+   "label": "Médicaments",
+   "emoji": "💊",
+   "color": "#ef4444"
+  },
+  {
+   "id": "muscu",
+   "label": "Musculation",
+   "emoji": "🏋️",
+   "color": "#f97316"
+  },
+  {
+   "id": "nutrition",
+   "label": "Nutrition",
+   "emoji": "🥗",
+   "color": "#22c55e"
+  },
+  {
+   "id": "neuro",
+   "label": "Neuro & sommeil",
+   "emoji": "🧠",
+   "color": "#ec4899"
+  },
+  {
+   "id": "longevite",
+   "label": "Longévité",
+   "emoji": "⏳",
+   "color": "#14b8a6"
+  },
+  {
+   "id": "physique",
+   "label": "Physique & astro",
+   "emoji": "🔭",
+   "color": "#6366f1"
+  },
+  {
+   "id": "exotique",
+   "label": "Hors sentiers",
+   "emoji": "🧭",
+   "color": "#a16207"
+  }
+ ],
+ "digest": "• Métabolisme et entraînement : une méta-analyse révèle que le rinçage buccal aux glucides accroît temporairement la force de pic musculaire.\n• Pharmacologie pédiatrique : l'hormone de croissance pégylée hebdomadaire égale le protocole quotidien (10,05 cm/an) tout en stabilisant la densité minérale osseuse.\n• Biochimie et longévité : la régulation spatiale de l'EGFR par TSPAN13 ouvre une piste thérapeutique commune contre la sénescence cellulaire et le cancer.\n• Chimie fondamentale : des simulations atomistiques démontrent l'existence de multiples mécanismes indépendants pour le transfert d'électrons dans l'ion de Creutz-Taube.\n• Médecine métabolique : la thiamine intraveineuse réduit la durée de séjour en soins intensifs de 1,5 à 1,2 jour lors d'une acidocétose diabétique.",
+ "items": [
+  {
+   "id": "url:https://phys.org/news/2026-12-reordered-reactions-driven-protein-protons.html",
+   "kind": "vulga",
+   "title": "Reordered reactions help explain how a light-driven protein pumps protons in reverse",
+   "summary": "How can just three amino acid substitutions make a protein work in the opposite direction? Researchers from the University of Osaka, the University of Tokyo and RIKEN have uncovered a change in the sequence of molecular reactions that helps explain how a light-driven protein reverses the direction of proton transport.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/reordered-reactions-he.jpg",
+   "url": "https://phys.org/news/2026-12-reordered-reactions-driven-protein-protons.html",
+   "source": "Phys.org",
+   "date": "2026-12-14",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "chimie",
+   "ai": "Seulement trois substitutions d'acides aminés suffisent à modifier l'ordre des réactions moléculaires d'une protéine photoactivable. Cette réorganisation explique comment elle parvient à inverser le sens de son transport de protons."
+  },
+  {
+   "id": "doi:10.1021/jacs.6c12405",
+   "kind": "paper",
+   "title": "Electron Transfer Occurs with Multiple Rates in Strongly Coupled Systems: An Atomistic Simulation of the Creutz–Taube Ion in Solution",
+   "summary": "Electron transfer between strongly coupled redox centers has posed several challenges for decades, including the relative time scales of spectroscopic measurements and the electron transfer event itself, and the interplay of a mixed-valent solute and its solvation shell regarding the degree of electronic (de)localization.",
+   "image": null,
+   "url": "https://doi.org/10.1021/jacs.6c12405",
+   "source": "Journal of the American Chemical Society",
+   "date": "2026-12-12",
+   "tags": [],
+   "oa": {
+    "url": "https://pubs.acs.org/jacsat/article-pdf/doi/10.1021/jacs.6c12405/69491303/jacs.6c12405.pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "chimie",
+   "ai": "Des simulations atomistiques multi-échelles sur l'ion de Creutz-Taube révèlent que le transfert d'électrons opère selon de multiples mécanismes concurrents. Les vibrations du soluté et la réorganisation du solvant agissent de manière indépendante pour piloter ce transfert."
+  },
+  {
+   "id": "doi:10.1103/chpr-nmhf",
+   "kind": "paper",
+   "title": "Nanoscale Electroviscous Lift Force",
+   "summary": "About forty years ago, it was predicted that a charged particle, moving parallel to a charged wall in an electrolyte, should experience a lift force that, contrarily to electrostatic forces, is not screened at large distances. Up to now, such electroviscous lift force has not been directly measured.",
+   "image": null,
+   "url": "https://doi.org/10.1103/chpr-nmhf",
+   "source": "Physical Review Letters",
+   "date": "2026-12-10",
+   "tags": [],
+   "oa": {
+    "url": "https://arxiv.org/pdf/2602.12832",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "chimie",
+   "ai": "La force de portance électrovisqueuse à l'échelle nanométrique a été mesurée directement par microscopie à force atomique, confirmant une saturation inédite aux vitesses élevées. Ces résultats comblent les écarts avec les théories antérieures grâce à un modèle couplant lubrification et longueur d'écrantage."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-bennu-sample-reveals-life-phosphorus.html",
+   "kind": "vulga",
+   "title": "Bennu sample reveals life's phosphorus chemistry, answering a question pursued for nearly 30 years",
+   "summary": "In the years since NASA's OSIRIS-REx mission, led by the University of Arizona, delivered a sample of the asteroid Bennu to Earth, hundreds of scientists from across the world have identified a suite of organic molecules.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/bennu-sample-reveals-l.jpg",
+   "url": "https://phys.org/news/2026-12-bennu-sample-reveals-life-phosphorus.html",
+   "source": "Phys.org",
+   "date": "2026-12-14",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "biochimie",
+   "ai": "L'analyse des échantillons de l'astéroïde Bennu rapportés par la mission OSIRIS-REx a mis en évidence des molécules organiques liées à la chimie du phosphore. Cette découverte apporte des éléments cruciaux poursuivis depuis près de trente ans sur les origines biochimiques du vivant."
+  },
+  {
+   "id": "doi:10.1038/s41467-026-80323-z",
+   "kind": "paper",
+   "title": "Tuning the interaction of a ParA-type ATPase with its partner protein separates bacterial organelle positioning from partitioning",
+   "summary": "The m aintenance of c arboxysome d istribution (Mcd) system comprises McdA and McdB, which organize carboxysomes to ensure their inheritance and promote efficient carbon fixation. McdA, a ParA/MinD-family ATPase, forms dynamic nucleoid gradients that position McdB-bound carboxysomes.",
+   "image": null,
+   "url": "https://doi.org/10.1038/s41467-026-80323-z",
+   "source": "Nature Communications",
+   "date": "2026-12-13",
+   "tags": [],
+   "oa": {
+    "url": "https://doi.org/10.1038/s41467-026-80323-z",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "biochimie",
+   "ai": "L'altération de résidus N-terminaux de McdB, comme la leucine 8 ou la lysine 7, découple le positionnement des carboxysomes bactériens de leur ségrégation. Cette modulation d'interaction avec l'ATPase McdA permet d'isoler un phénotype inédit de positionnement centralisé sans partitionnement individuel."
+  },
+  {
+   "id": "doi:10.1038/s41467-026-80900-2",
+   "kind": "paper",
+   "title": "Sex-specific dissection of adiposity genetics reveals distinct pathways to endometrial cancer risk",
+   "summary": "Excess adiposity accounts for up to 60% of endometrial cancer cases through established hormonal and metabolic mechanisms, yet the inherited genetic architecture linking adiposity with endometrial cancer remains undercharacterised.",
+   "image": null,
+   "url": "https://doi.org/10.1038/s41467-026-80900-2",
+   "source": "Nature Communications",
+   "date": "2026-12-12",
+   "tags": [],
+   "oa": {
+    "url": "https://www.nature.com/articles/s41467-026-80900-2_reference.pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "biochimie",
+   "ai": "Une modélisation génomique sur deux millions d'individus identifie une composante génétique causale de l'adiposité quatre fois plus importante chez la femme. Seuls 14,1 % de la variance génétique du cancer de l'endomètre sont partagés avec l'adiposité, ciblant les voies insuline-leptine et PPARG."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-ramantamig-drug-combination-early-safety.html",
+   "kind": "vulga",
+   "title": "Ramantamig drug combination shows early signs of safety and efficacy in newly diagnosed multiple myeloma",
+   "summary": "The investigational drug ramantamig showed encouraging early safety and efficacy results in a small phase 2 trial in patients with newly diagnosed multiple myeloma, according to findings presented at the 68th American Society of Hematology (ASH) Annual Meeting and Exposition.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2025/doctor-consult-1.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-ramantamig-drug-combination-early-safety.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-14",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "medicaments",
+   "ai": "Un essai clinique de phase 2 rapporte des résultats préliminaires encourageants d'efficacité et d'innocuité pour une combinaison thérapeutique incluant le ramantamig. Cette molécule expérimentale est évaluée chez des patients recevant un diagnostic récent de myélome multiple."
+  },
+  {
+   "id": "doi:10.1186/s13054-026-05952-8",
+   "kind": "paper",
+   "title": "Thiamine as adjunct therapy in diabetic ketoacidosis (DKAT): a double-blind, randomized, placebo-controlled trial.",
+   "summary": "Thiamine administration did not increase the bicarbonate levels compared to placebo over 24 h in patients with DKA, but resulted in shorter ICU length of stay.",
+   "image": null,
+   "url": "https://doi.org/10.1186/s13054-026-05952-8",
+   "source": "Critical care (London, England)",
+   "date": "2026-12-10",
+   "tags": [
+    "Essai randomisé"
+   ],
+   "oa": {
+    "url": "https://europepmc.org/articles/PMC13857336",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "medicaments",
+   "ai": "Un essai contrôlé randomisé en double aveugle sur 100 patients montre que la thiamine intraveineuse n'améliore pas les bicarbonates à 24 heures (p = 0,343). Elle permet néanmoins de réduire la durée de séjour en soins intensifs de 1,5 à 1,2 jour médian."
+  },
+  {
+   "id": "doi:10.1007/s00431-026-07730-8",
+   "kind": "paper",
+   "title": "Efficacy and safety of once-weekly PEG-rhGH versus daily GH in children with Noonan syndrome: a 52-week, randomized controlled trial.",
+   "summary": "Once-weekly PEG-rhGH demonstrates comparable efficacy to conventional daily GH in promoting catch-up growth in NS, with reassuring cardiac safety in patients screened to exclude severe baseline cardiac lesions. What is known: • Short stature is a prominent manifestation of Noonan syndrome (NS).",
+   "image": null,
+   "url": "https://doi.org/10.1007/s00431-026-07730-8",
+   "source": "European journal of pediatrics",
+   "date": "2026-12-10",
+   "tags": [
+    "Essai randomisé"
+   ],
+   "oa": {
+    "url": "https://europepmc.org/articles/PMC13855581",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "medicaments",
+   "ai": "Un essai randomisé de 52 semaines chez 30 enfants atteints du syndrome de Noonan démontre l'efficacité de l'hormone de croissance pégylée hebdomadaire face aux injections quotidiennes. Le traitement hebdomadaire permet une vitesse de croissance brute de 10,05 cm/an tout en préservant la densité osseuse."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-creatine-benefits-side-effects-safety.html",
+   "kind": "vulga",
+   "title": "Should you take creatine? Benefits, side effects and safety",
+   "summary": "Until recently, most people who took creatine were athletes looking to build muscle and improve their performance.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/creatine-2.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-creatine-benefits-side-effects-safety.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-11",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "muscu",
+   "ai": "L'utilisation de la créatine dépasse désormais le cercle restreint des athlètes cherchant à développer leur masse musculaire et leur force. Cet article de vulgarisation récapitule les mécanismes validés, les bénéfices fonctionnels et le profil d'innocuité de ce supplément."
+  },
+  {
+   "id": "doi:10.1186/s40798-026-01178-8",
+   "kind": "paper",
+   "title": "The Effects of Acute Carbohydrate Mouth Rinsing on Muscle Strength and Endurance: A Systematic Review with Network Meta-analysis.",
+   "summary": "CMR with maltodextrin and glucose may acutely attenuate declines in peak force from pre- to post-exercise, although the certainty of evidence is very low. CMR with maltodextrin has a small acute ergogenic effect on total session volume. CMR does not appear to have an acute ergogenic effect on maximum dynamic strength.",
+   "image": null,
+   "url": "https://doi.org/10.1186/s40798-026-01178-8",
+   "source": "Sports medicine - open",
+   "date": "2026-12-11",
+   "tags": [
+    "Méta-analyse"
+   ],
+   "oa": {
+    "url": "https://europepmc.org/articles/PMC13862695",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "muscu",
+   "ai": "Une méta-analyse de 27 études montre que le rinçage buccal au glucose (g = 0,84) ou à la maltodextrine (g = 0,73) améliore la force de pic post-exercice. Toutefois, le niveau de certitude des preuves disponibles demeure très faible."
+  },
+  {
+   "id": "doi:10.1186/s40798-026-01163-1",
+   "kind": "paper",
+   "title": "Genetic Polymorphisms Associated with Non-contact Muscle Injuries and Biochemical Markers of Exercise-Induced Muscle Damage: A Systematic Review.",
+   "summary": "Within clinical injury and biochemical outcomes, current evidence does not establish any of the highlighted variants as a validated predictor of susceptibility to both NCMI and EIMD. Larger studies with independent replication, appropriate control of multiple testing, and transparent reporting of cohort overlap are needed before clinical…",
+   "image": null,
+   "url": "https://doi.org/10.1186/s40798-026-01163-1",
+   "source": "Sports medicine - open",
+   "date": "2026-12-13",
+   "tags": [
+    "Revue systématique"
+   ],
+   "oa": {
+    "url": "https://europepmc.org/articles/PMC13863534",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "muscu",
+   "ai": "Cette revue systématique analyse 61 études évaluant l'association entre des polymorphismes mononucléotidiques et la vulnérabilité aux blessures musculaires sans contact. Elle examine également les variants génétiques partagés qui influencent les biomarqueurs sanguins de dommages musculaires consécutifs à l'exercice."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-protein-dietary-mineral-gut-inflammation.html",
+   "kind": "vulga",
+   "title": "Protein made with trace dietary mineral acts as switch to resolve gut inflammation",
+   "summary": "The key to calming down inflammation in the gut, like a flare-up from inflammatory bowel disease, may start with selenium, a trace mineral found in Brazil nuts, seafood and eggs, according to a team of researchers at Penn State.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/selenium.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-protein-dietary-mineral-gut-inflammation.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-11",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "nutrition",
+   "ai": "Des chercheurs ont découvert qu'une protéine synthétisée à partir de sélénium agit comme un commutateur pour éteindre l'inflammation intestinale. Cet oligo-élément présent dans les noix du Brésil et les fruits de mer offre une cible prometteuse contre les maladies inflammatoires digestives."
+  },
+  {
+   "id": "doi:10.64898/2026.12.10.26369877",
+   "kind": "paper",
+   "title": "Effects of Exercise Familiarization Sessions and Fasting on Plasma Clinical Analytes in the MoTrPAC Pre-COVID Phase",
+   "summary": "Exercise familiarization and the timing of fasting can shape baseline metabolic responses and interpretation of exercise outcomes. A time-matched non-exercise control group, analyzed with models accommodating sampling profiles, accounts for both effects.",
+   "image": null,
+   "url": "https://doi.org/10.64898/2026.12.10.26369877",
+   "source": "medRxiv",
+   "date": "2026-12-11",
+   "tags": [
+    "Préprint"
+   ],
+   "oa": {
+    "url": "https://doi.org/10.64898/2026.12.10.26369877",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "nutrition",
+   "ai": "L'étude MoTrPAC chez 175 adultes montre que la familiarisation à la musculation modifie les taux résiduels de créatine kinase, lactate et glycérol. De plus, un jeûne prolongé de 14 à 16 heures altère significativement le profil métabolique de repos chez les témoins."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-week-concussion-reveal-prolonged-symptoms.html",
+   "kind": "vulga",
+   "title": "First week after concussion may reveal who is at risk for prolonged symptoms",
+   "summary": "New research aimed at helping personalize care for people with concussions—especially those with the longest-lasting symptoms—has produced an encouraging statistic: Over 90% of healthy young adults with concussions, even some with severe initial symptoms, felt markedly better within the first week after injury.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2025/headache.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-week-concussion-reveal-prolonged-symptoms.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-14",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "neuro",
+   "ai": "Plus de 90 % des jeunes adultes victimes d'une commotion cérébrale voient leurs symptômes s'atténuer notablement dès la première semaine post-traumatique. Cette période précoce d'évaluation clinique est cruciale pour identifier les personnes à risque de séquelles prolongées."
+  },
+  {
+   "id": "doi:10.1038/s41467-026-80500-0",
+   "kind": "paper",
+   "title": "Rptor/mTORC1 controls cortical size and promotes postnatal cell-type-specific neuronal survival",
+   "summary": "The generation of faithful cell-type diversity and correct projection neuron numbers is essential for cerebral cortex development. Corticogenesis is however susceptible to genetic interference of critical signaling pathways, including mutations in Mtor/Rptor that lead to microcephaly.",
+   "image": null,
+   "url": "https://doi.org/10.1038/s41467-026-80500-0",
+   "source": "Nature Communications",
+   "date": "2026-12-11",
+   "tags": [],
+   "oa": {
+    "url": "https://www.nature.com/articles/s41467-026-80500-0_reference.pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "neuro",
+   "ai": "Dans un modèle murin utilisant le traçage MADM, la perte globale de Rptor/mTORC1 provoque une microcéphalie corticale sans altérer la neurogenèse initiale. De façon cellule-autonome, la signalisation Rptor s'avère indispensable à la survie postnatale de sous-types précis de neurones de projection."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-higher-acute-kidney-injury-dementia.html",
+   "kind": "vulga",
+   "title": "Higher risk of acute kidney injury both before and after dementia diagnosis",
+   "summary": "Researchers from Karolinska Institutet have investigated how the risk of acute kidney injury changes during the years before and after a dementia diagnosis. Acute kidney injury involves a sudden decline in kidney function over a period of hours or days.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/higher-risk-of-acute-k.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-higher-acute-kidney-injury-dementia.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-14",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "longevite",
+   "ai": "Une étude épidémiologique de l'Institut Karolinska met en évidence une augmentation de l'insuffisance rénale aiguë avant et après un diagnostic de démence. Ce déclin brutal de la filtration glomérulaire illustre l'interconnexion clinique étroite entre santé cérébrale et rénale."
+  },
+  {
+   "id": "doi:10.1038/s43587-026-01272-2",
+   "kind": "paper",
+   "title": "TSPAN13 spatially organizes epidermal growth factor signaling to support divergent functional outcomes in senescence and cancer.",
+   "summary": "Regulation of cellular signaling pathways, such as growth factor signaling, involves spatial coordination, which can become aberrant in contexts such as aging and cancer. Here we report that the membrane scaffold factor TSPAN13 regulates endosomal condensation of the epidermal growth factor receptor (EGFR), which functions as a…",
+   "image": null,
+   "url": "https://doi.org/10.1038/s43587-026-01272-2",
+   "source": "Nature aging",
+   "date": "2026-12-11",
+   "tags": [
+    "Animal / in vitro"
+   ],
+   "oa": null,
+   "domain": "longevite",
+   "ai": "Le facteur TSPAN13 favorise la condensation liquide-liquide de l'EGFR sur les endosomes, bloquant sa dégradation lysosomale dans la sénescence et le cancer. In vivo chez la souris, perturber ces condensats supprime la croissance tumorale et réduit la sénescence induite par un régime gras."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-reconfigurable-photonic-device-reprogram-optical.html",
+   "kind": "vulga",
+   "title": "Reconfigurable photonic device uses light to reprogram its own optical state",
+   "summary": "Modern photonic chips manipulate light in much the same way that electronic circuits manipulate electricity. But once manufactured, many of their properties are fixed, and tuning them often requires a constant electrical or heat input.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/a-photonic-device-that.jpg",
+   "url": "https://phys.org/news/2026-12-reconfigurable-photonic-device-reprogram-optical.html",
+   "source": "Phys.org",
+   "date": "2026-12-14",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "physique",
+   "ai": "Un composant photonique innovant parvient à reprogrammer son propre état optique sous le seul guidage de signaux lumineux. Ce mécanisme élimine le besoin d'un apport énergétique constant, thermique ou électrique, indispensable pour ajuster les circuits optiques classiques."
+  },
+  {
+   "id": "doi:10.1103/xrfl-drcm",
+   "kind": "paper",
+   "title": "Conserved Quantities Enable the Quantum Mpemba Effect in Weakly Open Systems",
+   "summary": "Observation of the quantum Mpemba effect has spurred much interest in its enabling conditions and its relation to the classical counterpart. Here, we consider weakly open many-body quantum systems initialized in different thermal states and examine when the initially farther state relaxes to the (nonequilibrium) steady state faster.",
+   "image": null,
+   "url": "https://doi.org/10.1103/xrfl-drcm",
+   "source": "Physical Review Letters",
+   "date": "2026-12-11",
+   "tags": [],
+   "oa": {
+    "url": "https://doi.org/10.1103/xrfl-drcm",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "physique",
+   "ai": "Des modélisations théoriques révèlent que l'effet Mpemba quantique nécessite la présence d'opérateurs invariants ou l'intégrabilité du système hamiltonien. Ces grandeurs conservées contraignent la dynamique à travers des ensembles de Gibbs généralisés, autorisant une relaxation plus rapide de l'état initial le plus distant."
+  },
+  {
+   "id": "url:https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214",
+   "kind": "vulga",
+   "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
+   "summary": "Mohammed AlQuraishi lived through the AI apocalypse in structural biology. He shares his thoughts on interpretability, the frontier, and what it means to do science in this new world. The post A Protein-Folding Expert Would Like a Word With Mathematicians first appeared on Quanta Magazine",
+   "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/M-Alquaraishi-cr.Karen-Dias-Default.webp",
+   "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+   "source": "Quanta Magazine",
+   "date": "2026-12-14",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "exotique",
+   "ai": "Le chercheur Mohammed AlQuraishi invite la communauté mathématique à analyser l'interprétabilité des réseaux neuronaux dédiés au repliement protéique. Il discute des transformations épistémologiques qu'impose l'intelligence artificielle dans la pratique de la biologie structurale moderne."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-japanese-pickle-probiotic-effects-broiler.html",
+   "kind": "vulga",
+   "title": "Japanese pickle waste has probiotic effects on broiler chicks",
+   "summary": "Broiler chicks fed commercial chicken feed supplemented with 1% Hiroshimana old pickle (HOP) consume less feed but gain about as much weight as chicks fed plain commercial feed, a research team at Hiroshima University has shown.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/japanese-pickle-waste.jpg",
+   "url": "https://phys.org/news/2026-12-japanese-pickle-probiotic-effects-broiler.html",
+   "source": "Phys.org",
+   "date": "2026-12-11",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "exotique",
+   "ai": "Une étude animale montre que l'incorporation de 1 % de résidus de saumure d'Hiroshimana dans la ration de poulets agit comme un probiotique. Ce sous-produit permet aux volailles d'économiser leur ration tout en maintenant un gain de masse corporelle inchangé."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-strongest-el-nios-peak-science.html",
+   "kind": "vulga",
+   "title": "One of the strongest El Niños on record is about to peak: What science can tell us",
+   "summary": "The El Niño gathering pace in the tropical Pacific is on track to peak in December. When it does, it's likely to be one of the strongest on record.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/one-of-the-strongest-e.jpg",
+   "url": "https://phys.org/news/2026-12-strongest-el-nios-peak-science.html",
+   "source": "Phys.org",
+   "date": "2026-12-14",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "exotique",
+   "ai": "L'épisode climatique El Niño en cours dans le Pacifique équatorial s'apprête à culminer en décembre parmi les plus intenses jamais mesurés. Les modèles prédictifs analysent ces anomalies de températures de surface pour anticiper leurs retombées météorologiques planétaires."
+  }
+ ]
+}
