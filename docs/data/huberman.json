@@ -1693,6 +1693,121 @@
      "titre": "Récapitulatif et points clés à retenir"
     }
    ]
+  },
+  {
+   "id": "https://www.hubermanlab.com/episode/what-makes-great-leaders-and-how-to-live-an-extraordinary-life-jared-diamond",
+   "title": "What Makes Great Leaders & How to Live an Extraordinary Life | Dr. Jared Diamond",
+   "url": "https://www.hubermanlab.com/episode/what-makes-great-leaders-and-how-to-live-an-extraordinary-life-jared-diamond",
+   "date": "2026-10-19",
+   "duration": 6814,
+   "resume": "Dans cet épisode, Andrew Huberman reçoit le Dr Jared Diamond, polymathe et auteur lauréat du prix Pulitzer, pour explorer la nature du leadership à travers l'histoire, la politique, la religion, le sport et le monde des affaires. Jared Diamond démontre qu'il n'existe pas de profil de personnalité unique pour les grands dirigeants et que le charisme n'est ni universel ni suffisant pour réussir. Il retrace également son parcours éclectique, passant de la physiologie à l'ornithologie puis à la géographie, guidé par une curiosité insatiable et une méthode rigoureuse d'organisation. La discussion souligne l'importance d'aligner ses talents avec ses passions et l'impact social pour mener une vie féconde.",
+   "points": [
+    "Le charisme n'est pas un prérequis au leadership : de nombreux dirigeants majeurs, autoritaires ou démocratiques, ont réussi par la méthode, l'organisation ou la tromperie plutôt que par le magnétisme personnel.",
+    "La création de mouvements durables, qu'ils soient religieux ou scientifiques, repose souvent sur la complémentarité entre une figure fondatrice et d'excellents organisateurs.",
+    "L'étude des oiseaux offre une perspective unique sur la biologie et le comportement humain car ils partagent avec nous l'usage prédominant de la vue et de l'ouïe.",
+    "L'évaluation des entraîneurs sportifs et des PDG montre qu'une grande part de leurs résultats dépend de facteurs aléatoires et contextuels plutôt que de leurs seules compétences.",
+    "Face au temps limité d'une vie, il est essentiel de se concentrer sur ce que l'on sait faire, ce que l'on aime et ce qui est utile au monde, en refusant les obligations superflues."
+   ],
+   "protocoles": [
+    {
+     "quoi": "Choisir ses projets de vie et de carrière",
+     "comment": "Sélectionner des activités qui remplissent simultanément trois critères : être doué pour la tâche, y trouver un plaisir authentique et apporter une contribution utile au monde."
+    },
+    {
+     "quoi": "Pratiquer une activité physique régulière",
+     "comment": "Maintenir un entraînement physique plusieurs jours par semaine tout au long de la vie (musculation, course à pied) pour préserver l'énergie intellectuelle et la longévité."
+    },
+    {
+     "quoi": "Filtrer les obligations superflues",
+     "comment": "Éliminer les corvées non indispensables imposées par les conventions sociales afin de préserver son temps pour ses priorités créatives et intellectuelles."
+    }
+   ],
+   "chapitres": [
+    {
+     "t": "00:00:00",
+     "titre": "Jared Diamond"
+    },
+    {
+     "t": "00:02:51",
+     "titre": "Leadership, prophètes ; Hitler et la Seconde Guerre mondiale"
+    },
+    {
+     "t": "00:09:17",
+     "titre": "Hitler, leadership et manipulation"
+    },
+    {
+     "t": "00:11:45",
+     "titre": "Un dirigeant improbable : Harry Truman"
+    },
+    {
+     "t": "00:16:28",
+     "titre": "Dirigeants, introspection et charisme ; individus et dynamiques historiques"
+    },
+    {
+     "t": "00:22:35",
+     "titre": "Leadership, gestion des erreurs et pardon"
+    },
+    {
+     "t": "00:25:36",
+     "titre": "Chefs religieux, Jésus et le rôle des organisateurs"
+    },
+    {
+     "t": "00:30:42",
+     "titre": "Binômes de leaders en science et en religion"
+    },
+    {
+     "t": "00:35:18",
+     "titre": "Jim Jones, gourous efficaces et psychologie des adeptes"
+    },
+    {
+     "t": "00:41:06",
+     "titre": "L'attachement des dirigeants au pouvoir"
+    },
+    {
+     "t": "00:44:29",
+     "titre": "L'apprentissage des langues"
+    },
+    {
+     "t": "00:49:59",
+     "titre": "Taxonomie, listes et étude des oiseaux"
+    },
+    {
+     "t": "00:56:41",
+     "titre": "Curiosité, oiseaux de Nouvelle-Guinée et transitions de carrière"
+    },
+    {
+     "t": "01:04:55",
+     "titre": "Voyages et exploration intellectuelle"
+    },
+    {
+     "t": "01:07:44",
+     "titre": "Oiseaux, vision, sons et écologie ; chants d'oiseaux et singes"
+    },
+    {
+     "t": "01:16:27",
+     "titre": "Leadership académique, gestion du temps et projets restants"
+    },
+    {
+     "t": "01:25:54",
+     "titre": "Risques pour l'humanité et bombe démographique"
+    },
+    {
+     "t": "01:30:46",
+     "titre": "Activité physique et figures du sport"
+    },
+    {
+     "t": "01:38:08",
+     "titre": "Philosophie de coaching, John Wooden et chefs d'entreprise"
+    },
+    {
+     "t": "01:44:31",
+     "titre": "Ce qui fait un grand leader et conseils de vie"
+    },
+    {
+     "t": "01:51:22",
+     "titre": "Ressources gratuites, abonnements et conclusion"
+    }
+   ]
   }
  ],
  "failed": {}

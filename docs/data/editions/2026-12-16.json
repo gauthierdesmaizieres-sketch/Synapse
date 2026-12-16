@@ -1,0 +1,294 @@
+{
+ "date": "2026-12-16",
+ "generated": "2026-12-16T15:46:08+00:00",
+ "domains": [
+  {
+   "id": "chimie",
+   "label": "Chimie",
+   "emoji": "⚗️",
+   "color": "#0ea5e9"
+  },
+  {
+   "id": "biochimie",
+   "label": "Biochimie",
+   "emoji": "🧬",
+   "color": "#8b5cf6"
+  },
+  {
+   "id": "medicaments",
+   "label": "Médicaments",
+   "emoji": "💊",
+   "color": "#ef4444"
+  },
+  {
+   "id": "muscu",
+   "label": "Musculation",
+   "emoji": "🏋️",
+   "color": "#f97316"
+  },
+  {
+   "id": "nutrition",
+   "label": "Nutrition",
+   "emoji": "🥗",
+   "color": "#22c55e"
+  },
+  {
+   "id": "neuro",
+   "label": "Neuro & sommeil",
+   "emoji": "🧠",
+   "color": "#ec4899"
+  },
+  {
+   "id": "longevite",
+   "label": "Longévité",
+   "emoji": "⏳",
+   "color": "#14b8a6"
+  },
+  {
+   "id": "physique",
+   "label": "Physique & astro",
+   "emoji": "🔭",
+   "color": "#6366f1"
+  },
+  {
+   "id": "exotique",
+   "label": "Hors sentiers",
+   "emoji": "🧭",
+   "color": "#a16207"
+  }
+ ],
+ "digest": "• La suzétrigine (inhibiteur Na V 1.8) montre une efficacité antalgique très spécifique selon la modalité, réduisant la douleur acide à 33 % du niveau contrôle.\n• Se muscler 2 fois par semaine suffit à améliorer la masse maigre et la force durant la périménopause.\n• Une étude du GBD 2023 attribue 7,34 millions de décès à une mauvaise alimentation, dominée par le manque de fruits et l'excès de sel.\n• Le jeûne intermittent altère l'oxydation des protéines mais n'impacte pas la performance aérobie (essai contrôlé sur 25 adultes).\n• L'exposition aux particules ultrafines est associée à une hausse de 22 % du risque de mortalité par démence.",
+ "items": [
+  {
+   "id": "url:https://phys.org/news/2026-12-gold-hidden-molecular-coat-oxygen.html",
+   "kind": "vulga",
+   "title": "Gold's hidden molecular coat determines whether oxygen is reduced to water or hydrogen peroxide",
+   "summary": "The oxygen reduction reaction (ORR) is central to clean energy, green chemistry and a sustainable future. In fuel cells, oxygen is reduced all the way to water to produce electricity. If the reaction stops halfway, it produces hydrogen peroxide, a widely used chemical for disinfection, bleaching and water treatment.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/golds-hidden-molecular.jpg",
+   "url": "https://phys.org/news/2026-12-gold-hidden-molecular-coat-oxygen.html",
+   "source": "Phys.org",
+   "date": "2026-12-16",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "chimie",
+   "ai": "La couche moléculaire de l'or oriente la réaction de réduction de l'oxygène soit vers l'eau pour les piles à combustible, soit vers le peroxyde d'hydrogène. Cette découverte permet d'optimiser sélectivement des procédés clés de la chimie verte et de la production d'énergie propre."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-reveals-proteins-rewire-hidden-communication.html",
+   "kind": "vulga",
+   "title": "When shape becomes signal: New study reveals how related proteins rewire their hidden communication networks",
+   "summary": "Proteins are often depicted as fixed molecular structures, but in reality, they constantly shift among different shapes that help determine how they function. A new study published in Nature Communications reveals how those subtle movements form internal communication networks that help regulate protein activity, providing new insight…",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/when-shape-becomes-sig.jpg",
+   "url": "https://phys.org/news/2026-12-reveals-proteins-rewire-hidden-communication.html",
+   "source": "Phys.org",
+   "date": "2026-12-16",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "biochimie",
+   "ai": "Une étude publiée dans Nature Communications révèle que les changements de forme des protéines créent des réseaux de communication internes régulant leur activité. Cette compréhension fine des dynamiques structurales offre de nouvelles pistes pour contrôler les fonctions biologiques."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-wastewater-exposes-hidden-toll-adhd.html",
+   "kind": "vulga",
+   "title": "Wastewater exposes hidden toll of ADHD medicine shortages",
+   "summary": "As demand for attention deficit hyperactivity disorder (ADHD) medications surges, new Adelaide University research suggests that patients may be rationing or skipping doses in response to supply shortages.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2022/toilet.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-wastewater-exposes-hidden-toll-adhd.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-16",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "medicaments",
+   "ai": "Des analyses d'eaux usées menées par l'Université d'Adélaïde indiquent que les pénuries de médicaments contre le TDAH amènent les patients à rationner leurs doses. Cette méthode apporte une mesure objective de l'impact des ruptures d'approvisionnement sur la santé publique."
+  },
+  {
+   "id": "doi:10.64898/2026.12.13.26369819",
+   "kind": "paper",
+   "title": "Analgesia by Na V 1.8 inhibition is modality-specific - a randomized placebo-controlled crossover microdosing trial",
+   "summary": "Voltage-gated sodium channels provide the basis of electrical excitability. The preferential expression of Na V 1.8 in the peripheral nervous system has rendered this as a potential analgesic target, and suzetrigine was the first Na V 1.8-selective inhibitor being approved for treatment of moderate to severe acute pain.",
+   "image": null,
+   "url": "https://doi.org/10.64898/2026.12.13.26369819",
+   "source": "medRxiv",
+   "date": "2026-12-15",
+   "tags": [
+    "Essai randomisé",
+    "Préprint"
+   ],
+   "oa": {
+    "url": "https://doi.org/10.64898/2026.12.13.26369819",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "medicaments",
+   "ai": "Un essai clinique croisé sur 66 sujets sains montre que la suzétrigine (inhibiteur Na V 1.8) réduit la douleur selon la modalité, abaissant la douleur acide à 33 % des contrôles. Cette sélectivité s'explique par l'expression différentielle des canaux dans les fibres nerveuses."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-resistance-week-strength-body-mass.html",
+   "kind": "vulga",
+   "title": "Resistance training twice a week improves strength and lean body mass in perimenopause",
+   "summary": "Resistance training twice a week can improve lean body mass and strength in women going through perimenopause, new research from UNSW Sydney has found.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2023/resistance-bands.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-resistance-week-strength-body-mass.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-15",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "muscu",
+   "ai": "Des travaux de l'UNSW Sydney montrent que l'entraînement en résistance deux fois par semaine améliore la force et la masse maigre chez les femmes en périménopause. Cette intervention simple constitue une stratégie clé contre la perte musculaire liée aux transitions hormonales."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-fruit-salt-diet-deaths.html",
+   "kind": "vulga",
+   "title": "Not enough fruit, too much salt driving diet-related deaths",
+   "summary": "Poor diet was linked to an estimated 7.34 million deaths globally in 2023, equivalent to 13.8% of all deaths that year, according to a new analysis from the Global Burden of Disease (GBD) 2023 study published in The Lancet Public Health.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/poor-diet.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-fruit-salt-diet-deaths.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-16",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "nutrition",
+   "ai": "L'étude GBD 2023 révèle qu'une mauvaise alimentation a causé 7,34 millions de décès dans le monde en 2023, soit 13,8 % de la mortalité globale. Le manque de fruits et l'excès de sel figurent parmi les principaux facteurs de risque identifiés."
+  },
+  {
+   "id": "doi:10.21203/rs.3.rs-11803102/v1",
+   "kind": "paper",
+   "title": "Effects of Intermittent Fasting Regimens on Exercise Performance, Energy Metabolism, and Physical Activity in Healthy Individuals: Secondary Analysis of the EDIF Trial",
+   "summary": "Larger studies using validated substrate oxidation methods and including a non-fasting control group are warranted.",
+   "image": null,
+   "url": "https://doi.org/10.21203/rs.3.rs-11803102/v1",
+   "source": "Research Square",
+   "date": "2026-12-15",
+   "tags": [
+    "Préprint"
+   ],
+   "oa": {
+    "url": "https://doi.org/10.21203/rs.3.rs-11803102/v1",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "nutrition",
+   "ai": "Cet essai contrôlé sur 25 adultes montre que le jeûne intermittent modifie significativement l'oxydation des protéines et la dépense énergétique associée. En revanche, aucun effet n'a été observé sur la performance aérobie maximale ou la dépense énergétique au repos."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-women-physical-key-good-night.html",
+   "kind": "vulga",
+   "title": "Why can't women sleep, and is physical activity the key to getting a good night's sleep?",
+   "summary": "Women report poorer sleep quality, more fragmented sleep and a higher prevalence of insomnia than men do, and aging only makes the problem worse. But is this difference the result of behavioral or hormonal factors, or both? A new study compared the sleep benefits of physical activity between premenopausal and postmenopausal women.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/poorer-sleep-quality.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-women-physical-key-good-night.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-16",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "neuro",
+   "ai": "Une étude a évalué l'impact de l'exercice physique sur le sommeil en comparant des femmes pré- et post-ménopausées pour distinguer causes hormonales et comportementales. La qualité du sommeil se dégradant avec l'âge, l'activité physique pourrait constituer un levier correctif majeur."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-air-pollution-linked-higher-dying.html",
+   "kind": "vulga",
+   "title": "Air pollution linked to a 22% higher risk of dying from dementia",
+   "summary": "People living in areas with relatively high levels of ultrafine particle pollution have a 22% higher risk of dying from dementia, a new study has found. \"Long-term exposure to ultrafine particles and mortality from neurodegenerative diseases: a population-based cohort study\" by Emmanuelle Batisse, Scott Weichenthal, Jill Baumgartner and…",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/air-pollution-3.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-air-pollution-linked-higher-dying.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-15",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "longevite",
+   "ai": "Une étude de cohorte montre qu'une exposition prolongée aux particules ultrafines augmente de 22 % le risque de mourir d'une démence. Ces résultats confirment le rôle critique de la pollution atmosphérique dans le développement des maladies neurodégénératives."
+  },
+  {
+   "id": "doi:10.32687/0869-866x-2026-34-s2-1076-1082",
+   "kind": "paper",
+   "title": "[Healthy longevity strategies in developed countries: overview of national approaches].",
+   "summary": "The concept of healthy longevity, which means an increase in the duration of a healthy, active life, and not just its duration, is becoming key to shaping policy on aging in developed countries. This review examines how individual high-income countries have conceptualized and implemented the principles of healthy longevity.",
+   "image": null,
+   "url": "https://doi.org/10.32687/0869-866x-2026-34-s2-1076-1082",
+   "source": "Problemy sotsial'noi gigieny, zdravookhraneniia i istorii meditsiny",
+   "date": "2026-12-15",
+   "tags": [
+    "Revue"
+   ],
+   "oa": null,
+   "domain": "longevite",
+   "ai": "Cette revue détaille les stratégies de longévité en bonne santé des pays développés, à l'image du Royaume-Uni qui vise 5 ans d'espérance de vie en bonne santé supplémentaires d'ici 2035. Tous ces plans privilégient la prévention pour maintenir l'autonomie fonctionnelle."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-noise-centers.html",
+   "kind": "vulga",
+   "title": "Finding answers through the noise: Analyzing the 'hum' of data centers",
+   "summary": "With the advent of artificial intelligence, the construction of data centers has become a growing concern for American communities. Data centers can cause noise pollution, often characterized by a low-frequency hum, because of the equipment necessary to cool their servers.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/finding-answers-throug.jpg",
+   "url": "https://phys.org/news/2026-12-noise-centers.html",
+   "source": "Phys.org",
+   "date": "2026-12-16",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "physique",
+   "ai": "Des chercheurs analysent le bourdonnement à basse fréquence émis par les systèmes de refroidissement des centres de données. La compréhension de cette pollution sonore devient essentielle face à la prolifération des infrastructures nécessaires à l'intelligence artificielle."
+  },
+  {
+   "id": "url:https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216",
+   "kind": "vulga",
+   "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
+   "summary": "Newly discovered ‘superfast rotators’ are challenging what scientists assumed about the makeup of asteroids. The post These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They? first appeared on Quanta Magazine",
+   "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Spinning-Asteroids-cr.Raven-Jiang-Default.webp",
+   "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
+   "source": "Quanta Magazine",
+   "date": "2026-12-16",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "exotique",
+   "ai": "La découverte d'astéroïdes tournant à très grande vitesse sans se disloquer remet en question la vision classique de leur structure interne. Ces objets suggèrent la présence de forces de cohésion moléculaire ou physique inattendues."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-farmers-rethinking.html",
+   "kind": "vulga",
+   "title": "Farmers can earn more by rethinking how they use the land they already have",
+   "summary": "Can farmers substantially increase their profits without new technologies, inputs or financial support? A randomized controlled trial (RCT) conducted by the Japan International Research Center for Agricultural Sciences (JIRCAS) and the Agricultural Research Institute of Mozambique (IIAM) suggests they can—with personalized crop plans…",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/simple-whole-farm-advi.jpg",
+   "url": "https://phys.org/news/2026-12-farmers-rethinking.html",
+   "source": "Phys.org",
+   "date": "2026-12-15",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "exotique",
+   "ai": "Un essai contrôlé randomisé au Mozambique montre que des plans de culture personnalisés augmentent significativement les revenus des agriculteurs sans nouvel équipement. L'optimisation des pratiques agricoles existantes suffit à améliorer le rendement financier des terres."
+  },
+  {
+   "id": "url:https://techxplore.com/news/2026-12-radar-centimeters.html",
+   "kind": "vulga",
+   "title": "New signal processing helps radar tell objects just 30 centimeters apart",
+   "summary": "A research team has developed a high-resolution radar signal processing technique that accurately distinguishes two closely spaced objects without replacing hardware or increasing the frequency bandwidth. The findings were published online in the international journal IEEE Transactions on Aerospace and Electronic Systems.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2023/radar-screen.jpg",
+   "url": "https://techxplore.com/news/2026-12-radar-centimeters.html",
+   "source": "Tech Xplore",
+   "date": "2026-12-16",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "exotique",
+   "ai": "Un nouvel algorithme de traitement du signal radar parvient à séparer deux objets distants de seulement 30 centimètres. Cette innovation publiée dans IEEE améliore nettement la résolution spatiale sans modifier le matériel ni augmenter la bande passante."
+  }
+ ]
+}
