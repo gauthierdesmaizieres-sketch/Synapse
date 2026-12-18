@@ -1,0 +1,457 @@
+{
+ "date": "2026-12-18",
+ "generated": "2026-12-18T10:54:04+00:00",
+ "domains": [
+  {
+   "id": "chimie",
+   "label": "Chimie",
+   "emoji": "⚗️",
+   "color": "#0ea5e9"
+  },
+  {
+   "id": "biochimie",
+   "label": "Biochimie",
+   "emoji": "🧬",
+   "color": "#8b5cf6"
+  },
+  {
+   "id": "medicaments",
+   "label": "Médicaments",
+   "emoji": "💊",
+   "color": "#ef4444"
+  },
+  {
+   "id": "muscu",
+   "label": "Musculation",
+   "emoji": "🏋️",
+   "color": "#f97316"
+  },
+  {
+   "id": "nutrition",
+   "label": "Nutrition",
+   "emoji": "🥗",
+   "color": "#22c55e"
+  },
+  {
+   "id": "neuro",
+   "label": "Neuro & sommeil",
+   "emoji": "🧠",
+   "color": "#ec4899"
+  },
+  {
+   "id": "longevite",
+   "label": "Longévité",
+   "emoji": "⏳",
+   "color": "#14b8a6"
+  },
+  {
+   "id": "physique",
+   "label": "Physique & astro",
+   "emoji": "🔭",
+   "color": "#6366f1"
+  },
+  {
+   "id": "exotique",
+   "label": "Hors sentiers",
+   "emoji": "🧭",
+   "color": "#a16207"
+  }
+ ],
+ "digest": "• Synthèse organique : Une méthode d'oxydation C-H énantiosélective par catalyse oxoammonium a été développée et validée à l'échelle multi-kilogramme pour la synthèse d'intermédiaires bioactifs.\n• Entraînement & rééducation : La course sur tapis incliné surpasse le repos pour stabiliser la cheville, tandis que la musculation progressive combinée à une diète anti-inflammatoire améliore nettement la fonction dans la polyarthrite rhumatoïde.\n• Suppléments & performance : Une méta-analyse en réseau classe la caféine au premier rang des aides ergogéniques pour prolonger l'effort en hypoxie (SMD = 0,81).\n• Longévité : Une supplémentation de 1 g/jour en oméga-3 marins ralentit le déclin de la capacité intrinsèque corrélée aux horloges épigénétiques de vieillissement.\n• Neuropharmacologie : Le protoxyde d'azote administré pendant l'encodage d'un traumatisme ne réduit pas les intrusions et accroît la dissociation péritraumatique.",
+ "items": [
+  {
+   "id": "url:https://phys.org/news/2026-12-scientists-aroma-christmas-trees.html",
+   "kind": "vulga",
+   "title": "Scientists measure the changing aroma of Christmas trees",
+   "summary": "As many as 30 million Christmas trees are sold each year in the United States, and their piney, nostalgic aroma is an important factor for buyers. Scientists at Washington State University are studying how that scent changes as trees go from freshly cut to fully dried out, with Christmas-season display in between.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/composite-featuring-a.jpg",
+   "url": "https://phys.org/news/2026-12-scientists-aroma-christmas-trees.html",
+   "source": "Phys.org",
+   "date": "2026-12-17",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "chimie",
+   "ai": "Des chercheurs analysent l'évolution du profil des composés volatils émis par les sapins de Noël, de leur coupe jusqu'à leur dessèchement complet. Cette étude vise à caractériser les mécanismes physico-chimiques responsables de la perte de leur odeur caractéristique au fil des semaines."
+  },
+  {
+   "id": "doi:10.1038/s41557-026-02296-2",
+   "kind": "paper",
+   "title": "Scalable enantioselective oxidation of aliphatic N-heterocycles via catalytic hydride abstraction",
+   "summary": "Enantioselective C-H functionalization remains a highly desired yet challenging goal in organic synthesis. A prevailing strategy involves non-selective C-H cleavage followed by enantioselective functionalization of the resultant prochiral intermediate.",
+   "image": null,
+   "url": "https://doi.org/10.1038/s41557-026-02296-2",
+   "source": "Nature Chemistry",
+   "date": "2026-12-16",
+   "tags": [],
+   "oa": {
+    "url": "https://www.nature.com/articles/s41557-026-02296-2.pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "chimie",
+   "ai": "Une méthode d'oxydation énantiosélective d'amines cycliques aliphatiques en lactames chiraux a été conçue via l'abstraction asymétrique d'hydrures catalysée par des oxoammoniums. Tolérant l'air et l'eau, ce procédé hautement régiosélectif a été validé avec succès jusqu'à une échelle industrielle multi-kilogramme."
+  },
+  {
+   "id": "doi:10.1002/ange.4500601",
+   "kind": "paper",
+   "title": "Mercury Takes the Stage: Multifaceted Reactivity of Al/Hg Heterometallics",
+   "summary": "Despite the long-standing history and remarkable stability of low-valent mercury compounds, their use in molecular reduction chemistry has remained largely unexplored. In particular, the ability of mercury to participate directly in molecular small-molecule reduction has remained elusive.",
+   "image": null,
+   "url": "https://doi.org/10.1002/ange.4500601",
+   "source": "Angewandte Chemie",
+   "date": "2026-12-15",
+   "tags": [],
+   "oa": {
+    "url": "https://doi.org/10.1002/ange.4500601",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "chimie",
+   "ai": "La synthèse de complexes hétérométalliques combinant aluminium et mercure à basse valence révèle l'existence de liaisons covalentes Al─Hg stables. Ce motif coopératif Al─Hg─Al permet l'activation d'hétérocumulènes par insertion et assure la réduction chimique de chalcogènes élémentaires."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-dna-spools-drugs-enzymes-linked.html",
+   "kind": "vulga",
+   "title": "Glowing DNA spools speed the search for drugs targeting two enzymes linked to pancreatic cancer",
+   "summary": "Inside every cell, about 2 meters (6.6 feet) of DNA are packed by wrapping around proteins called histones. Each of these \"spools\" is a nucleosome. Chemical marks are deposited on the histones and act as labels, telling the cell which parts of the genome to read and which to keep silent.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/a-new-method-to-speed-1.jpg",
+   "url": "https://phys.org/news/2026-12-dna-spools-drugs-enzymes-linked.html",
+   "source": "Phys.org",
+   "date": "2026-12-17",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "biochimie",
+   "ai": "Des nucléosomes fluorescents ont été conçus in vitro afin d'accélérer le criblage de molécules ciblant deux enzymes clés du cancer pancréatique. Ces outils permettent d'analyser en temps réel les modifications épigénétiques des histones régulant le compactage de l'ADN."
+  },
+  {
+   "id": "doi:10.1038/s41586-026-11432-4",
+   "kind": "paper",
+   "title": "FOS binding sites shape evolution of human activity-dependent gene programs",
+   "summary": "Understanding the molecular underpinnings of human brain evolution is critical to explaining how remarkable cognitive and social capabilities evolved in humans. Compared to other primates, humans have evolved a heightened ability to learn during an extended postnatal developmental period1.",
+   "image": null,
+   "url": "https://doi.org/10.1038/s41586-026-11432-4",
+   "source": "Nature",
+   "date": "2026-12-16",
+   "tags": [],
+   "oa": {
+    "url": "https://doi.org/10.1038/s41586-026-11432-4",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "biochimie",
+   "ai": "Dans un modèle neuronal in vitro homme-chimpanzé, 54 % des sites de liaison du facteur FOS (3 467 sites) présentent des divergences d'affinité spécifiques à chaque espèce. L'altération de ces amplificateurs modifie l'expression génique dépendante de l'activité synaptique et perturbe la décharge neuronale humaine."
+  },
+  {
+   "id": "doi:10.1038/s41586-026-11450-2",
+   "kind": "paper",
+   "title": "Genome-wide association study of child health and development in Japan",
+   "summary": "Understanding the influence of both genetics and environment on human health, especially early in life, is essential for shaping long-term health1. Here we use a nationwide prospective birth cohort, the Japan Environment and Children's Study, to conduct a large-scale population-based genetic study using biannual questionnaire surveys and…",
+   "image": null,
+   "url": "https://doi.org/10.1038/s41586-026-11450-2",
+   "source": "Nature",
+   "date": "2026-12-16",
+   "tags": [],
+   "oa": {
+    "url": "https://www.nature.com/articles/s41586-026-11450-2.pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "biochimie",
+   "ai": "Une vaste étude d'association pangénomique menée sur 80 639 enfants japonais a identifié 6 073 locus associés à 1 255 traits cliniques et d'exposition précoce. Parmi eux, 18 à 20 % représentent des associations génétiques inédites ouvrant de nouvelles pistes thérapeutiques."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-analysis-evidence-linking-common-pregnancy.html",
+   "kind": "vulga",
+   "title": "Analysis challenges evidence linking a common pregnancy pain reliever to daughters' fertility",
+   "summary": "Acetaminophen is used to treat pain and fever. Writing in Human Reproduction Open, hospital pharmacist Paola Mian and perinatologist Sanne Gordijn of the University Medical Center Groningen (UMCG) concluded that the findings of a Danish study on ovarian development do not warrant changing current guidance on the drug's use during…",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/acetaminophen.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-analysis-evidence-linking-common-pregnancy.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-17",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "medicaments",
+   "ai": "Une réévaluation critique remet en cause le lien supposé entre la prise de paracétamol durant la grossesse et des anomalies du développement ovarien chez les filles. Les auteurs confirment que les données actuelles ne justifient aucune modification des recommandations médicales établies."
+  },
+  {
+   "id": "doi:10.31234/3ndum",
+   "kind": "paper",
+   "title": "Altered states of consciousness during trauma encoding shape subsequent involuntary and voluntary memory",
+   "summary": "The NMDA-receptor antagonist nitrous oxide (N2O) may accelerate forgetting of traumatic experiences if administered shortly after a distressing event. Here, we investigate the effects of administering N2O during encoding of an analogue trauma on subsequent involuntary and voluntary trauma memories.",
+   "image": null,
+   "url": "https://doi.org/10.31234/3ndum",
+   "source": "PsyArXiv",
+   "date": "2026-12-17",
+   "tags": [
+    "Préprint"
+   ],
+   "oa": {
+    "url": "https://doi.org/10.31234/3ndum",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "medicaments",
+   "ai": "Chez 120 volontaires sains, l'inhalation de 50 % de protoxyde d'azote pendant le visionnage d'un film traumatique n'a pas réduit la fréquence des souvenirs intrusifs ultérieurs. Le gaz a provoqué une dissociation péritraumatique accrue et altéré la mémoire déclarative volontaire à la fin de la semaine."
+  },
+  {
+   "id": "doi:10.31234/3ndum_v1",
+   "kind": "paper",
+   "title": "Altered states of consciousness during trauma encoding shape subsequent involuntary and voluntary memory",
+   "summary": "The NMDA-receptor antagonist nitrous oxide (N2O) may accelerate forgetting of traumatic experiences if administered shortly after a distressing event. Here, we investigate the effects of administering N2O during encoding of an analogue trauma on subsequent involuntary and voluntary trauma memories.",
+   "image": null,
+   "url": "https://doi.org/10.31234/3ndum_v1",
+   "source": "PsyArXiv",
+   "date": "2026-12-17",
+   "tags": [
+    "Préprint"
+   ],
+   "oa": {
+    "url": "https://doi.org/10.31234/3ndum_v1",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "medicaments",
+   "ai": "L'administration de 50 % de protoxyde d'azote lors d'une expérience d'encodage traumatique chez l'humain n'a pas permis d'atténuer la survenue des reviviscences involontaires. Le traitement a au contraire favorisé un détachement dissociatif persistant et diminué les performances au rappel mnésique indicé."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-excessive-muscles-aging-body.html",
+   "kind": "vulga",
+   "title": "Excessive exercise makes muscles send aging signals to organs across the body, study suggests",
+   "summary": "\"The dose makes the poison,\" a phrase coined by Paracelsus in the 16th century, perfectly defines the thin line between beneficial and harmful. Water in recommended amounts is essential for the body's proper functioning.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/excessive-exercise-mak-1.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-excessive-muscles-aging-body.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-15",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "muscu",
+   "ai": "Cette publication vulgarisée rappelle que l'exercice physique poussé à l'excès peut amener le muscle à libérer des signaux systémiques de sénescence vers d'autres organes. Les auteurs soulignent la pertinence du concept toxicologique de dose pour préserver les adaptations bénéfiques de l'entraînement."
+  },
+  {
+   "id": "doi:10.21203/rs.3.rs-11797709/v1",
+   "kind": "paper",
+   "title": "Uphill treadmill running versus functional strength training for chronic ankle instability: A three-arm randomized controlled trial",
+   "summary": "Background Uphill treadmill running (UR) has shown benefits for chronic ankle instability (CAI), but its effects relative to multicomponent functional strength training (FST) remain unclear. This study aimed to compare the effects of UR, FST, and usual activity in young adults with CAI.",
+   "image": null,
+   "url": "https://doi.org/10.21203/rs.3.rs-11797709/v1",
+   "source": "Research Square",
+   "date": "2026-12-14",
+   "tags": [
+    "Essai randomisé",
+    "Préprint"
+   ],
+   "oa": {
+    "url": "https://doi.org/10.21203/rs.3.rs-11797709/v1",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "muscu",
+   "ai": "Un essai contrôlé randomisé montre que la course sur tapis incliné améliore le score d'instabilité de la cheville de 12,49 points par rapport au repos chez des jeunes adultes atteints d'instabilité chronique. Cette modalité s'avère être une alternative prometteuse au renforcement musculaire fonctionnel conventionnel."
+  },
+  {
+   "id": "doi:10.21203/rs.3.rs-11639257/v1",
+   "kind": "paper",
+   "title": "Efficacy of Resistance Exercise and Anti-Inflammatory Diet in Patients With Rheumatoid Arthritis: A Randomized Controlled Trial",
+   "summary": "Objective To evaluate the individual and combined effects of a 6-week progressive resistance exercise program and a 12-week anti-inflammatory diet on pain, quality of life, disease activity, and functional status in patients with rheumatoid arthritis.",
+   "image": null,
+   "url": "https://doi.org/10.21203/rs.3.rs-11639257/v1",
+   "source": "Research Square",
+   "date": "2026-12-14",
+   "tags": [
+    "Essai randomisé",
+    "Préprint"
+   ],
+   "oa": {
+    "url": "https://doi.org/10.21203/rs.3.rs-11639257/v1",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "muscu",
+   "ai": "Chez 100 patients atteints de polyarthrite rhumatoïde, l'alliance de 6 semaines de musculation progressive et de 12 semaines d'alimentation anti-inflammatoire améliore grandement la fonction physique (Hedges' g = 0,91). À 12 semaines, ce protocole combiné surpasse le contrôle et la diète isolée au test assis-debout."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-multiple-micronutrient-supplements-pregnancy-birth.html",
+   "kind": "vulga",
+   "title": "Multiple micronutrient supplements in pregnancy likely cut low birth weight risk",
+   "summary": "An updated review published in the Cochrane Database of Systematic Reviews has found that taking multiple micronutrient supplements (MMS) containing iron and folic acid during pregnancy probably reduces the risk of babies being born with low birth weight or small for gestational age in low- and middle-income countries, compared with iron…",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/pregnant-medicine.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-multiple-micronutrient-supplements-pregnancy-birth.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-17",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "nutrition",
+   "ai": "Une revue systématique Cochrane indique que l'apport combiné de multiples micronutriments avec fer et acide folique réduit le risque d'insuffisance pondérale néonatale dans les pays à revenus modestes. Ce protocole montre des bénéfices supérieurs à la seule supplémentation classique en fer et folate."
+  },
+  {
+   "id": "doi:10.1186/s40798-026-01184-w",
+   "kind": "paper",
+   "title": "Which Ergogenic Supplements Improve Exercise Performance in Hypoxia? A Systematic Review and Network Meta-analysis.",
+   "summary": "Current evidence suggests that caffeine supplementation may be among the most promising strategies for mitigating performance decrements during acute hypoxic exposure; however, the certainty of evidence supporting most interventions remains low.",
+   "image": null,
+   "url": "https://doi.org/10.1186/s40798-026-01184-w",
+   "source": "Sports medicine - open",
+   "date": "2026-12-16",
+   "tags": [
+    "Méta-analyse"
+   ],
+   "oa": {
+    "url": "https://link.springer.com/content/pdf/10.1186/s40798-026-01184-w.pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "nutrition",
+   "ai": "Une méta-analyse en réseau compilant 44 études classe la caféine au premier rang des compléments pour améliorer l'endurance en hypoxie (SMD = 0,81, probabilité SUCRA de 0,85). Les nitrates présentent également une tendance favorable pour différer l'épuisement à l'effort en altitude."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-side-stomach-position-body.html",
+   "kind": "vulga",
+   "title": "Back, side or stomach? How to pick the right sleep position for your body",
+   "summary": "If you were asked your favorite sleep position, you'd probably be able to answer pretty quickly.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/sleep-on-side.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-side-stomach-position-body.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-17",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "neuro",
+   "ai": "Ce guide pratique passe en revue les avantages et inconvénients des positions de sommeil sur le dos, le côté ou le ventre. Il propose des critères ergonomiques précis pour ajuster sa posture nocturne selon ses contraintes biomécaniques et vertébrales."
+  },
+  {
+   "id": "doi:10.1038/s41593-026-02521-8",
+   "kind": "paper",
+   "title": "Coordination of spike timing among the neurons of the cerebellum",
+   "summary": "We tend to think of neurons as either excitatory or inhibitory, but certain neurons chemically inhibit their downstream targets while electrically exciting their neighbors. For example, in the cerebellum, molecular layer interneurons (MLIs) inhibit Purkinje cells (P-cells) via release of GABA but promote spiking in each other via gap…",
+   "image": null,
+   "url": "https://doi.org/10.1038/s41593-026-02521-8",
+   "source": "Nature Neuroscience",
+   "date": "2026-12-14",
+   "tags": [],
+   "oa": {
+    "url": "https://www.researchsquare.com/article/rs-8681449/latest.pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "neuro",
+   "ai": "Une étude animale menée chez le ouistiti montre que les interneurones cérébelleux synchronisent leurs décharges à moins d'une milliseconde d'intervalle via des jonctions communicantes. Cette coordination fine permet une superposition inhibitrice constructive sur les cellules de Purkinje, évitant l'interférence destructive propre aux intervalles plus longs."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-blood-metabolites-insights-dementia.html",
+   "kind": "vulga",
+   "title": "Blood metabolites offer new insights into dementia risk and prevention",
+   "summary": "A large-scale study by an international research team has identified molecules in the blood that could help improve the prediction of dementia risk and explain how some established risk factors contribute to the development of the condition.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/blood-metabolites-offe.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-blood-metabolites-insights-dementia.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-17",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "longevite",
+   "ai": "Une étude métabolomique d'envergure internationale a identifié plusieurs biomarqueurs sanguins prédictifs du déclin cognitif et de la démence. Ces métabolites circulants permettent de cartographier les voies biochimiques intermédiaires reliant les facteurs de risque environnementaux à la neurodégénérescence."
+  },
+  {
+   "id": "doi:10.1007/s11357-026-02701-1",
+   "kind": "paper",
+   "title": "Intrinsic capacity tracks DNA methylation clocks of biological ageing and is modifiable by omega-3 supplementation: a geroscience-anchored secondary analysis of the DO-HEALTH 2×2×2 factorial randomised controlled trial.",
+   "summary": "A central goal of geroscience is to identify clinically tractable phenotypes that track the underlying biology of ageing and that are modifiable by interventions targeting ageing processes.",
+   "image": null,
+   "url": "https://doi.org/10.1007/s11357-026-02701-1",
+   "source": "GeroScience",
+   "date": "2026-12-16",
+   "tags": [
+    "Essai randomisé"
+   ],
+   "oa": {
+    "url": "https://link.springer.com/content/pdf/10.1007/s11357-026-02701-1.pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "longevite",
+   "ai": "Dans l'essai randomisé DO-HEALTH (2 115 personnes âgées), la capacité intrinsèque s'avère fortement corrélée aux horloges de méthylation GrimAge2 et DunedinPACE. Une supplémentation de 1 g/jour en oméga-3 marins durant trois ans a permis de rehausser significativement cette capacité globale face au déclin biologique."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-peak-darkness-winter-solstice-monday.html",
+   "kind": "vulga",
+   "title": "Peak darkness arrives with the winter solstice on Monday, but it only gets brighter from there",
+   "summary": "There's still plenty of cold in store for the coming winter, but at least it will start getting brighter soon.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/equinox-solstice-expla.jpg",
+   "url": "https://phys.org/news/2026-12-peak-darkness-winter-solstice-monday.html",
+   "source": "Phys.org",
+   "date": "2026-12-18",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "physique",
+   "ai": "Le solstice d'hiver marque la journée la plus courte et le point bas de luminosité annuelle dans l'hémisphère nord. Même si la période la plus froide de l'hiver débute, la durée d'exposition quotidienne au soleil recommence immédiatement à croître."
+  },
+  {
+   "id": "doi:10.1126/science.adx4103",
+   "kind": "paper",
+   "title": "Non-Landau quasiparticles in strain-tuned Sr 2 RuO 4",
+   "summary": "Interacting electrons can form metallic states beyond the Fermi liquid paradigm, a conceptual frontier of many-body physics mainly explored through bulk thermodynamics and transport. By contrast, the microscopics of anomalous single-particle excitations underlying non–Fermi liquid properties have been more challenging to uncover.",
+   "image": null,
+   "url": "https://doi.org/10.1126/science.adx4103",
+   "source": "Science",
+   "date": "2026-12-17",
+   "tags": [],
+   "oa": {
+    "url": "https://arxiv.org/pdf/2503.11311",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "physique",
+   "ai": "Des mesures par photoémission laser couplées à une contrainte uniaxiale ont mis en évidence des quasi-particules non-Landau dans le supraconducteur Sr2RuO4. Les excitations quantiques critiques y conservent une intégrité inattendue sans divergence de masse effective à proximité du point critique."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-bacteria-occupy-confined-spaces.html",
+   "kind": "vulga",
+   "title": "How swimming bacteria occupy confined spaces",
+   "summary": "Bacteria are ubiquitous in the environment, even occupying pores and channels barely wider than the cells themselves. Although crowding and frictional forces make these tight spaces hard to enter, some bacteria still find their way inside.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/illustration-of-green.jpg",
+   "url": "https://phys.org/news/2026-12-bacteria-occupy-confined-spaces.html",
+   "source": "Phys.org",
+   "date": "2026-12-17",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "exotique",
+   "ai": "Des travaux décrivent les stratégies hydrodynamiques employées par des bactéries mobiles pour pénétrer et circuler dans des pores microscopiques à peine plus larges qu'elles. Les cellules réussissent à s'y déplacer malgré les frottements élevés et un encombrement physique extrême."
+  },
+  {
+   "id": "url:https://techxplore.com/news/2026-12-ultrathin-transistors-power-chip.html",
+   "kind": "vulga",
+   "title": "New way to connect ultrathin transistors could fit more computing power on a chip",
+   "summary": "Fitting more computing power into a phone or laptop depends in part on how many tiny switches, called transistors, chipmakers can fit on a chip. A team led by Penn State researchers has developed a new way to make more space for those switches by growing electrical connections along the edges of ultrathin semiconductor sheets.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/new-way-to-connect-ult.jpg",
+   "url": "https://techxplore.com/news/2026-12-ultrathin-transistors-power-chip.html",
+   "source": "Tech Xplore",
+   "date": "2026-12-17",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "exotique",
+   "ai": "Des chercheurs ont mis au point une méthode de fabrication faisant croître des contacts métalliques sur la bordure de feuillets semi-conducteurs bidimensionnels. Cette géométrie latérale libère de la surface active pour accroître la densité de transistors intégrés sur les futures puces."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-el-nio-summer-extreme-energy.html",
+   "kind": "vulga",
+   "title": "An El Niño summer can bring extreme heat, fires and energy outages. Are you prepared?",
+   "summary": "With a strong El Niño already underway, Australia is expecting a hotter-than-usual summer. The Bureau of Meteorology puts the chance of above-average daytime and overnight temperatures at more than 80% across almost the entire country.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/extreme-heat-1.jpg",
+   "url": "https://phys.org/news/2026-12-el-nio-summer-extreme-energy.html",
+   "source": "Phys.org",
+   "date": "2026-12-17",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "exotique",
+   "ai": "L'installation d'un épisode El Niño de forte intensité fait grimper à plus de 80 % la probabilité de températures caniculaires anormales sur le territoire australien. Cette configuration météorologique alerte sur une multiplication des feux de brousse et des tensions sévères sur le réseau électrique."
+  }
+ ]
+}
