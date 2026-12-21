@@ -1,6 +1,108 @@
 {
  "episodes": [
   {
+   "id": "https://www.hubermanlab.com/episode/how-psychedelics-change-your-brain-gul-dolen",
+   "title": "How Psychedelics Change Your Brain | Dr. Gül Dölen",
+   "url": "https://www.hubermanlab.com/episode/how-psychedelics-change-your-brain-gul-dolen",
+   "date": "2026-12-21",
+   "duration": 9437,
+   "resume": "Dans cet épisode, Andrew Huberman reçoit la Dre Gül Dölen pour explorer comment les psychédéliques modifient le cerveau en réouvrant des périodes critiques de plasticité développementale. L'accent est mis sur le rôle clé du cadre thérapeutique et de l'environnement (« set and setting »), car les psychédéliques agissent comme des catalyseurs qui améliorent l'efficacité des thérapies et du réapprentissage. Les discussions abordent également l'impact de ces substances sur la sérotonine, la réhabilitation après un AVC et des expériences fascinantes menées sur les pieuvres. En conclusion, les psychédéliques ne constituent pas un remède passif, mais un outil puissant pour réengager la neuroplasticité de façon ciblée.",
+   "points": [
+    "Les psychédéliques permettent de réouvrir temporairement des périodes critiques de plasticité cérébrale chez l'adulte.",
+    "L'efficacité des traitements psychédéliques dépend de l'apprentissage guidé et de la thérapie réalisée pendant la période d'ouverture de la plasticité.",
+    "Plutôt que d'induire directement de la plasticité synaptique fixe, les psychédéliques induisent une métaplasticité, rendant le cerveau plus apte à changer.",
+    "L'administration de MDMA à des pieuvres solitaires augmente leurs comportements sociaux, prouvant la conservation évolutive des mécanismes de la sérotonine.",
+    "La réouverture des périodes critiques par la psilocybine ouvre des perspectives thérapeutiques inédites pour la rééducation motrice post-AVC."
+   ],
+   "protocoles": [],
+   "chapitres": [
+    {
+     "t": "00:00:00",
+     "titre": "Gül Dölen"
+    },
+    {
+     "t": "00:02:40",
+     "titre": "Apprentissage de la récompense sociale, sérotonine et oxytocine"
+    },
+    {
+     "t": "00:12:53",
+     "titre": "Réseaux sociaux, commérages, théorie de l'esprit et autisme"
+    },
+    {
+     "t": "00:21:44",
+     "titre": "Dopamine et sérotonine : apprentissage de la récompense et gratification différée"
+    },
+    {
+     "t": "00:25:52",
+     "titre": "Les différents types de psychédéliques"
+    },
+    {
+     "t": "00:32:31",
+     "titre": "Psychédéliques, cadre (« set and setting »), effets thérapeutiques et réouverture des périodes critiques"
+    },
+    {
+     "t": "00:41:47",
+     "titre": "Risques, sécurité et accompagnement thérapeutique"
+    },
+    {
+     "t": "00:47:03",
+     "titre": "Périodes critiques, cellules gliales et neuroplasticité"
+    },
+    {
+     "t": "00:53:16",
+     "titre": "Orienter la neuroplasticité : réhabilitation post-AVC assistée par psychédéliques"
+    },
+    {
+     "t": "00:59:31",
+     "titre": "ISRS vs psychédéliques : modèle du déséquilibre biochimique contre modèle d'apprentissage"
+    },
+    {
+     "t": "01:07:29",
+     "titre": "Épines dendritiques, limites des études in vitro et métaplasticité"
+    },
+    {
+     "t": "01:17:10",
+     "titre": "Métaplasticité et apprentissage"
+    },
+    {
+     "t": "01:21:09",
+     "titre": "MDMA, oxytocine et sérotonine"
+    },
+    {
+     "t": "01:28:59",
+     "titre": "Expérience psychédélique, musique, travail respiratoire et contexte thérapeutique"
+    },
+    {
+     "t": "01:40:40",
+     "titre": "Dissolution de l'égo, plasticité synaptique et recherche sur les psychédéliques"
+    },
+    {
+     "t": "01:47:25",
+     "titre": "Privation sensorielle, réouverture des périodes critiques et conscience"
+    },
+    {
+     "t": "01:52:35",
+     "titre": "Expériences mystiques, valeur thérapeutique et apprentissage"
+    },
+    {
+     "t": "02:08:57",
+     "titre": "Récupération motrice durable, clinique PANTHER et longévité"
+    },
+    {
+     "t": "02:15:10",
+     "titre": "Pieuvres, MDMA et interactions sociales"
+    },
+    {
+     "t": "02:21:26",
+     "titre": "L'inspiration derrière l'expérience sur les pieuvres"
+    },
+    {
+     "t": "02:28:34",
+     "titre": "Approbation de la FDA (MDMA, psilocybine), ibogaïne et risques cardiaques"
+    }
+   ]
+  },
+  {
    "id": "https://www.hubermanlab.com/episode/maximize-whole-body-health-and-vigor-with-science-daniel-lieberman",
    "title": "Maximize Whole-Body Health & Vigor with Science | Dr. Daniel Lieberman",
    "url": "https://www.hubermanlab.com/episode/maximize-whole-body-health-and-vigor-with-science-daniel-lieberman",

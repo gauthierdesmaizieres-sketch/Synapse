@@ -1,0 +1,438 @@
+{
+ "date": "2026-12-21",
+ "generated": "2026-12-21T12:31:04+00:00",
+ "domains": [
+  {
+   "id": "chimie",
+   "label": "Chimie",
+   "emoji": "⚗️",
+   "color": "#0ea5e9"
+  },
+  {
+   "id": "biochimie",
+   "label": "Biochimie",
+   "emoji": "🧬",
+   "color": "#8b5cf6"
+  },
+  {
+   "id": "medicaments",
+   "label": "Médicaments",
+   "emoji": "💊",
+   "color": "#ef4444"
+  },
+  {
+   "id": "muscu",
+   "label": "Musculation",
+   "emoji": "🏋️",
+   "color": "#f97316"
+  },
+  {
+   "id": "nutrition",
+   "label": "Nutrition",
+   "emoji": "🥗",
+   "color": "#22c55e"
+  },
+  {
+   "id": "neuro",
+   "label": "Neuro & sommeil",
+   "emoji": "🧠",
+   "color": "#ec4899"
+  },
+  {
+   "id": "longevite",
+   "label": "Longévité",
+   "emoji": "⏳",
+   "color": "#14b8a6"
+  },
+  {
+   "id": "physique",
+   "label": "Physique & astro",
+   "emoji": "🔭",
+   "color": "#6366f1"
+  },
+  {
+   "id": "exotique",
+   "label": "Hors sentiers",
+   "emoji": "🧭",
+   "color": "#a16207"
+  }
+ ],
+ "digest": "• Chimie & Synthèse : Réalisation inédite d'un couplage alcène-alcène « queue-à-queue » photocatalysé pour générer efficacement des architectures carbonées riches en sp³.\n• Biochimie cellulaire : Mise au point d'un circuit génétique à recombinases permettant à des cellules humaines de mémoriser des états et d'exécuter des boucles de comptage.\n• Musculation & Rééducation : L'électrolyse percutanée combinée à un travail excentrique surpasse la neurostimulation pour réduire la douleur de la fasciite plantaire.\n• Longévité & mTOR : La rapamycine restaure le potentiel des progéniteurs squelettiques âgés chez la souris, mais révèle des réponses osseuses contrastées selon le sexe.\n• Repositionnement thérapeutique : Analyse préclinique de la metformine contre l'épilepsie réfractaire et essai clinique de phase 2b évaluant les AINS contre la tuberculose.",
+ "items": [
+  {
+   "id": "url:https://phys.org/news/2026-12-catalysts-precise-rethinking-asymmetric-chemical.html",
+   "kind": "vulga",
+   "title": "Two catalysts, one precise transformation: Rethinking asymmetric chemical synthesis",
+   "summary": "Many pharmaceutical compounds contain amino acid derivatives, which are important building blocks in medicinal chemistry. These molecules can exist in two forms that are mirror images of each other, much like our right and left hands. While these forms have the same chemical composition, their biological properties may differ.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/two-catalysts-one-prec.jpg",
+   "url": "https://phys.org/news/2026-12-catalysts-precise-rethinking-asymmetric-chemical.html",
+   "source": "Phys.org",
+   "date": "2026-12-21",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "chimie",
+   "ai": "Les dérivés d'acides aminés constituent des briques essentielles en chimie médicinale existant sous forme d'énantiomères aux propriétés biologiques distinctes. La recherche repense la synthèse asymétrique en exploitant deux catalyseurs pour contrôler précisément cette chiralité."
+  },
+  {
+   "id": "doi:10.1038/s41467-026-81115-1",
+   "kind": "paper",
+   "title": "A context-aware single-cell proteomics analysis pipeline",
+   "summary": "Single-cell proteomics by mass spectrometry can now quantify hundreds to thousands of proteins per cell, but the field lacks standardised analysis pipelines that accommodate the diversity of instruments, sample preparation workflows and biological contexts encountered in practice.",
+   "image": null,
+   "url": "https://doi.org/10.1038/s41467-026-81115-1",
+   "source": "Nature Communications",
+   "date": "2026-12-18",
+   "tags": [],
+   "oa": {
+    "url": "https://www.nature.com/articles/s41467-026-81115-1_reference.pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "chimie",
+   "ai": "Le pipeline CASPA standardise l'analyse protéomique sur cellule unique en intégrant des modèles de langage pour fiabiliser l'annotation cellulaire. Validé sur une tumeur cutanée, il a concordé avec le tri cellulaire FACS sur 226 des 249 cellules analysées."
+  },
+  {
+   "id": "doi:10.1038/s41467-026-80605-6",
+   "kind": "paper",
+   "title": "Photocatalyzed tail-to-tail olefin cross-coupling",
+   "summary": "Olefin cross-coupling has emerged as a powerful strategy for constructing C(sp 3 )–C(sp 3 ) bonds from simple and abundant feedstocks such as alkenes; however, achieving tail-to-tail regioselectivity remains a longstanding challenge. Herein, we report a modular approach that reliably enables this regiochemical outcome.",
+   "image": null,
+   "url": "https://doi.org/10.1038/s41467-026-80605-6",
+   "source": "Nature Communications",
+   "date": "2026-12-18",
+   "tags": [],
+   "oa": {
+    "url": "https://www.nature.com/articles/s41467-026-80605-6_reference.pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "chimie",
+   "ai": "Cette méthode réalise un couplage croisé d'alcènes « queue-à-queue » à régiosélectivité maîtrisée pour créer des liaisons C(sp³)–C(sp³). L'approche combine une hydroboration in situ et une catalyse photorédox sans isoler les intermédiaires organoborés."
+  },
+  {
+   "id": "doi:10.1038/s41592-026-03409-y",
+   "kind": "paper",
+   "title": "TomoSegNet: augmented membrane segmentation for cryo-electron tomography by simulating the cellular context",
+   "summary": "Membrane segmentation is an essential task in the workflow for processing cryo-electron tomography data. Recently, machine learning algorithms have successfully been adopted to perform membrane segmentation; however, the performance of these approaches is limited by the training dataset, as models are trained from manual annotations…",
+   "image": null,
+   "url": "https://doi.org/10.1038/s41592-026-03409-y",
+   "source": "Nature Methods",
+   "date": "2026-12-17",
+   "tags": [],
+   "oa": {
+    "url": "https://www.nature.com/articles/s41592-026-03409-y.pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "biochimie",
+   "ai": "Entraîné exclusivement sur des données synthétiques issues d'un simulateur biophysique, le modèle TomoSegNet améliore la segmentation membranaire en cryo-tomographie électronique. Il surpasse les outils existants, notamment pour reconstituer les membranes masquées par les distorsions d'imagerie."
+  },
+  {
+   "id": "doi:10.1038/s41467-026-81117-z",
+   "kind": "paper",
+   "title": "Simulating a for-loop in the human genome: Design and evaluation of recombinase genetic programs that count to three",
+   "summary": "Living cells mirror computer programs in how they receive signals, update internal memory, and execute corresponding functions. To make tuning these cellular behaviors as straightforward as writing code could advance basic research and therapeutic development.",
+   "image": null,
+   "url": "https://doi.org/10.1038/s41467-026-81117-z",
+   "source": "Nature Communications",
+   "date": "2026-12-18",
+   "tags": [],
+   "oa": {
+    "url": "https://www.nature.com/articles/s41467-026-81117-z_reference.pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "biochimie",
+   "ai": "Des chercheurs ont conçu in vitro des programmes génétiques séquentiels utilisant des recombinases à tyrosine pour doter les cellules humaines d'une mémoire d'états. Couplé au biocapteur αHER2-SynNotch, ce système permet aux cellules de compter et de mémoriser leur rencontre avec des cellules cancéreuses."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-anticancer-drug-alzheimer-treatment-link.html",
+   "kind": "vulga",
+   "title": "Could an anticancer drug serve as a new Alzheimer's treatment? Researchers identify missing link",
+   "summary": "With Alzheimer's disease affecting roughly 1 in 9 South Carolinians age 65 and older, researchers at MUSC are tackling the challenge by exploring a new approach to treatment. In a study published in EMBO Reports, the team identified a mechanism that may help to explain why aging brain cells struggle to remove damaged mitochondria, a…",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/could-an-anticancer-dr.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-anticancer-drug-alzheimer-treatment-link.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-20",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "medicaments",
+   "ai": "Des chercheurs ont identifié un mécanisme expliquant l'incapacité des cellules cérébrales vieillissantes à éliminer leurs mitochondries endommagées dans la maladie d'Alzheimer. Cette découverte ouvre la voie au repositionnement potentiel d'un médicament anticancéreux pour traiter ce déficit."
+  },
+  {
+   "id": "doi:10.1038/s41467-026-79899-3",
+   "kind": "paper",
+   "title": "Acetylsalicylic acid and ibuprofen as host-directed therapy for pulmonary tuberculosis: the SMA-TB phase 2 randomized trial.",
+   "summary": "Novel strategies are needed to improve tuberculosis (TB) treatment outcomes. In this phase 2b randomised, double-blind, placebo-controlled trial, adults with newly diagnosed pulmonary TB were randomly assigned to standard TB treatment plus acetylsalicylic acid (ASA, 300 mg), ibuprofen (IBU, 400 mg) or placebo for 8 weeks.",
+   "image": null,
+   "url": "https://doi.org/10.1038/s41467-026-79899-3",
+   "source": "Nature communications",
+   "date": "2026-12-17",
+   "tags": [
+    "Essai randomisé"
+   ],
+   "oa": {
+    "url": "https://europepmc.org/articles/PMC13882117",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "medicaments",
+   "ai": "Dans un essai clinique de phase 2b sur 210 patients tuberculeux, l'aspirine et l'ibuprofène n'ont pas atteint leurs critères d'efficacité primaires. Toutefois, l'aspirine a accéléré la résorption radiologique des cavités dès huit semaines avec une différence de risque de 0,22."
+  },
+  {
+   "id": "doi:10.1371/journal.pone.0357734",
+   "kind": "paper",
+   "title": "Application of wet healing technique in postoperative care of keloid micro-punch: Empirical research quantitative.",
+   "summary": "Wet-healing after keloid micro-punch excision accelerates healing, reduces pain and pigmentation, and improves patient compliance and satisfaction, providing an effective postoperative management strategy. Patient and public contribution: The participation of keloid patients was critical to this study.",
+   "image": null,
+   "url": "https://doi.org/10.1371/journal.pone.0357734",
+   "source": "PloS one",
+   "date": "2026-12-17",
+   "tags": [
+    "Essai randomisé"
+   ],
+   "oa": {
+    "url": "https://europepmc.org/articles/PMC13880786",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "medicaments",
+   "ai": "Un essai contrôlé randomisé sur 124 patients démontre la supériorité de la cicatrisation en milieu humide après micro-punch de chéloïdes. Ce protocole hydrocolloïde a significativement accéléré le bourgeonnement tissulaire et diminué la douleur lors des soins (p < 0,05)."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-women-reveal-limits-advice.html",
+   "kind": "vulga",
+   "title": "What nearly 50,000 women reveal about the limits of exercise advice",
+   "summary": "In the spring and summer of 2015, thousands of older women across the United States began receiving materials in the mail. There were newsletters with suggestions for becoming more active, guides to exercising at home, resistance bands and pedometers. Monthly automated phone calls offered encouragement.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/older-women-exercise.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-women-reveal-limits-advice.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-17",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "muscu",
+   "ai": "Une intervention menée auprès de près de 50 000 femmes âgées a évalué l'impact de conseils d'activité physique envoyés à domicile. L'étude examine l'efficacité concrète des guides d'exercices, des bandes élastiques et des podomètres pour modifier durablement les habitudes motrices."
+  },
+  {
+   "id": "doi:10.1186/s40798-026-01167-x",
+   "kind": "paper",
+   "title": "Progression of Functional and Psychological Outcomes in Athletes with Acute Ankle Injuries Undergoing Non-surgical Rehabilitation: A Systematic Review.",
+   "summary": "Conservative rehabilitation supports short- to mid-term recovery in pain, range of motion, strength, and balance after an acute ankle injury. However, inconsistent tools, limited psychological assessment, and limited long-term follow-up restrict identification of reliable RTP predictors.",
+   "image": null,
+   "url": "https://doi.org/10.1186/s40798-026-01167-x",
+   "source": "Sports medicine - open",
+   "date": "2026-12-17",
+   "tags": [
+    "Revue systématique"
+   ],
+   "oa": {
+    "url": "https://europepmc.org/articles/PMC13882003",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "muscu",
+   "ai": "Cette revue systématique de 15 études chez des sportifs blessés à la cheville montre une réduction précoce de la douleur sous rééducation conservatrice. Si la force et l'amplitude s'améliorent progressivement, le suivi des athlètes dépasse très rarement trois mois."
+  },
+  {
+   "id": "doi:10.1371/journal.pone.0364643",
+   "kind": "paper",
+   "title": "Effectiveness of percutaneous electrolysis versus percutaneous electrical nerve stimulation in military personnel with plantar fasciitis: A randomized clinical trial.",
+   "summary": "The comparison between PE and PENS combined with eccentric exercise showed greater short-term improvements in pain intensity and plantar fascia thickness in the PE group. Because both groups received an active, ultrasound-guided invasive technique and no non-active control group was included, these findings reflect a comparison between…",
+   "image": null,
+   "url": "https://doi.org/10.1371/journal.pone.0364643",
+   "source": "PloS one",
+   "date": "2026-12-18",
+   "tags": [
+    "Essai randomisé"
+   ],
+   "oa": {
+    "url": "https://europepmc.org/articles/PMC13885518",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "muscu",
+   "ai": "Cet essai randomisé sur 67 militaires atteints de fasciite plantaire montre l'efficacité supérieure de l'électrolyse percutanée couplée à des exercices excentriques par rapport à la neurostimulation. L'électrolyse a diminué plus fortement la douleur (p = 0,023) et l'épaisseur aponévrotique (p < 0,001)."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-protein-early-breast-newborns-generate.html",
+   "kind": "vulga",
+   "title": "A protein in early breast milk may help newborns generate their own heat",
+   "summary": "In addition to nourishing and hydrating babies, transferring antibodies, creating a bond and preventing future diseases, breastfeeding also helps keep babies warm in their first days of life, thus preventing hypothermia.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2022/breastfeeding-4.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-protein-early-breast-newborns-generate.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-17",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "nutrition",
+   "ai": "Une protéine identifiée dans le premier lait maternel stimulerait directement la production de chaleur chez les nouveau-nés. Cette fonction thermique essentielle aide à prévenir l'hypothermie infantile au cours des tout premiers jours de vie."
+  },
+  {
+   "id": "doi:10.1007/s11011-026-02051-z",
+   "kind": "paper",
+   "title": "Antidiabetic drugs as repurposing candidates for epilepsy: a systematic review of preclinical studies.",
+   "summary": "Epilepsy, a chronic neurological condition characterized by recurrent spontaneous seizures, is one of the most prevalent neurological disorders, affecting approximately 50 million people worldwide. Nearly 30% of patients remain refractory to available treatments, continuing to experience seizures.",
+   "image": null,
+   "url": "https://doi.org/10.1007/s11011-026-02051-z",
+   "source": "Metabolic brain disease",
+   "date": "2026-12-17",
+   "tags": [
+    "Revue systématique",
+    "Animal / in vitro"
+   ],
+   "oa": {
+    "url": "https://europepmc.org/articles/PMC13881910",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "nutrition",
+   "ai": "D'après une revue systématique de 42 études précliniques sur rongeurs, plusieurs antidiabétiques réduisent les crises dans des modèles expérimentaux d'épilepsie. La metformine est la molécule la plus étudiée (33 % des travaux), agissant principalement sur les marqueurs neuro-inflammatoires."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-scientists-succeed-people-temporarily-bike.html",
+   "kind": "vulga",
+   "title": "Scientists succeed at making people temporarily 'forget' how to ride a bike",
+   "summary": "You can go years without riding a bike and still hop on and pedal away. So how could a few minutes of practice make you worse at it? In a new study, 20 adults tried riding a bicycle with reversed steering. Turn the handlebars to the right, and the front wheel swings left.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/scientists-succeed-at.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-scientists-succeed-people-temporarily-bike.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-21",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "neuro",
+   "ai": "En soumettant 20 adultes à un vélo doté d'une direction inversée, des chercheurs ont provoqué une régression motrice temporaire. Quelques minutes de pratique suffisent à court-circuiter des coordinations motrices pourtant automatisées depuis des années."
+  },
+  {
+   "id": "doi:10.1038/s41467-026-81133-z",
+   "kind": "paper",
+   "title": "Electroencephalographic activity patterns distinguish interdigitated default and frontoparietal networks",
+   "summary": "The brain is comprised of distributed functional networks that operate on diverse time scales. Evidence from precision functional magnetic resonance imaging (fMRI) shows that canonical networks, including default (DN), frontoparietal control (FPCN), and dorsal attention (dATN), each fractionate into multiple finely interdigitated…",
+   "image": null,
+   "url": "https://doi.org/10.1038/s41467-026-81133-z",
+   "source": "Nature Communications",
+   "date": "2026-12-18",
+   "tags": [],
+   "oa": {
+    "url": "https://www.nature.com/articles/s41467-026-81133-z_reference.pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "neuro",
+   "ai": "En couplant l'EEG et l'IRM fonctionnelle, des chercheurs ont isolé les signatures électrophysiologiques distinctes des sous-réseaux cérébraux DNa et DNb. Ces profils oscillatoires s'avèrent stables au repos comme lors de tâches cognitives exigeantes."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-drug-experimental-alzheimer-treatment-brain.html",
+   "kind": "vulga",
+   "title": "New drug design helps experimental Alzheimer's treatment reach the brain",
+   "summary": "A newly designed Alzheimer's drug improves learning and memory to healthy levels in a mouse model of the disease. In Alzheimer's disease, a brain protein called tau stops working correctly, which destabilizes important parts of brain cells' internal architecture.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/new-drug-design-helps.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-drug-experimental-alzheimer-treatment-brain.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-18",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "longevite",
+   "ai": "Testée sur un modèle murin de la maladie d'Alzheimer, une nouvelle molécule expérimentale restaure la mémoire et l'apprentissage à des niveaux normaux. Le composé cible les altérations de la protéine tau pour stabiliser l'architecture interne des neurones."
+  },
+  {
+   "id": "doi:10.1126/sciadv.aeh2931",
+   "kind": "paper",
+   "title": "Rapamycin enhances aged skeletal progenitors with sex-dependent skeletal effects.",
+   "summary": "Aging compromises skeletal regeneration in part through progressive dysfunction of skeletal stem and progenitor cells (SSPCs). Here, we show that rapamycin restores multiple functional and molecular properties of aged SSPCs, increasing clonogenicity and osteogenic potential.",
+   "image": null,
+   "url": "https://doi.org/10.1126/sciadv.aeh2931",
+   "source": "Science advances",
+   "date": "2026-12-18",
+   "tags": [],
+   "oa": {
+    "url": "https://europepmc.org/articles/PMC13885370",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "longevite",
+   "ai": "Chez la souris âgée, la rapamycine restaure le potentiel ostéogénique des progéniteurs squelettiques, mais son administration continue dégrade le volume osseux des femelles. En revanche, un traitement transitoire suivi d'un sevrage confère un bénéfice osseux cortical durable aux femelles."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-dutch-platform-reveals-physics.html",
+   "kind": "vulga",
+   "title": "A Dutch train platform reveals the physics of waiting",
+   "summary": "At Eindhoven Central Station in the Netherlands, between two buildings, one of which houses a café and a waiting room, there is a bench on platform 2, between tracks 3 and 4. Every day, hundreds of people come and go around it: some sit down, others give up because it is already occupied, and others stand nearby, alone or in company.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/a-dutch-train-platform.jpg",
+   "url": "https://phys.org/news/2026-12-dutch-platform-reveals-physics.html",
+   "source": "Phys.org",
+   "date": "2026-12-21",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "physique",
+   "ai": "L'observation continue d'un banc sur un quai de gare à Eindhoven a servi de modèle pour analyser la physique des flux piétons. L'étude formalise les choix d'assise et les dynamiques de renoncement qui régissent l'attente humaine."
+  },
+  {
+   "id": "doi:10.1126/science.adw7532",
+   "kind": "paper",
+   "title": "Signatures of superconductivity near reentrant and fractional quantum anomalous Hall insulators",
+   "summary": "Two-dimensional moiré Chern bands provide a highly tunable platform for exploring a variety of many-body quantum phases. Flat Chern bands can, in principle, host exotic superconducting phases together with fractional topological phases.",
+   "image": null,
+   "url": "https://doi.org/10.1126/science.adw7532",
+   "source": "Science",
+   "date": "2026-12-17",
+   "tags": [],
+   "oa": {
+    "url": "https://arxiv.org/pdf/2504.06972",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "physique",
+   "ai": "Des signatures de supraconductivité ont été détectées dans la première bande de Chern d'un bicouche torsadé de MoTe₂. Cette phase émerge directement d'un état à effet Hall quantique anomal au sein de ce matériau moiré."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-farming-solution-carbon-dioxide-atmosphere.html",
+   "kind": "vulga",
+   "title": "A new farming solution could remove carbon dioxide from the atmosphere and boost crops",
+   "summary": "Adam Wilbourne, whose family has farmed in Clarksville, Virginia, for a century, is trying a new twist on the age-old practice of spreading crushed rock on cropland to improve his soil and boost his yields.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/climate-farm-rock-weat-5.jpg",
+   "url": "https://phys.org/news/2026-12-farming-solution-carbon-dioxide-atmosphere.html",
+   "source": "Phys.org",
+   "date": "2026-12-18",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "exotique",
+   "ai": "Une exploitation agricole teste l'épandage de poussière de roche sur ses cultures pour stimuler les rendements tout en piégeant le dioxyde de carbone. Cette approche d'altération forcée optimise la qualité des sols tout en capturant durablement le carbone atmosphérique."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-accidental-discovery-years-dont-ears.html",
+   "kind": "vulga",
+   "title": "An accidental discovery 50 years ago showed we don't just hear with our ears",
+   "summary": "Do you always believe what you hear? Listening might seem to be a task primarily accomplished by our ears. But an accidental discovery published 50 years ago this month challenged that idea, showing that our eyes also affect what we hear.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/an-accidental-discover.jpg",
+   "url": "https://phys.org/news/2026-12-accidental-discovery-years-dont-ears.html",
+   "source": "Phys.org",
+   "date": "2026-12-17",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "exotique",
+   "ai": "Une expérience menée il y a 50 ans a prouvé que la perception auditive dépend en partie des signaux visuels captés simultanément. Le cerveau combine ainsi la vue des mouvements labiaux pour décoder plus précisément les flux de parole."
+  },
+  {
+   "id": "url:https://techxplore.com/news/2026-12-japan-favored-ai-thousands-cultural.html",
+   "kind": "vulga",
+   "title": "Japan favored by AI models when tested on thousands of open-ended cultural questions, study finds",
+   "summary": "AI models do not select cultural references evenly from around the world, favoring instead a small number of countries including Japan and the United States, a new study shows. The paper, \"Why are all LLMs Obsessed with Japanese Culture?",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2021/japans-park.jpg",
+   "url": "https://techxplore.com/news/2026-12-japan-favored-ai-thousands-cultural.html",
+   "source": "Tech Xplore",
+   "date": "2026-12-18",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "exotique",
+   "ai": "Une étude sur plusieurs milliers de requêtes ouvertes démontre que les modèles de langage actuels privilégient nettement les références culturelles du Japon et des États-Unis. Ce biais reflète une distribution inégale des corpus d'entraînement au détriment du reste du monde."
+  }
+ ]
+}
