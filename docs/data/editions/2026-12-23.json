@@ -1,0 +1,455 @@
+{
+ "date": "2026-12-23",
+ "generated": "2026-12-23T11:57:26+00:00",
+ "domains": [
+  {
+   "id": "chimie",
+   "label": "Chimie",
+   "emoji": "⚗️",
+   "color": "#0ea5e9"
+  },
+  {
+   "id": "biochimie",
+   "label": "Biochimie",
+   "emoji": "🧬",
+   "color": "#8b5cf6"
+  },
+  {
+   "id": "medicaments",
+   "label": "Médicaments",
+   "emoji": "💊",
+   "color": "#ef4444"
+  },
+  {
+   "id": "muscu",
+   "label": "Musculation",
+   "emoji": "🏋️",
+   "color": "#f97316"
+  },
+  {
+   "id": "nutrition",
+   "label": "Nutrition",
+   "emoji": "🥗",
+   "color": "#22c55e"
+  },
+  {
+   "id": "neuro",
+   "label": "Neuro & sommeil",
+   "emoji": "🧠",
+   "color": "#ec4899"
+  },
+  {
+   "id": "longevite",
+   "label": "Longévité",
+   "emoji": "⏳",
+   "color": "#14b8a6"
+  },
+  {
+   "id": "physique",
+   "label": "Physique & astro",
+   "emoji": "🔭",
+   "color": "#6366f1"
+  },
+  {
+   "id": "exotique",
+   "label": "Hors sentiers",
+   "emoji": "🧭",
+   "color": "#a16207"
+  }
+ ],
+ "digest": "• Chimie : découverte d'un complexe monomérique actif de Rh(III) et catalyse synergique pour fonctionnaliser des anilines alcooliques.\n• Musculation & BFR : l'occlusion artérielle à 80 % majore l'hypoxie musculaire en récupération, tandis que le BFR stimule la signalisation AMPK-PGC-1α.\n• Médicaments : le tirzépatide induit de fréquents effets gastro-intestinaux lors de l'escalade de dose, et les inhibiteurs de SGLT2 sont associés au phimosis.\n• Biochimie : les méthodes basées sur des modèles 3D rivalisent avec l'IA pour prédire la structure de l'ARN.",
+ "items": [
+  {
+   "id": "url:https://phys.org/news/2026-12-room-temperature-surplus-sulfur-polymers.html",
+   "kind": "vulga",
+   "title": "Room-temperature process converts surplus sulfur into polymers without a catalyst",
+   "summary": "Sulfur, a byproduct of petroleum refining, is in surplus by approximately 7 million metric tons each year. Polymerization is a feasible way of consuming this excess, but conventional reaction techniques are not environmentally benign, leaving researchers searching for an environmentally friendly way to use up excess sulfur.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/surplus-sulfur-transfo.jpg",
+   "url": "https://phys.org/news/2026-12-room-temperature-surplus-sulfur-polymers.html",
+   "source": "Phys.org",
+   "date": "2026-12-23",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "chimie",
+   "ai": "Un procédé à température ambiante permet de convertir le soufre excédentaire du raffinage en polymères sans recourir à un catalyseur. Cette approche valorise une partie des 7 millions de tonnes de surplus annuel via une synthèse plus écologique."
+  },
+  {
+   "id": "doi:10.1038/s41467-026-80849-2",
+   "kind": "paper",
+   "title": "Synergistic catalysis enables chemoselective asymmetric carbene N–H insertion of functionalized anilines",
+   "summary": "Selective carbene transfer in the presence of multiple reactive functional groups represents a central objective in catalytic asymmetric synthesis. Chemoselective asymmetric N-H insertion in the presence of free alcohols has remained a formidable challenge in carbene chemistry because hydroxy functionalities can participate in competing…",
+   "image": null,
+   "url": "https://doi.org/10.1038/s41467-026-80849-2",
+   "source": "Nature Communications",
+   "date": "2026-12-21",
+   "tags": [],
+   "oa": {
+    "url": "https://www.nature.com/articles/s41467-026-80849-2.pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "chimie",
+   "ai": "Une catalyse synergique ruthénium(II)/organocatalyseur chiral permet l'insertion asymétrique chimiosélective de carbènes dans la liaison N–H d'anilines portant des alcools libres. Ce protocole efficace, également adaptable sous lumière bleue, offre un accès direct à des α-amino esters N-arylés à haute valeur ajoutée."
+  },
+  {
+   "id": "doi:10.1038/s41467-026-80536-2",
+   "kind": "paper",
+   "title": "Hidden mononuclear catalysis within dirhodium(II)/phosphine systems revealing mechanism, active species, and stereoselectivity",
+   "summary": "Dirhodium(II) carboxylates are widely used catalysts, yet achieving high enantioselectivity through externally added chiral ligands has remained challenging. Recent studies have shown that chiral bisphosphine ligands can promote highly selective transformations, although the identity of the catalytically active species has remained…",
+   "image": null,
+   "url": "https://doi.org/10.1038/s41467-026-80536-2",
+   "source": "Nature Communications",
+   "date": "2026-12-19",
+   "tags": [],
+   "oa": {
+    "url": "https://www.nature.com/articles/s41467-026-80536-2_reference.pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "chimie",
+   "ai": "Cette étude révèle que l'espèce active dans les arylations catalysées par dirhodium(II)/Josiphos provient du clivage de la liaison Rh–Rh en un monomère de Rh(III). Ce complexe monomérique chiral isolé surpasse les dimères initiaux en réactivité et en stéréosélectivité."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-synthetic-molecule-proteins-gene-friedreich.html",
+   "kind": "vulga",
+   "title": "Synthetic molecule recruits proteins to help restore gene expression in Friedreich's ataxia",
+   "summary": "In diseases driven by loss of a gene's expression, such as the neurodegenerative disorder Friedreich's ataxia, creating a synthetic (artificial) molecule to induce expression may help mitigate symptoms. St. Jude Children's Research Hospital and Dana-Farber Cancer Institute scientists have created such a molecule for the disorder.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/rewired-proteins-use-t.jpg",
+   "url": "https://phys.org/news/2026-12-synthetic-molecule-proteins-gene-friedreich.html",
+   "source": "Phys.org",
+   "date": "2026-12-22",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "biochimie",
+   "ai": "Des chercheurs ont conçu une molécule synthétique capable de recruter des protéines pour stimuler l'expression génique dans l'ataxie de Friedreich. Cette stratégie offre un nouvel espoir thérapeutique pour restaurer la fonction cellulaire et atténuer les symptômes neurodégénératifs."
+  },
+  {
+   "id": "doi:10.1038/s41592-026-03293-6",
+   "kind": "paper",
+   "title": "Template-based RNA structure prediction advanced through a blind code competition",
+   "summary": "Automatically predicting RNA three-dimensional (3D) structure from sequence remains an unsolved challenge in biology and biotechnology. Here we describe a Kaggle code competition engaging over 1,700 teams and 43 previously unreleased structures to tackle this challenge.",
+   "image": null,
+   "url": "https://doi.org/10.1038/s41592-026-03293-6",
+   "source": "Nature Methods",
+   "date": "2026-12-21",
+   "tags": [],
+   "oa": {
+    "url": "https://www.nature.com/articles/s41592-026-03293-6.pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "biochimie",
+   "ai": "Une compétition de code impliquant plus de 1 700 équipes montre que la découverte de gabarits 3D rivalise avec le deep learning pour prédire la structure de l'ARN. Le modèle unifié RNAPro surpasse les modèles individuels sur 43 structures tests non publiées."
+  },
+  {
+   "id": "doi:10.7554/elife.108823.3",
+   "kind": "paper",
+   "title": "Multi-barrier unfolding of the double-knotted protein, TrmD-Tm1570, revealed by single-molecule force spectroscopy and molecular dynamics",
+   "summary": "The doubly knotted motif is one of the least expected features in proteins, occurring in both globular and transmembrane forms. Here, we focus on globular protein members of the methyltransferase family: the TrmD-Tm1570 protein, which contains two deep 3 1 knots, and the single-knotted proteins TrmD and Tm1570, all from Calditerrivibrio…",
+   "image": null,
+   "url": "https://doi.org/10.7554/elife.108823.3",
+   "source": "eLife",
+   "date": "2026-12-22",
+   "tags": [],
+   "oa": {
+    "url": "https://doi.org/10.7554/elife.108823.3",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "biochimie",
+   "ai": "Cette étude in vitro et par dynamique moléculaire montre que les contacts natifs ne suffisent pas à replier la protéine à double nœud TrmD-Tm1570. Les simulations révèlent quatre voies de dépliement et suggèrent la nécessité de chaperons moléculaires pour le nouage complet."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-diabetes-drugs-foreskin-tightening.html",
+   "kind": "vulga",
+   "title": "Certain diabetes drugs may increase the risk of foreskin tightening",
+   "summary": "Sodium-glucose cotransporter 2 (SGLT2) inhibitors are effective medications that lower blood sugar and protect the heart and kidneys, but they may increase the risk of genital infections. New research in the Journal of Internal Medicine found that the drugs were also associated with a condition called phimosis, in which the foreskin is…",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/drug.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-diabetes-drugs-foreskin-tightening.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-23",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "medicaments",
+   "ai": "Les inhibiteurs du SGLT2, prescrits contre le diabète et les troubles cardiorénaux, sont associés à un risque accru de phimosis. Cette complication génitale s'ajoute au risque déjà connu d'infections locales sous cette classe thérapeutique."
+  },
+  {
+   "id": "doi:10.21203/rs.3.rs-11647181/v1",
+   "kind": "paper",
+   "title": "Long-Term Antibody Persistence 5 Years after Vaccination with Live Attenuated Varicella Vaccine: Follow-Up of a Supplemental Randomised Phase 3 Trial",
+   "summary": "Background For a licensed live attenuated varicella vaccine, the regulatory authority required a supplemental phase 3 trial after approval to re-evaluate immunogenicity and safety; the trial used cell-factory-produced vaccine because the manufacturing process had changed from the conventional process before the trial began.",
+   "image": null,
+   "url": "https://doi.org/10.21203/rs.3.rs-11647181/v1",
+   "source": "Research Square",
+   "date": "2026-12-21",
+   "tags": [
+    "Essai randomisé",
+    "Préprint"
+   ],
+   "oa": {
+    "url": "https://doi.org/10.21203/rs.3.rs-11647181/v1",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "medicaments",
+   "ai": "Un essai clinique randomisé de phase 3 chez 876 enfants démontre le maintien d'une séropositivité vaccinale élevée à 5 ans contre la varicelle (94,4 % contre 91 % pour le contrôle). Ces données confirment la persistance immunitaire à long terme du vaccin produit en usine cellulaire."
+  },
+  {
+   "id": "doi:10.21203/rs.3.rs-12179877/v1",
+   "kind": "paper",
+   "title": "Incidence and characterisation of adverse events associated with tirzepatide in adults with overweight or obesity without type 2 diabetes mellitus: a systematic review",
+   "summary": "The safety burden of tirzepatide in this population is dominated by gastrointestinal events during dose escalation, whereas rare and late events remain uncertain.",
+   "image": null,
+   "url": "https://doi.org/10.21203/rs.3.rs-12179877/v1",
+   "source": "Research Square",
+   "date": "2026-12-22",
+   "tags": [
+    "Revue systématique",
+    "Préprint"
+   ],
+   "oa": {
+    "url": "https://doi.org/10.21203/rs.3.rs-12179877/v1",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "medicaments",
+   "ai": "Une revue systématique de quatre essais incluant 3 998 participants sans diabète confirme une incidence accrue de nausées, vomissements et diarrhées sous tirzépatide durant l'escalade de dose. Les abandons de traitement pour effets indésirables atteignent 1,8 à 10,5 %."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-explore-mirna-therapy-ischemic-recovery.html",
+   "kind": "vulga",
+   "title": "Researchers explore exercise, miRNA therapy for ischemic stroke recovery",
+   "summary": "Researchers from Chonnam National University have investigated whether combining exercise with miR-495–3p inhibition could improve recovery after ischemic stroke. In a rat model, the combined treatment reduced brain infarct volume, improved motor function and suppressed endoplasmic reticulum stress, autophagy and apoptosis-related…",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/researchers-explore-ex.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-explore-mirna-therapy-ischemic-recovery.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-22",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "muscu",
+   "ai": "Dans une étude animale chez le rat, l'association de l'exercice et de l'inhibition du miR-495-3p favorise la récupération après un AVC ischémique. Ce protocole réduit le volume de l'infarctus cérébral et améliore significativement les fonctions motrices."
+  },
+  {
+   "id": "doi:10.21203/rs.3.rs-11506972/v1",
+   "kind": "paper",
+   "title": "Acute muscle oxygenation responses to recovery-interval blood flow restriction during high-intensity cycling: a randomized crossover study",
+   "summary": "Background The effect of individualized thigh cuff pressure on muscle oxygenation between high-intensity cycling bouts remains uncertain. We compared three active pressures with a low-pressure sham condition.",
+   "image": null,
+   "url": "https://doi.org/10.21203/rs.3.rs-11506972/v1",
+   "source": "Research Square",
+   "date": "2026-12-22",
+   "tags": [
+    "Essai randomisé",
+    "Préprint"
+   ],
+   "oa": {
+    "url": "https://doi.org/10.21203/rs.3.rs-11506972/v1",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "muscu",
+   "ai": "Chez 12 hommes sains, appliquer une occlusion vasculaire à 80 % de la pression totale pendant la récupération de sprints cyclistes aggrave significativement le déficit d'oxygénation musculaire (+1395,87 points de pourcentage.s). En revanche, ce stress hypoxique n'altère pas la puissance développée."
+  },
+  {
+   "id": "doi:10.1371/journal.pone.0364688",
+   "kind": "paper",
+   "title": "Mitochondrial plasticity and oxygen kinetics in blood flow restriction training: Implications for musculoskeletal rehabilitation - A systematic review.",
+   "summary": "Mitochondrial capacity is a critical determinant of functional recovery and fatigue resistance in musculoskeletal rehabilitation, but early-phase loading restrictions often limit conventional exercise strategies.",
+   "image": null,
+   "url": "https://doi.org/10.1371/journal.pone.0364688",
+   "source": "PloS one",
+   "date": "2026-12-21",
+   "tags": [
+    "Revue systématique"
+   ],
+   "oa": {
+    "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0364688&type=printable",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "muscu",
+   "ai": "Une revue systématique de 10 études montre que le renforcement sous restriction du flux sanguin à 20-30 % du 1-RM active l'axe métabolique AMPK-PGC-1α et le VEGF. Ce stimulus favorise l'oxygénation et les adaptations vasculaires sans modifier systématiquement la densité des protéines d'OXPHOS."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-greater-adherence-national-dietary-guidelines.html",
+   "kind": "vulga",
+   "title": "Could greater adherence to national dietary guidelines extend life expectancy? Lessons from Canada",
+   "summary": "How can we extend life expectancy and reduce premature mortality? This question has long been central to public health and biomedical research. From nutritional supplements and intermittent fasting to emerging approaches in personalized nutrition, researchers have explored a wide range of dietary strategies that may improve health and…",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/could-greater-adherenc.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-greater-adherence-national-dietary-guidelines.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-21",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "nutrition",
+   "ai": "L'adhésion accrue aux recommandations nutritionnelles nationales est examinée au Canada pour quantifier son impact potentiel sur l'espérance de vie. Cette évaluation cherche à préciser comment des choix diététiques standardisés peuvent freiner durablement la mortalité prématurée."
+  },
+  {
+   "id": "doi:10.1080/15502783.2026.2759423",
+   "kind": "paper",
+   "title": "Effects of polyphenol-rich food supplementation on post-exercise recovery in team sport athletes: a systematic review and three-level meta-analysis.",
+   "summary": "Polyphenol-rich food supplementation showed positive but statistically nonsignificant effects on selected recovery outcomes in team-sport athletes. Evidence remains inconclusive for biochemical markers and other neuromuscular outcomes.",
+   "image": null,
+   "url": "https://doi.org/10.1080/15502783.2026.2759423",
+   "source": "Journal of the International Society of Sports Nutrition",
+   "date": "2026-12-19",
+   "tags": [
+    "Méta-analyse"
+   ],
+   "oa": {
+    "url": "https://www.tandfonline.com/doi/pdf/10.1080/15502783.2026.2759423?needAccess=true",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "nutrition",
+   "ai": "Une méta-analyse menée sur 13 essais incluant 187 sportifs montre un effet positif mais non significatif des polyphénols sur la récupération de la détente verticale (g = 0,61). Les bénéfices sur les courbatures musculaires demeurent également faibles et incertains."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-diagnostic-definitions-neurodevelopmental-disability-affect.html",
+   "kind": "vulga",
+   "title": "Do diagnostic definitions of neurodevelopmental disability affect children's access to services?",
+   "summary": "The concept of \"neurodisability\" encompasses traditionally defined neurodevelopmental disorders while recognizing a broader range of conditions that can affect children's functioning, including movement, learning, communication and sensory functioning.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/kid-learning.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-diagnostic-definitions-neurodevelopmental-disability-affect.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-23",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "neuro",
+   "ai": "L'évolution des définitions diagnostiques vers le concept large de « neurodisability » redéfinit les frontières des troubles neurodéveloppementaux chez l'enfant. Cette approche intégrative englobe les atteintes motrices, sensorielles et de communication pour optimiser l'orientation des soins."
+  },
+  {
+   "id": "doi:10.1038/s41467-026-81183-3",
+   "kind": "paper",
+   "title": "Neural signatures representing threats along the predatory imminence continuum during dynamic predator-prey interaction",
+   "summary": "Predator-prey interactions are dynamic and require prey to draw on a repertoire of adaptive survival responses. However, how humans encode threats along the predatory imminence continuum to facilitate escape during such interactions remains unclear.",
+   "image": null,
+   "url": "https://doi.org/10.1038/s41467-026-81183-3",
+   "source": "Nature Communications",
+   "date": "2026-12-21",
+   "tags": [],
+   "oa": {
+    "url": "https://www.nature.com/articles/s41467-026-81183-3_reference.pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "neuro",
+   "ai": "Grâce à l'IRM fonctionnelle prédictive testée sur plus de 600 individus, des chercheurs ont isolé les signatures cérébrales régissant la fuite face à une menace dynamique. L'évaluation de la distance au refuge détermine prioritairement la prise de décision d'échappement."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-scientists-molecular-natural-defense-alzheimer.html",
+   "kind": "vulga",
+   "title": "Scientists find the molecular switch behind a natural defense against Alzheimer's disease",
+   "summary": "Scientists at the Buck Institute for Research on Aging have identified a molecular mechanism that may explain why people who carry two copies of the APOE2 gene variant are so strikingly resistant to Alzheimer's disease.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/scientists-find-the-mo.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-scientists-molecular-natural-defense-alzheimer.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-22",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "longevite",
+   "ai": "Des chercheurs ont mis en évidence le mécanisme moléculaire par lequel deux copies de l'allèle APOE2 protègent naturellement contre la maladie d'Alzheimer. Cette découverte ouvre la voie au développement de thérapies biomimétiques ciblant ce verrou protecteur."
+  },
+  {
+   "id": "doi:10.1016/j.arr.2026.103482",
+   "kind": "paper",
+   "title": "The Senescence-Mitochondrial Dysfunction Axis in Cardio-Oncology: Mechanisms and Translational Opportunities.",
+   "summary": "Cardio-oncology is an emerging discipline that encompasses cancer therapy-induced cardiotoxicity and cardiovascular comorbidities shared with cancer. Cellular senescence, a durable state of proliferative arrest, can be triggered by DNA damage, oncogene activation, and anticancer therapies.",
+   "image": null,
+   "url": "https://doi.org/10.1016/j.arr.2026.103482",
+   "source": "Ageing research reviews",
+   "date": "2026-12-19",
+   "tags": [
+    "Revue"
+   ],
+   "oa": null,
+   "domain": "longevite",
+   "ai": "Cette revue détaille la boucle néfaste reliant sénescence cellulaire et dysfonction mitochondriale lors des cardiotoxicités induites par les anthracyclines telles que la doxorubicine. Le phénotype sécrétoire SASP propage les lésions mitochondriales et accélère le remodelage fibreux cardiaque."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-spacex-scores-starship-elon-musk.html",
+   "kind": "vulga",
+   "title": "SpaceX scores its first double catch of Starship in Elon Musk's drive for full rocket reusability",
+   "summary": "SpaceX's Starship returned from orbit into the embrace of its immense launch pad arms Tuesday, adding another first for Elon Musk's rocket repertoire: full reusability.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/spacex-starship-launch-23.jpg",
+   "url": "https://phys.org/news/2026-12-spacex-scores-starship-elon-musk.html",
+   "source": "Phys.org",
+   "date": "2026-12-23",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "physique",
+   "ai": "SpaceX a réussi la récupération simultanée des deux étages de son véhicule Starship par les bras de capture de la tour de lancement. Cette étape technique marque une avancée décisive vers la réutilisabilité intégrale des lanceurs spatiaux."
+  },
+  {
+   "id": "doi:10.1103/1cdm-9rx7",
+   "kind": "paper",
+   "title": "Plasmon Dynamics in Monolayer and Bilayer Graphene",
+   "summary": "Plasmons are collective oscillations of mobile electrons with dynamics controlled by their charge stiffness (“Drude weight”). Using terahertz spacetime metrology, we probe plasmon dynamics of mono- and bi-layer graphene.",
+   "image": null,
+   "url": "https://doi.org/10.1103/1cdm-9rx7",
+   "source": "Physical Review Letters",
+   "date": "2026-12-22",
+   "tags": [],
+   "oa": {
+    "url": "https://arxiv.org/pdf/2601.10493",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "physique",
+   "ai": "Des mesures par métrologie térahertz révèlent un poids spectral de Drude anormalement élevé dans le graphène près de la neutralité de charge. Cet écart aux modèles d'électrons indépendants provient de l'interaction directe entre répulsion coulombienne et géométrie quantique des bandes."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-ai-famous-millennium-math-problems.html",
+   "kind": "vulga",
+   "title": "AI is helping solve famous 'Millennium' math problems—but what are these problems and why do they matter?",
+   "summary": "A researcher at the AI company Anthropic made a splash in the field of mathematics on Nov. 20, 2026, when he announced he'd used an AI model to solve a famous math problem called the Riemann hypothesis.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/mathematics.jpg",
+   "url": "https://phys.org/news/2026-12-ai-famous-millennium-math-problems.html",
+   "source": "Phys.org",
+   "date": "2026-12-19",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "exotique",
+   "ai": "Un chercheur d'Anthropic affirme avoir résolu l'hypothèse de Riemann grâce à un modèle d'intelligence artificielle fin 2026. L'événement suscite un immense intérêt au sein de la communauté pour le potentiel de l'IA en mathématiques fondamentales."
+  },
+  {
+   "id": "url:https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221",
+   "kind": "vulga",
+   "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+   "summary": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are. The post Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling first appeared on Quanta Magazine",
+   "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/eth-disproved-cr.Nash-Weerasekera-Default.webp",
+   "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+   "source": "Quanta Magazine",
+   "date": "2026-12-21",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "exotique",
+   "ai": "La réfutation d'une hypothèse centrale liée au célèbre problème du millénaire « P versus NP » bouleverse l'informatique théorique. Ce résultat inattendu remet en question la classification historique de la difficulté des problèmes computationnels."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-el-niolinked-drought-mozambican-farmers.html",
+   "kind": "vulga",
+   "title": "El Niño–linked drought robbing Mozambican farmers of livelihoods",
+   "summary": "It had not rained for three months in southern Mozambique's Guija district, where small-scale farmers watched their crops shrivel in intense heat that officials linked to the El Niño weather phenomenon.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/mozambique-is-consider.jpg",
+   "url": "https://phys.org/news/2026-12-el-niolinked-drought-mozambican-farmers.html",
+   "source": "Phys.org",
+   "date": "2026-12-23",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "exotique",
+   "ai": "Une sécheresse sévère de trois mois liée au phénomène climatique El Niño anéantit les cultures dans le district de Guija au Mozambique. Cette vague de chaleur extrême prive subitement les petits exploitants locaux de leurs récoltes et de leurs moyens de subsistance."
+  }
+ ]
+}

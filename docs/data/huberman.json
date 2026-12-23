@@ -103,6 +103,60 @@
    ]
   },
   {
+   "id": "https://www.hubermanlab.com/episode/essentials-how-your-brains-reward-circuits-shape-behavior-and-addiction-robert-malenka",
+   "title": "Essentials: How Your Brain's Reward Circuits Drive Your Choices | Dr. Robert Malenka",
+   "url": "https://www.hubermanlab.com/episode/essentials-how-your-brains-reward-circuits-shape-behavior-and-addiction-robert-malenka",
+   "date": "2026-12-17",
+   "duration": 2256,
+   "resume": "Dans cet épisode, Andrew Huberman échange avec le Dr Robert Malenka sur les mécanismes neurobiologiques des circuits de la récompense et le rôle central de la dopamine. Ils abordent la manière dont le contexte, l'apprentissage et la mémoire modulent ces voies, ainsi que les altérations plastiques induites par l'addiction et diverses substances. La discussion explore également l'impact combiné de l'ocytocine, de la sérotonine et de la dopamine dans les interactions sociales prosociales et le potentiel thérapeutique émergent de substances comme la MDMA. La conclusion principale souligne que le circuit de la récompense est un système hautement plastique et complexe qui orchestre nos comportements adaptatifs, mais dont la manipulation à des fins thérapeutiques exige une rigueur scientifique stricte pour éviter les dérives.",
+   "points": [
+    "La dopamine agit comme un signal évolutif signalant des stimuli essentiels à la survie et oriente nos actions futures vers la répétition de ces comportements.",
+    "La valeur accordée à un stimulus n'est pas fixe ; elle dépend étroitement du contexte interne et environnemental modulé par la mémoire et l'émotion.",
+    "Le potentiel addictif d'une substance dépend à la fois de l'amplitude de la libération de dopamine dans le noyau accumbens et de sa vitesse d'action.",
+    "Les interactions sociales positives font intervenir une synergie entre l'ocytocine, la sérotonine et la dopamine pour motiver le lien prosocial.",
+    "L'étude des psychédéliques et de la MDMA offre des pistes prometteuses pour comprendre l'empathie et traiter certains troubles, mais nécessite un encadrement médical et éthique rigoureux."
+   ],
+   "protocoles": [],
+   "chapitres": [
+    {
+     "t": "00:00:00",
+     "titre": "Robert Malenka"
+    },
+    {
+     "t": "00:00:20",
+     "titre": "Dopamine, circuits de la récompense, évolution"
+    },
+    {
+     "t": "00:06:01",
+     "titre": "Contexte et influence sur les circuits de la récompense, mémoire et émotion"
+    },
+    {
+     "t": "00:10:47",
+     "titre": "Addiction et dopamine, substances d'abus, potentiel addictif"
+    },
+    {
+     "t": "00:17:13",
+     "titre": "Potentiel addictif des opioïdes vs cocaïne et méthamphétamine"
+    },
+    {
+     "t": "00:21:27",
+     "titre": "Interactions sociales positives, ocytocine, sérotonine et dopamine"
+    },
+    {
+     "t": "00:27:17",
+     "titre": "Modulation du comportement par la dopamine ; troubles du spectre de l'autisme"
+    },
+    {
+     "t": "00:31:33",
+     "titre": "MDMA, psychédéliques, recherche et potentiel thérapeutique"
+    },
+    {
+     "t": "00:36:27",
+     "titre": "Remerciements"
+    }
+   ]
+  },
+  {
    "id": "https://www.hubermanlab.com/episode/maximize-whole-body-health-and-vigor-with-science-daniel-lieberman",
    "title": "Maximize Whole-Body Health & Vigor with Science | Dr. Daniel Lieberman",
    "url": "https://www.hubermanlab.com/episode/maximize-whole-body-health-and-vigor-with-science-daniel-lieberman",
@@ -1912,7 +1966,5 @@
    ]
   }
  ],
- "failed": {
-  "https://www.hubermanlab.com/episode/essentials-how-your-brains-reward-circuits-shape-behavior-and-addiction-robert-malenka": 1
- }
+ "failed": {}
 }
