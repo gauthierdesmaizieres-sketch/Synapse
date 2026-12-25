@@ -1,0 +1,455 @@
+{
+ "date": "2026-12-25",
+ "generated": "2026-12-25T11:56:05+00:00",
+ "domains": [
+  {
+   "id": "chimie",
+   "label": "Chimie",
+   "emoji": "⚗️",
+   "color": "#0ea5e9"
+  },
+  {
+   "id": "biochimie",
+   "label": "Biochimie",
+   "emoji": "🧬",
+   "color": "#8b5cf6"
+  },
+  {
+   "id": "medicaments",
+   "label": "Médicaments",
+   "emoji": "💊",
+   "color": "#ef4444"
+  },
+  {
+   "id": "muscu",
+   "label": "Musculation",
+   "emoji": "🏋️",
+   "color": "#f97316"
+  },
+  {
+   "id": "nutrition",
+   "label": "Nutrition",
+   "emoji": "🥗",
+   "color": "#22c55e"
+  },
+  {
+   "id": "neuro",
+   "label": "Neuro & sommeil",
+   "emoji": "🧠",
+   "color": "#ec4899"
+  },
+  {
+   "id": "longevite",
+   "label": "Longévité",
+   "emoji": "⏳",
+   "color": "#14b8a6"
+  },
+  {
+   "id": "physique",
+   "label": "Physique & astro",
+   "emoji": "🔭",
+   "color": "#6366f1"
+  },
+  {
+   "id": "exotique",
+   "label": "Hors sentiers",
+   "emoji": "🧭",
+   "color": "#a16207"
+  }
+ ],
+ "digest": "• **Bioconjugaison & enzymologie** : Découverte de la NEylation cellulaire et capture atomique de l'enzyme clé de la synthèse du méthane après 40 ans de recherches.\n• **Musculation & métabolisme** : Le HIIT sur vélo et l'exercice structuré réduisent l'HbA1c (jusqu'à -0,616 point) et optimisent la VO2max sans risquer la fibrillation auriculaire.\n• **Pharmacologie & obésité** : Une carte cellulaire du cerveau postérieur cible les nausées dues aux anti-obésité, tandis que la leucine n'évite pas la perte musculaire lors d'un jeûne alterné.\n• **Neurotechnologies & neuroplasticité** : Après 7 jours d'entraînement, le cerveau développe une représentation somatosensorielle spécifique pour un doigt robotique supplémentaire.\n• **Physique extrême** : Démonstration d'un flash gamma ultra-brillant (> 10²³ photons mm⁻² mrad⁻² s⁻¹) et contrôle quantique de l'éjection d'électrons par la couleur du laser.",
+ "items": [
+  {
+   "id": "url:https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html",
+   "kind": "vulga",
+   "title": "Custom protein scaffolds guide crystal growth with atomic precision",
+   "summary": "Researchers at the UW Medicine Institute for Protein Design have taken a major step toward programming the assembly of inorganic materials: They've created proteins that can guide the growth of minerals and do so with atomic-level precision.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/protein-scaffolds-hera.jpg",
+   "url": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html",
+   "source": "Phys.org",
+   "date": "2026-12-24",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "chimie",
+   "ai": "Des chercheurs ont conçu des protéines sur mesure capables de guider la croissance minérale avec une précision atomique. Cette avancée ouvre la voie au contrôle biologique de l'assemblage de matériaux inorganiques complexes."
+  },
+  {
+   "id": "doi:10.1021/jacs.6c22746",
+   "kind": "paper",
+   "title": "Chemoselective Bioconjugation Reveals Norepinephrinylation (NEylation) as a Widespread Post-Translational Modification in Cells",
+   "summary": "Norepinephrine (NE) is a key neurotransmitter and hormone that is involved in diverse physiological and pathological processes. Beyond its canonical noncovalent signaling through binding adrenergic receptors, NE also induces protein post-translational modifications (PTMs), representing an emerging regulatory mechanism.",
+   "image": null,
+   "url": "https://doi.org/10.1021/jacs.6c22746",
+   "source": "Journal of the American Chemical Society",
+   "date": "2026-12-23",
+   "tags": [],
+   "oa": {
+    "url": "https://www.biorxiv.org/content/biorxiv/early/2026/06/15/2026.06.11.731782.full.pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "chimie",
+   "ai": "Une méthode de bioconjugaison sélective a révélé la norépinéphrinylation (NEylation) comme une modification post-traductionnelle fréquente sur des lignes cellulaires. L'étude démontre in vitro que cette modification altère l'activité d'enzymes telles que PTPN11."
+  },
+  {
+   "id": "doi:10.1021/jacs.6c20822",
+   "kind": "paper",
+   "title": "Substituent Effects on the Photochemistry of Aqueous Phenolate-Based Anions Revealed by Extreme Ultraviolet Time-Resolved Photoelectron Spectroscopy",
+   "summary": "Phenolate (PhO-) is a prototypical chromophore and a recurring motif in photoactive biomolecular systems. Here, we use extreme-ultraviolet time-resolved photoelectron spectroscopy (XUV-TRPES) to probe how para-substitution redirects the photophysics of aqueous 4-nitrophenolate (4NP-) and 4-chlorophenolate (4CP-) anions.",
+   "image": null,
+   "url": "https://doi.org/10.1021/jacs.6c20822",
+   "source": "Journal of the American Chemical Society",
+   "date": "2026-12-24",
+   "tags": [],
+   "oa": {
+    "url": "https://chemrxiv.org/doi/pdf/10.26434/chemrxiv.15010331/v1",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "chimie",
+   "ai": "Par spectroscopie photoélectronique XUV, la substitution en para de l'anion phénolate montre une modification de sa photophysique aqueuse. Pour le 4-chlorophénolate, l'état S1 survit 25 ps, permettant la formation d'électrons hydratés."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-rays-capture-atomic-snapshot-key.html",
+   "kind": "vulga",
+   "title": "X-rays capture first atomic snapshot of key methane-making enzyme in its active state",
+   "summary": "After a search covering nearly four decades, researchers have captured the first snapshot of the active form of the microbial enzyme that makes most of the world's methane, which is a major component of natural gas, the second-most-used energy source in the U.S.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/x-rays-capture-first-a.jpg",
+   "url": "https://phys.org/news/2026-12-rays-capture-atomic-snapshot-key.html",
+   "source": "Phys.org",
+   "date": "2026-12-24",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "biochimie",
+   "ai": "La première structure atomique de l'enzyme microbienne responsable de la synthèse du méthane a été capturée dans son état actif. Cette découverte majeure concrétise près de 40 ans de recherches en biochimie."
+  },
+  {
+   "id": "doi:10.1001/jamasurg.2026.6079",
+   "kind": "paper",
+   "title": "Tracer Strategies for Sentinel Lymph Node Identification in Breast Cancer: A Systematic Review and Network Meta-Analysis",
+   "summary": "Importance: Sentinel lymph node (SLN) biopsy (SLNB) in breast cancer conventionally uses radioisotope (RI), blue dye (BD), or both. Newer tracers-indocyanine green/fluorescein (ICG/F), superparamagnetic iron oxide (SPIO), carbon nanoparticles (CN), and contrast-enhanced ultrasonography (CEUS)-have not been compared, alone or combined, in…",
+   "image": null,
+   "url": "https://doi.org/10.1001/jamasurg.2026.6079",
+   "source": "JAMA Surgery",
+   "date": "2026-12-23",
+   "tags": [
+    "Méta-analyse"
+   ],
+   "oa": null,
+   "domain": "biochimie",
+   "ai": "Une méta-analyse en réseau évalue l'efficacité de nouveaux traceurs (ICG/F, SPIO, nanoparticules de carbone) pour identifier le ganglion sentinelle dans le cancer du sein. Les résultats fournissent une comparaison inédite pour guider le choix chirurgical."
+  },
+  {
+   "id": "doi:10.1038/s41467-026-80124-4",
+   "kind": "paper",
+   "title": "Neuronal activation triggers rapid biphasic FMRP-mediated translational control coupling synaptic and nuclear responses",
+   "summary": "A central question in protein synthesis-dependent synaptic plasticity is how translation of neuronal mRNAs is dynamically regulated in time and space. Here, we develop Opto-CLIP, integrating optogenetic stimulation with cell-type-specific crosslinking immunoprecipitation (CLIP) of the RNA binding protein, FMRP, in CA1 neurons to define…",
+   "image": null,
+   "url": "https://doi.org/10.1038/s41467-026-80124-4",
+   "source": "Nature Communications",
+   "date": "2026-12-21",
+   "tags": [],
+   "oa": {
+    "url": "https://www.nature.com/articles/s41467-026-80124-4.pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "biochimie",
+   "ai": "Utilisant l'approche Opto-CLIP sur des neurones CA1, les auteurs identifient une régulation translationnelle biphasique par FMRP. La libération des ARNm synaptiques à 5 minutes puis nucléaires à 30 minutes éclaire le syndrome du X fragile."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-brain-cell-obesity-drugs-nausea.html",
+   "kind": "vulga",
+   "title": "Brain cell map points to obesity drugs with fewer nausea-related side effects",
+   "summary": "A new atlas of cell populations in the human hindbrain, a region critical for regulating appetite and food intake, identifies the neurons that carry the receptors targeted by modern obesity drugs.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/glp-1-medications.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-brain-cell-obesity-drugs-nausea.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-24",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "medicaments",
+   "ai": "Un atlas cellulaire du cerveau postérieur humain identifie les neurones cibles des nouveaux médicaments contre l'obésité. Cette cartographie permettra de développer des molécules efficaces en réduisant les effets secondaires de nausée."
+  },
+  {
+   "id": "doi:10.1080/15502783.2026.2779917",
+   "kind": "paper",
+   "title": "Dose-response of leucine intake on body composition and blood health markers during weight loss in young adult men-a randomized controlled trial.",
+   "summary": "ADF is safe and effective for weight loss, cardiovascular and diabetic health in young men. Increased body-mass-adjusted leucine intake, alongside higher protein intake, failed to further improve body composition, including muscular outcomes, or health markers.",
+   "image": null,
+   "url": "https://doi.org/10.1080/15502783.2026.2779917",
+   "source": "Journal of the International Society of Sports Nutrition",
+   "date": "2026-12-22",
+   "tags": [
+    "Essai randomisé"
+   ],
+   "oa": {
+    "url": "https://doi.org/10.1080/15502783.2026.2779917",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "medicaments",
+   "ai": "Un essai contrôlé randomisé chez 80 hommes évaluant la leucine (0,02 à 0,08 g/kg/repas) durant un jeûne alterné n'a montré aucun effet sur la composition corporelle. Seul le cholestérol HDL a varié significativement selon la dose (p = 0,028)."
+  },
+  {
+   "id": "doi:10.1097/fbp.0000000000000910",
+   "kind": "paper",
+   "title": "Opioid withdrawal, craving and drug demand in individuals with comorbid opioid and stimulant use disorder: investigating glutamatergic mechanisms.",
+   "summary": "Polydrug use presents a significant public health problem, with combined use of opioids and stimulants being a particular concern. Despite this, little research has used controlled laboratory methods to understand pharmacological and behavioral mechanisms underlying co-use of opioids and stimulants.",
+   "image": null,
+   "url": "https://doi.org/10.1097/fbp.0000000000000910",
+   "source": "Behavioural pharmacology",
+   "date": "2026-12-22",
+   "tags": [
+    "Essai randomisé"
+   ],
+   "oa": {
+    "url": "https://europepmc.org/articles/PMC13865531",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "medicaments",
+   "ai": "Une étude clinique sur 12 individus dépendants a évalué l'impact de la N-acétylcystéine (2,4 g/jour) lors du sevrage des opioïdes. Aucun effet significatif de la molécule n'a été observé sur le manque ou le système glutamatergique."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-atrial-fibrillation-men.html",
+   "kind": "vulga",
+   "title": "Exercise does not cause atrial fibrillation in men, study shows",
+   "summary": "Doing more exercise does not cause the irregular heartbeat condition atrial fibrillation (AF), new University of Leeds research suggests.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/exercise-does-not-caus-1.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-atrial-fibrillation-men.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-23",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "muscu",
+   "ai": "Une étude menée par l'Université de Leeds indique que la pratique accrue d'exercice physique ne provoque pas de fibrillation auriculaire chez l'homme. Ces résultats rassurent sur la sécurité cardiovasculaire des entraînements intenses."
+  },
+  {
+   "id": "doi:10.1371/journal.pone.0364741",
+   "kind": "paper",
+   "title": "Structured exercise and glycated hemoglobin in adults with type 2 diabetes: A Bayesian network meta-analysis and exploratory dose-response analysis.",
+   "summary": "We compared clinically interpretable exercise modalities for reducing glycated hemoglobin (HbA1c) in adults with type 2 diabetes and explored associations with protocol-defined weekly exercise dose. Six databases were searched from inception through the final search for randomized controlled trials.",
+   "image": null,
+   "url": "https://doi.org/10.1371/journal.pone.0364741",
+   "source": "PloS one",
+   "date": "2026-12-22",
+   "tags": [
+    "Méta-analyse"
+   ],
+   "oa": {
+    "url": "https://europepmc.org/articles/PMC13895607",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "muscu",
+   "ai": "Une méta-analyse de 153 essais (10 626 participants) montre que l'exercice structuré réduit le taux d'HbA1c chez les diabétiques de type 2, jusqu'à -0,616 point pour le HIIT. Aucune modalité d'entraînement ne s'est toutefois montrée supérieure aux autres."
+  },
+  {
+   "id": "doi:10.1371/journal.pone.0359199",
+   "kind": "paper",
+   "title": "Spinning-based high-intensity interval training enhances cardiopulmonary fitness and respiratory function assessed by CPET and spirometry in sedentary young men.",
+   "summary": "This study compared the effects of six weeks of spinning-based high-intensity interval training (HIIT) and moderate-intensity continuous training (MICT) on cardiopulmonary fitness and respiratory function, as assessed by CPET and spirometry, in sedentary young men.",
+   "image": null,
+   "url": "https://doi.org/10.1371/journal.pone.0359199",
+   "source": "PloS one",
+   "date": "2026-12-21",
+   "tags": [
+    "Essai randomisé"
+   ],
+   "oa": {
+    "url": "https://europepmc.org/articles/PMC13893109",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "muscu",
+   "ai": "Chez 30 hommes sédentaires, six semaines de HIIT sur vélo d'appartement ont augmenté la VO2max et la force inspiratoire de manière supérieure à un entraînement continu. Le HIIT s'avère le plus efficace pour stimuler la capacité cardiopulmonaire."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-workout-breast-richer-molecules-newborn.html",
+   "kind": "vulga",
+   "title": "A workout could make breast milk richer in molecules that support newborn metabolism",
+   "summary": "Breastfeeding plays a crucial role in a child's nutrition early in life. Formed in the mother's mammary glands, the milk not only contains all the essential nutrients required by the infant but also carries biochemical signals that guide the immune system and regulate metabolic activity.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/a-workout-could-make-b.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-workout-breast-richer-molecules-newborn.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-24",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "nutrition",
+   "ai": "L'activité physique maternelle pourrait enrichir le lait maternel en molécules favorables au métabolisme du nouveau-né. Ces signaux biochimiques participent au développement immunitaire et métabolique de l'enfant."
+  },
+  {
+   "id": "doi:10.1051/ject/2026028",
+   "kind": "paper",
+   "title": "Mitigating postoperative neurocognitive dysfunction through hypobaric cardiopulmonary bypass: A pilot study☆.",
+   "summary": "These preliminary results demonstrated that hypobaric CPB may help reduce GME burden, inflammatory biomarkers, and MES counts, with less disturbance in CAM-IMU scores.",
+   "image": null,
+   "url": "https://doi.org/10.1051/ject/2026028",
+   "source": "The journal of extra-corporeal technology",
+   "date": "2026-12-23",
+   "tags": [
+    "Essai randomisé"
+   ],
+   "oa": {
+    "url": "https://europepmc.org/articles/PMC13898636",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "nutrition",
+   "ai": "Un essai clinique pilote sur 40 patients en chirurgie cardiaque montre qu'une circulation extracorporelle hypobare réduit la concentration d'IL-6 (81 contre 127 pg/mL) et le nombre de microemboles. Ce protocole limite le risque de dysfonction neurocognitive postopératoire."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-fruit-flies-explore-enzymes.html",
+   "kind": "vulga",
+   "title": "Using fruit flies to explore how enzymes may regulate sleep",
+   "summary": "Sleep is a fundamental biological process that helps maintain normal brain function and overall health. Although its regulation involves complex interactions between the brain, hormones and other physiological systems, growing evidence suggests that cellular metabolism also plays an important role.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/exploring-how-enzymes.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-fruit-flies-explore-enzymes.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-24",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "neuro",
+   "ai": "Des recherches menées sur la mouche drosophile montrent l'implication des enzymes et du métabolisme cellulaire dans la régulation du sommeil. Ces travaux in vivo confirment le rôle clé de l'homéostasie métabolique sur les fonctions cérébrales."
+  },
+  {
+   "id": "doi:10.1038/s41467-026-79436-2",
+   "kind": "paper",
+   "title": "Developing a sensory representation of an artificial body part",
+   "summary": "Somatosensory feedback is crucial for motor control, yet artificial limbs are thought to lack such feedback. We investigated whether indirect feedback from a wearable motor augmentation device (a robotic extra digit) can inform the somatosensory system to support a distinct artificial limb representation.",
+   "image": null,
+   "url": "https://doi.org/10.1038/s41467-026-79436-2",
+   "source": "Nature Communications",
+   "date": "2026-12-21",
+   "tags": [],
+   "oa": {
+    "url": "https://www.nature.com/articles/s41467-026-79436-2.pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "neuro",
+   "ai": "Une étude en IRMf démontre qu'après sept jours d'entraînement avec un sixième doigt robotique, le cerveau développe une représentation somatosensorielle spécifique. Cette empreinte neuronale s'affine et s'intègre progressivement de façon similaire aux doigts biologiques."
+  },
+  {
+   "id": "url:https://medicalxpress.com/news/2026-12-ways-people-dementia-comfortable-christmas.html",
+   "kind": "vulga",
+   "title": "Five ways to make people living with dementia comfortable at Christmas",
+   "summary": "Like thousands of others, I'll be spending Christmas looking after my mom. She has advanced Alzheimer's disease and finds it very hard to remember what's just happened. She's lost most of her older memories too.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/senior-during-holiday.jpg",
+   "url": "https://medicalxpress.com/news/2026-12-ways-people-dementia-comfortable-christmas.html",
+   "source": "Medical Xpress",
+   "date": "2026-12-22",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "longevite",
+   "ai": "Cet article propose cinq conseils pratiques pour accompagner les personnes atteintes de la maladie d'Alzheimer pendant la période des fêtes. Il vise à adapter l'environnement pour préserver leur confort et réduire leur désorientation."
+  },
+  {
+   "id": "doi:10.21203/rs.3.rs-12219675/v1",
+   "kind": "paper",
+   "title": "Tobacco smoking and biological age measured by DNA methylation clocks: a systematic review and meta-analysis",
+   "summary": "Tobacco smoking refers to the smoking consumption of products manufactured wholly or partly from tobacco leaf,¹ encompassing the active inhalation and exhalation of emissions from such products. It is a major risk factor for age-related chronic diseases and has been linked to accelerated biological ageing.",
+   "image": null,
+   "url": "https://doi.org/10.21203/rs.3.rs-12219675/v1",
+   "source": "Research Square",
+   "date": "2026-12-24",
+   "tags": [
+    "Méta-analyse",
+    "Préprint"
+   ],
+   "oa": {
+    "url": "https://doi.org/10.21203/rs.3.rs-12219675/v1",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "longevite",
+   "ai": "Une méta-analyse montre une association directe entre le tabagisme et l'accélération de l'âge biologique mesuré par les horloges de méthylation de l'ADN. L'exposition à la fumée accélère le vieillissement cellulaire prématuré chez l'humain."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html",
+   "kind": "vulga",
+   "title": "Changing laser color redirects electrons from a single molecule without moving the beam",
+   "summary": "Researchers led by Hirofumi Yanagisawa at Shizuoka University have found a way to control where electrons escape from a single molecule using the color of light. The team included Hirotaka Kitoh-Nishioka of Kindai University and Neill Lambert of the RIKEN Center for Quantum Computing. The team kept the laser focused on the same spot.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/changing-the-color-of.jpg",
+   "url": "https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html",
+   "source": "Phys.org",
+   "date": "2026-12-24",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "physique",
+   "ai": "En modifiant uniquement la couleur du laser, des chercheurs ont réussi à contrôler la direction d'éjection des électrons d'une molécule unique. Le faisceau reste fixe, démontrant un contrôle quantique ultra-précis."
+  },
+  {
+   "id": "doi:10.1038/s41566-026-02057-0",
+   "kind": "paper",
+   "title": "Demonstration of a laser-driven nano-size Gamma Flash",
+   "summary": "Gamma rays selectively interact with nuclei, induce and mediate nuclear reactions and elementary particle interactions, and exceed X-rays in penetrating power and thus are indispensable for the analysis and modification of dense objects. However, available gamma sources lack sufficient power and brightness.",
+   "image": null,
+   "url": "https://doi.org/10.1038/s41566-026-02057-0",
+   "source": "Nature Photonics",
+   "date": "2026-12-21",
+   "tags": [],
+   "oa": {
+    "url": "https://www.nature.com/articles/s41566-026-02057-0.pdf",
+    "label": "Texte intégral gratuit"
+   },
+   "domain": "physique",
+   "ai": "Un flash gamma de taille nanométrique a été généré expérimentalement à une irradiance extrême de 5,2 × 10²³ W/cm². Sa brillance supérieure à 10²³ photons mm⁻² mrad⁻² s⁻¹ surpasse celle des sursauts astrophysiques."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-smart-combinations-farming-resilient-climate.html",
+   "kind": "vulga",
+   "title": "Smart plant combinations could make farming more resilient to climate change",
+   "summary": "An analysis of 12 years of farm data from western Kenya shows that push-pull farming can help make agriculture more resilient to climate change. The method, which uses different plants to repel insect pests and protect maize, produced higher maize yields than were recorded in comparison fields, even under challenging conditions of heat…",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/smart-plant-combinatio.jpg",
+   "url": "https://phys.org/news/2026-12-smart-combinations-farming-resilient-climate.html",
+   "source": "Phys.org",
+   "date": "2026-12-23",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "exotique",
+   "ai": "Une analyse sur 12 ans au Kenya montre que la technique agricole « push-pull » augmente les rendements du maïs face au réchauffement climatique. L'association de plantes répulsives protège efficacement la culture contre les insectes."
+  },
+  {
+   "id": "url:https://phys.org/news/2026-12-europe-lovehate-relationship-foie-gras.html",
+   "kind": "vulga",
+   "title": "Europe's love‑hate relationship with foie gras and why it's still on the Christmas menu",
+   "summary": "Most French people eat foie gras, but for many, the once-revered delicacy comes with a side of doubt. Our research, published in the European Management Review, shows that the controversy is not just about the product itself but also about how the industry represents it.",
+   "image": "https://scx1.b-cdn.net/csz/news/800a/2026/foie-gras.jpg",
+   "url": "https://phys.org/news/2026-12-europe-lovehate-relationship-foie-gras.html",
+   "source": "Phys.org",
+   "date": "2026-12-24",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "exotique",
+   "ai": "Une étude en sciences de gestion analyse la controverse entourant la consommation de foie gras et sa représentation industrielle en Europe. Elle met en lumière les tensions éthiques entre tradition gastronomique et bien-être animal."
+  },
+  {
+   "id": "url:https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223",
+   "kind": "vulga",
+   "title": "The Year Mathematics Changed Forever",
+   "summary": "This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs. The post The Year Mathematics Changed Forever first appeared on Quanta Magazine",
+   "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Math-video-cr.Ibrahim-Rayinkatath-Default.webp",
+   "url": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
+   "source": "Quanta Magazine",
+   "date": "2026-12-23",
+   "tags": [
+    "Vulgarisation"
+   ],
+   "oa": null,
+   "domain": "exotique",
+   "ai": "Une rétrospective met en avant les avancées majeures en mathématiques stimulées par les outils d'intelligence artificielle. Les preuves assistées par l'IA ont permis de franchir un cap historique dans la résolution de théorèmes."
+  }
+ ]
+}

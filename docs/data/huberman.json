@@ -1,6 +1,109 @@
 {
  "episodes": [
   {
+   "id": "https://www.hubermanlab.com/episode/essentials-harnessing-passion-drive-and-persistence-for-lifelong-success-tony-hawk",
+   "title": "Essentials: Harnessing Passion, Drive & Persistence for Lifelong Success | Tony Hawk",
+   "url": "https://www.hubermanlab.com/episode/essentials-harnessing-passion-drive-and-persistence-for-lifelong-success-tony-hawk",
+   "date": "2026-12-24",
+   "duration": 2218,
+   "resume": "Cet épisode retrace le parcours de la légende du skateboard Tony Hawk, en explorant comment sa passion obsessionnelle et sa persévérance ont façonné sa longévité exceptionnelle. Il détaille son approche méthodique pour inventer de nouvelles figures, sa résilience remarquable face aux blessures majeures comme sa fracture du fémur, et son engagement philanthropique. Andrew Huberman et Tony Hawk mettent en lumière le rôle clé de la discipline, de la visualisation et du plaisir d'apprendre dans la réussite et l'épanouissement personnel tout au long de la vie.",
+   "points": [
+    "La persévérance et la discipline personnelle surpassent souvent le talent naturel brut pour atteindre l'excellence à long terme.",
+    "L'invention de nouvelles compétences s'appuie sur la décomposition et l'assemblage méthodique d'éléments fondamentaux déjà maîtrisés.",
+    "Les états liminaux entre éveil et sommeil favorisent la visualisation mentale et l'innovation technique.",
+    "La guérison après une blessure grave nécessite une approche rigoureuse combinant physiothérapie, nutrition et hygiène de sommeil.",
+    "Le skateboard est passé d'une contre-culture marginale à une discipline sportive de haut niveau exigeant une préparation athlétique complète."
+   ],
+   "protocoles": [
+    {
+     "quoi": "Visualisation mentale dans les états liminaux",
+     "comment": "Noter ses idées ou visualiser la réalisation de gestes techniques complexes juste avant de s'endormir ou au réveil pour consolider l'apprentissage motrice et favoriser la créativité."
+    },
+    {
+     "quoi": "Routine d'évaluation à l'échauffement",
+     "comment": "Exécuter une série fixe d'exercices basiques au début de chaque session afin de jauger la mobilité physique et la raideur corporelle du jour."
+    },
+    {
+     "quoi": "Discipline de récupération lors de blessures",
+     "comment": "Maintenir un sommeil régulier, une alimentation stricte et un programme de physiothérapie personnalisé pour maximiser la régénération osseuse et musculaire."
+    }
+   ],
+   "chapitres": [
+    {
+     "t": "00:00:00",
+     "titre": "Tony Hawk"
+    },
+    {
+     "t": "00:00:22",
+     "titre": "Enfance et image de soi"
+    },
+    {
+     "t": "00:01:57",
+     "titre": "Découverte du skateboard et skateparks"
+    },
+    {
+     "t": "00:03:35",
+     "titre": "Adolescence et morphologie"
+    },
+    {
+     "t": "00:05:41",
+     "titre": "Puberté, longévité et poussée de croissance"
+    },
+    {
+     "t": "00:07:54",
+     "titre": "Passage professionnel et passion du skate"
+    },
+    {
+     "t": "00:09:41",
+     "titre": "Développement de nouvelles figures"
+    },
+    {
+     "t": "00:11:22",
+     "titre": "Visualisation, rêves et sommeil REM"
+    },
+    {
+     "t": "00:14:51",
+     "titre": "Inspiration et routine d'échauffement"
+    },
+    {
+     "t": "00:16:00",
+     "titre": "La sensation d'apprentissage d'une nouvelle figure"
+    },
+    {
+     "t": "00:18:10",
+     "titre": "Détermination et discipline vs talent naturel"
+    },
+    {
+     "t": "00:19:43",
+     "titre": "Blessure au fémur et retour au 540 McTwist"
+    },
+    {
+     "t": "00:21:51",
+     "titre": "Réhabilitation, revers et fracture sans consolidation"
+    },
+    {
+     "t": "00:27:17",
+     "titre": "Récupération, sommeil, nutrition et kinésithérapie"
+    },
+    {
+     "t": "00:28:44",
+     "titre": "Culture du skate, athlètes et entraînement"
+    },
+    {
+     "t": "00:32:39",
+     "titre": "The Skatepark Project et skateparks publics"
+    },
+    {
+     "t": "00:34:17",
+     "titre": "Priorités, famille et objectifs futurs"
+    },
+    {
+     "t": "00:36:06",
+     "titre": "Remerciements"
+    }
+   ]
+  },
+  {
    "id": "https://www.hubermanlab.com/episode/how-psychedelics-change-your-brain-gul-dolen",
    "title": "How Psychedelics Change Your Brain | Dr. Gül Dölen",
    "url": "https://www.hubermanlab.com/episode/how-psychedelics-change-your-brain-gul-dolen",
